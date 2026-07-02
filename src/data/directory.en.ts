@@ -660,6 +660,30 @@ export const informacionAdicional = [
     href: 'https://www.eda.admin.ch/en/newnsb/2ldLJYcIZKerT91eqF38L',
     instagram: 'https://www.instagram.com/eda_dfae/',
   },
+  {
+    tag: 'News',
+    title: 'Caraota Digital — The crack on the road to Tucacas',
+    description:
+      'Report by Caraota Digital on the huge crack the earthquakes left on the road to Tucacas, which according to specialists could be more than six meters deep.',
+    href: 'https://tucaraotica.com/venezuela/video-impactante-la-grieta-que-quedo-en-la-carretera-hacia-tucacas-tras-terremotos-podria-superar-los-seis-metros-de-profundidad/',
+    instagram: 'https://x.com/CaraotaDigital',
+  },
+  {
+    tag: 'Human rights',
+    title: 'Contrapunto — Disappearance of ‘El Topo de La Guaira’',
+    description:
+      "Contrapunto reports on the complaint over the disappearance of 'El Topo de La Guaira,' a rescuer singled out for criticizing the lack of government aid after the seismic doublet.",
+    href: 'https://contrapunto.com/nacional/derechos-humanos/denuncian-la-desaparicion-de-el-topo-de-la-guaira-por-criticar-falta-de-ayuda-gubernamental-tras-doble-terremoto/',
+    instagram: 'https://x.com/contrapuntovzla',
+  },
+  {
+    tag: 'News',
+    title: 'El Pitazo — From morgue to morgue',
+    description:
+      "Report by El Pitazo, 'From morgue to morgue,' on the painful maze of families searching for their dead across morgues after the earthquakes.",
+    href: 'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
+    instagram: 'https://x.com/ElPitazoTV',
+  },
 ] satisfies PortalRaw[]
 
 export const prensa = [
@@ -744,14 +768,6 @@ export const prensa = [
   },
   {
     tag: 'Journalist',
-    title: 'María Valentina',
-    description:
-      "Journalist reporting on the earthquake emergency and Venezuela's current affairs on Instagram.",
-    href: 'https://www.instagram.com/marivalecomunica/',
-    socials: ['https://www.instagram.com/marivalecomunica/'],
-  },
-  {
-    tag: 'Journalist',
     title: 'Luis Carlos Díaz',
     description:
       "Journalist and digital-rights activist following Venezuela's current affairs and the earthquake emergency, with a focus on technology, social media and freedom of information.",
@@ -803,35 +819,5 @@ export const prensa = [
     href: 'https://x.com/rcamachovzla',
     x: 'https://x.com/rcamachovzla',
     instagram: 'https://www.instagram.com/rcamachovzla',
-  },
-  {
-    tag: 'Media outlet',
-    title: 'Caraota Digital',
-    description:
-      "Venezuelan digital outlet covering the earthquake emergency and the country's current affairs; it publishes reporting on its website and on X.",
-    href: 'https://x.com/CaraotaDigital',
-    x: 'https://x.com/CaraotaDigital',
-    website:
-      'https://tucaraotica.com/venezuela/video-impactante-la-grieta-que-quedo-en-la-carretera-hacia-tucacas-tras-terremotos-podria-superar-los-seis-metros-de-profundidad/',
-  },
-  {
-    tag: 'Media outlet',
-    title: 'Contrapunto',
-    description:
-      "Venezuelan digital outlet reporting on the earthquake emergency and the country's current affairs, including human-rights complaints; it publishes on its website and on X.",
-    href: 'https://x.com/contrapuntovzla',
-    x: 'https://x.com/contrapuntovzla',
-    website:
-      'https://contrapunto.com/nacional/derechos-humanos/denuncian-la-desaparicion-de-el-topo-de-la-guaira-por-criticar-falta-de-ayuda-gubernamental-tras-doble-terremoto/',
-  },
-  {
-    tag: 'Media outlet',
-    title: 'El Pitazo',
-    description:
-      "Venezuelan investigative outlet covering the earthquake emergency and the country's current affairs; it publishes reporting on its website and on X.",
-    href: 'https://x.com/ElPitazoTV',
-    x: 'https://x.com/ElPitazoTV',
-    website:
-      'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
   },
 ] satisfies PeriodistaRaw[]

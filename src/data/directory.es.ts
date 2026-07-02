@@ -661,6 +661,30 @@ export const informacionAdicional = [
     href: 'https://www.eda.admin.ch/en/newnsb/2ldLJYcIZKerT91eqF38L',
     instagram: 'https://www.instagram.com/eda_dfae/',
   },
+  {
+    tag: 'Noticias',
+    title: 'Caraota Digital — La grieta de la carretera a Tucacas',
+    description:
+      'Reportaje de Caraota Digital sobre la enorme grieta que dejaron los terremotos en la carretera hacia Tucacas, que según especialistas podría superar los seis metros de profundidad.',
+    href: 'https://tucaraotica.com/venezuela/video-impactante-la-grieta-que-quedo-en-la-carretera-hacia-tucacas-tras-terremotos-podria-superar-los-seis-metros-de-profundidad/',
+    instagram: 'https://x.com/CaraotaDigital',
+  },
+  {
+    tag: 'Derechos humanos',
+    title: 'Contrapunto — Desaparición de «El Topo de La Guaira»',
+    description:
+      'Contrapunto reseña la denuncia por la desaparición de «El Topo de La Guaira», un rescatista señalado por criticar la falta de ayuda gubernamental tras el doblete sísmico.',
+    href: 'https://contrapunto.com/nacional/derechos-humanos/denuncian-la-desaparicion-de-el-topo-de-la-guaira-por-criticar-falta-de-ayuda-gubernamental-tras-doble-terremoto/',
+    instagram: 'https://x.com/contrapuntovzla',
+  },
+  {
+    tag: 'Noticias',
+    title: 'El Pitazo — De morgue en morgue',
+    description:
+      'Reportaje de El Pitazo, «De morgue en morgue», sobre el doloroso laberinto de las familias que buscan a sus muertos entre morgues después de los terremotos.',
+    href: 'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
+    instagram: 'https://x.com/ElPitazoTV',
+  },
 ] satisfies PortalRaw[]
 
 export const prensa = [
@@ -745,14 +769,6 @@ export const prensa = [
   },
   {
     tag: 'Periodista',
-    title: 'María Valentina',
-    description:
-      'Periodista que informa sobre la emergencia del terremoto y la actualidad de Venezuela en Instagram.',
-    href: 'https://www.instagram.com/marivalecomunica/',
-    socials: ['https://www.instagram.com/marivalecomunica/'],
-  },
-  {
-    tag: 'Periodista',
     title: 'Luis Carlos Díaz',
     description:
       'Periodista y activista de derechos digitales que sigue la actualidad de Venezuela y la emergencia del terremoto, con foco en tecnología, redes y libertad de información.',
@@ -804,35 +820,5 @@ export const prensa = [
     href: 'https://x.com/rcamachovzla',
     x: 'https://x.com/rcamachovzla',
     instagram: 'https://www.instagram.com/rcamachovzla',
-  },
-  {
-    tag: 'Medio',
-    title: 'Caraota Digital',
-    description:
-      'Medio digital venezolano que cubre la emergencia del terremoto y la actualidad del país; publica reportería en su sitio web y en X.',
-    href: 'https://x.com/CaraotaDigital',
-    x: 'https://x.com/CaraotaDigital',
-    website:
-      'https://tucaraotica.com/venezuela/video-impactante-la-grieta-que-quedo-en-la-carretera-hacia-tucacas-tras-terremotos-podria-superar-los-seis-metros-de-profundidad/',
-  },
-  {
-    tag: 'Medio',
-    title: 'Contrapunto',
-    description:
-      'Medio digital venezolano que informa sobre la emergencia del terremoto y la actualidad del país, incluidas denuncias de derechos humanos; publica en su sitio web y en X.',
-    href: 'https://x.com/contrapuntovzla',
-    x: 'https://x.com/contrapuntovzla',
-    website:
-      'https://contrapunto.com/nacional/derechos-humanos/denuncian-la-desaparicion-de-el-topo-de-la-guaira-por-criticar-falta-de-ayuda-gubernamental-tras-doble-terremoto/',
-  },
-  {
-    tag: 'Medio',
-    title: 'El Pitazo',
-    description:
-      'Medio venezolano de investigación que cubre la emergencia del terremoto y la actualidad del país; publica reportería en su sitio web y en X.',
-    href: 'https://x.com/ElPitazoTV',
-    x: 'https://x.com/ElPitazoTV',
-    website:
-      'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
   },
 ] satisfies PeriodistaRaw[]
