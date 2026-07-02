@@ -126,6 +126,21 @@ Notas:
   El componente detecta el ícono (Instagram, X, YouTube, sitio) automáticamente.
 - `PortalCard.astro` acepta `variant="alerta"` (rojo) para "Dónde NO donar".
 
+### `prensa` vs `informacionAdicional` (regla)
+
+Distingue el tipo de enlace antes de agregarlo:
+
+- `prensa` ("Quién lo está contando"): **personas o medios que transmiten/reportan de
+  forma continua**. `href` apunta a su **perfil o canal** (X, YouTube, Instagram, sitio),
+  no a una nota puntual.
+- `informacionAdicional` ("Información adicional"): **artículos, reportajes o publicaciones
+  concretas**. `href` va **directo a la nota**; usa `instagram`/`socials` para enlazar la
+  cuenta del medio o autor.
+
+Regla práctica: si lo que quieres destacar es **una nota específica**, va en
+`informacionAdicional` (aunque sea de un medio); si es el **medio o la persona en sí**
+(su cuenta/canal), va en `prensa`.
+
 ## Endpoints generados (mantener sincronizados con los datos)
 
 - `/directory.json` — datos máquina-legibles (`src/pages/directory.json.ts`).
