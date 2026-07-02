@@ -488,6 +488,14 @@ export const otrasDonaciones = [
     instagram: 'https://www.instagram.com/vamainfo/',
     socials: ['https://vamainfo.com/'],
   },
+  {
+    tag: 'Salesianos',
+    title: 'Misiones Salesianas',
+    description:
+      'Campaña de Misiones Salesianas (España) por el terremoto. Los Salesianos están en Venezuela desde 1894 y acompañan a las familias, niños y jóvenes afectados: atención a quienes perdieron su vivienda, apoyo educativo y comunitario, entrega de bienes básicos y recuperación de escuelas y parroquias dañadas. Su presencia previa permite identificar rápido dónde es más urgente actuar.',
+    href: 'https://misionessalesianas.org/emergencia-terremotos-en-venezuela/',
+    instagram: 'https://www.instagram.com/misionessalesianas/',
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [

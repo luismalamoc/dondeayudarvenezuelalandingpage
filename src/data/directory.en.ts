@@ -487,6 +487,14 @@ export const otrasDonaciones = [
     instagram: 'https://www.instagram.com/vamainfo/',
     socials: ['https://vamainfo.com/'],
   },
+  {
+    tag: 'Salesians',
+    title: 'Misiones Salesianas',
+    description:
+      'Misiones Salesianas (Spain) campaign for the earthquake. The Salesians have been in Venezuela since 1894 and accompany affected families, children and youth: support for those who lost their homes, educational and community aid, delivery of basic goods and recovery of damaged schools and parishes. Their long-standing presence lets them quickly identify where action is most urgent.',
+    href: 'https://misionessalesianas.org/emergencia-terremotos-en-venezuela/',
+    instagram: 'https://www.instagram.com/misionessalesianas/',
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
