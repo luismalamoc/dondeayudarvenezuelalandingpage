@@ -8,6 +8,9 @@ interface Props {
   tag: string
   variant?: 'default' | 'alerta'
   cta?: string
+  ctaVisit?: string
+  ctaAvoid?: string
+  websiteLabel?: string
   instagram?: string
   x?: string
   youtube?: string
@@ -22,6 +25,9 @@ const {
   tag,
   variant = 'default',
   cta,
+  ctaVisit = 'Visitar',
+  ctaAvoid = 'Por qué evitarla',
+  websiteLabel = 'Sitio web',
   instagram,
   x,
   youtube,
@@ -31,14 +37,14 @@ const {
 const outboundHref = withUtm(href)
 const domain = new URL(href).hostname.replace(/^www\./, '')
 const isAlerta = variant === 'alerta'
-const ctaLabel = cta ?? (isAlerta ? 'Por qué evitarla' : 'Visitar')
+const ctaLabel = cta ?? (isAlerta ? ctaAvoid : ctaVisit)
 
 type SocialType = 'instagram' | 'x' | 'youtube' | 'website'
 const SOCIAL_LABEL: Record<SocialType, string> = {
   instagram: 'Instagram',
   x: 'X',
   youtube: 'YouTube',
-  website: 'Sitio web',
+  website: websiteLabel,
 }
 
 function classifySocial(url: string): SocialType {
@@ -226,4 +232,3 @@ const primarySocial = socials[0]
     {domain}
   </span>
 </div>
-

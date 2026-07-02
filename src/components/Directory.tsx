@@ -1,7 +1,26 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import type { Categoria, DirectoryItem } from '../data/directory'
+import type { Categoria, DirectoryItem, Locale } from '../data/directory'
 import { withUtm } from '../lib/links'
+
+export interface DirectoryUi {
+  searchSrLabel: string
+  searchPlaceholder: string
+  directoryButton: string
+  directoryButtonShort: string
+  dialogLabel: string
+  close: string
+  alphabetNavLabel: string
+  jumpToPrefix: string
+  resultSingular: string
+  resultPlural: string
+  resultsForPrefix: string
+  resultsForSuffix: string
+  emptyState: string
+  showMoreLabel: string
+  hide: string
+  categoryLabels: Record<Categoria, string>
+}
 
 const ALPHABET = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')]
 
@@ -36,7 +55,15 @@ function socialInfo(instagram?: string): { handle: string; isX: boolean } | null
 
 const COLLAPSE_THRESHOLD = 6
 
-function LetterGroup({ letter, entries }: { letter: string; entries: DirectoryItem[] }) {
+function LetterGroup({
+  letter,
+  entries,
+  ui,
+}: {
+  letter: string
+  entries: DirectoryItem[]
+  ui: DirectoryUi
+}) {
   const [expanded, setExpanded] = useState(false)
   const collapsible = entries.length > COLLAPSE_THRESHOLD
   const visible = expanded || !collapsible ? entries : entries.slice(0, COLLAPSE_THRESHOLD)
@@ -72,7 +99,7 @@ function LetterGroup({ letter, entries }: { letter: string; entries: DirectoryIt
               <span
                 className={`inline-flex w-fit shrink-0 items-center rounded-full px-2.5 py-0.5 text-xs font-bold ${CATEGORY_STYLES[item.categoria]}`}
               >
-                {item.categoria}
+                {ui.categoryLabels[item.categoria]}
               </span>
               {social ? (
                 <a
@@ -84,7 +111,12 @@ function LetterGroup({ letter, entries }: { letter: string; entries: DirectoryIt
                   }`}
                 >
                   {social.isX ? (
-                    <svg className="size-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <svg
+                      className="size-3.5 shrink-0"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
                       <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                     </svg>
                   ) : (
@@ -121,7 +153,7 @@ function LetterGroup({ letter, entries }: { letter: string; entries: DirectoryIt
           onClick={() => setExpanded((value) => !value)}
           className="mt-2 mb-6 inline-flex items-center gap-1 text-sm font-bold text-navy hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
         >
-          {expanded ? 'Ocultar' : `Ver más (${entries.length - COLLAPSE_THRESHOLD})`}
+          {expanded ? ui.hide : `${ui.showMoreLabel} (${entries.length - COLLAPSE_THRESHOLD})`}
         </button>
       ) : (
         <div className="mb-6" />
@@ -132,9 +164,11 @@ function LetterGroup({ letter, entries }: { letter: string; entries: DirectoryIt
 
 interface DirectoryProps {
   items: DirectoryItem[]
+  ui: DirectoryUi
+  locale: Locale
 }
 
-export default function Directory({ items }: DirectoryProps) {
+export default function Directory({ items, ui, locale }: DirectoryProps) {
   const [open, setOpen] = useState(false)
   const [mounted, setMounted] = useState(false)
   const [query, setQuery] = useState('')
@@ -157,13 +191,10 @@ export default function Directory({ items }: DirectoryProps) {
       if (bucket) bucket.push(item)
       else map.set(item.letter, [item])
     }
-    return [...map.entries()].sort(([a], [b]) => a.localeCompare(b, 'es'))
-  }, [filtered])
+    return [...map.entries()].sort(([a], [b]) => a.localeCompare(b, locale))
+  }, [filtered, locale])
 
-  const lettersWithResults = useMemo(
-    () => new Set(groups.map(([letter]) => letter)),
-    [groups],
-  )
+  const lettersWithResults = useMemo(() => new Set(groups.map(([letter]) => letter)), [groups])
 
   useEffect(() => {
     if (!open) return
@@ -208,13 +239,13 @@ export default function Directory({ items }: DirectoryProps) {
           <circle cx="11" cy="11" r="8" />
           <path d="m21 21-4.3-4.3" />
         </svg>
-        <span className="sr-only">Buscar por título</span>
+        <span className="sr-only">{ui.searchSrLabel}</span>
         <input
           type="search"
           value={query}
           onChange={handleQueryChange}
           onFocus={() => setOpen(true)}
-          placeholder="Buscar…"
+          placeholder={ui.searchPlaceholder}
           className="w-48 rounded-full border border-slate-200 bg-lienzo py-2 pr-3 pl-9 text-sm text-slate-800 transition placeholder:text-slate-400 focus-visible:border-navy focus-visible:bg-white focus-visible:outline-none lg:w-64"
         />
       </label>
@@ -237,8 +268,8 @@ export default function Directory({ items }: DirectoryProps) {
           <path d="M3 6h13M3 12h13M3 18h13" />
           <path d="M19 8V6M21 6h-4M19 12v6" />
         </svg>
-        <span className="hidden sm:inline">Directorio</span>
-        <span className="sm:hidden">A-Z</span>
+        <span className="hidden sm:inline">{ui.directoryButton}</span>
+        <span className="sm:hidden">{ui.directoryButtonShort}</span>
       </button>
 
       {mounted && open
@@ -247,100 +278,99 @@ export default function Directory({ items }: DirectoryProps) {
               className="directory-panel fixed inset-0 z-50 flex flex-col bg-lienzo"
               role="dialog"
               aria-modal="true"
-              aria-label="Directorio de ayuda de la A a la Z"
+              aria-label={ui.dialogLabel}
             >
-          <div className="border-b border-slate-200 bg-white">
-            <div className="mx-auto flex w-full max-w-5xl items-center gap-3 px-4 py-3 sm:px-6">
-              <label className="relative flex flex-1 items-center">
-                <svg
-                  className="pointer-events-none absolute left-3 size-4 text-slate-400"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="11" cy="11" r="8" />
-                  <path d="m21 21-4.3-4.3" />
-                </svg>
-                <span className="sr-only">Buscar por título</span>
-                <input
-                  ref={searchRef}
-                  type="search"
-                  value={query}
-                  onChange={handleQueryChange}
-                  placeholder="Buscar…"
-                  className="w-full rounded-full border border-slate-200 bg-lienzo py-2.5 pr-3 pl-10 text-base text-slate-800 placeholder:text-slate-400 focus-visible:border-navy focus-visible:bg-white focus-visible:outline-none"
-                />
-              </label>
-              <button
-                type="button"
-                onClick={() => setOpen(false)}
-                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3 py-2 text-sm font-bold text-navy transition hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
-              >
-                <svg
-                  className="size-4"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M18 6 6 18M6 6l12 12" />
-                </svg>
-                <span className="hidden sm:inline">Cerrar</span>
-              </button>
-            </div>
-          </div>
-
-          <div className="mx-auto flex w-full max-w-5xl flex-1 gap-2 overflow-hidden px-2 sm:px-6">
-            <nav
-              aria-label="Índice alfabético"
-              className="flex shrink-0 flex-col items-center justify-center gap-0.5 py-4"
-            >
-              {ALPHABET.map((letter) => {
-                const active = lettersWithResults.has(letter)
-                return (
+              <div className="border-b border-slate-200 bg-white">
+                <div className="mx-auto flex w-full max-w-5xl items-center gap-3 px-4 py-3 sm:px-6">
+                  <label className="relative flex flex-1 items-center">
+                    <svg
+                      className="pointer-events-none absolute left-3 size-4 text-slate-400"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="8" />
+                      <path d="m21 21-4.3-4.3" />
+                    </svg>
+                    <span className="sr-only">{ui.searchSrLabel}</span>
+                    <input
+                      ref={searchRef}
+                      type="search"
+                      value={query}
+                      onChange={handleQueryChange}
+                      placeholder={ui.searchPlaceholder}
+                      className="w-full rounded-full border border-slate-200 bg-lienzo py-2.5 pr-3 pl-10 text-base text-slate-800 placeholder:text-slate-400 focus-visible:border-navy focus-visible:bg-white focus-visible:outline-none"
+                    />
+                  </label>
                   <button
-                    key={letter}
                     type="button"
-                    disabled={!active}
-                    onClick={() => scrollToLetter(letter)}
-                    aria-label={`Ir a ${letter}`}
-                    className={
-                      active
-                        ? 'grid size-6 place-items-center rounded text-xs font-bold text-navy transition hover:bg-amarillo focus-visible:outline focus-visible:outline-2 focus-visible:outline-navy'
-                        : 'grid size-6 place-items-center rounded text-xs font-medium text-slate-300'
-                    }
+                    onClick={() => setOpen(false)}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-3 py-2 text-sm font-bold text-navy transition hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
                   >
-                    {letter}
+                    <svg
+                      className="size-4"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
+                    <span className="hidden sm:inline">{ui.close}</span>
                   </button>
-                )
-              })}
-            </nav>
+                </div>
+              </div>
 
-            <div ref={listRef} className="flex-1 overflow-y-auto py-4 pr-1">
-              <p className="mb-4 text-xs font-semibold tracking-wide text-slate-500 uppercase">
-                {filtered.length}{' '}
-                {filtered.length === 1 ? 'resultado' : 'resultados'}
-                {deferredQuery.trim() ? ` para «${deferredQuery.trim()}»` : ''}
-              </p>
+              <div className="mx-auto flex w-full max-w-5xl flex-1 gap-2 overflow-hidden px-2 sm:px-6">
+                <nav
+                  aria-label={ui.alphabetNavLabel}
+                  className="flex shrink-0 flex-col items-center justify-center gap-0.5 py-4"
+                >
+                  {ALPHABET.map((letter) => {
+                    const active = lettersWithResults.has(letter)
+                    return (
+                      <button
+                        key={letter}
+                        type="button"
+                        disabled={!active}
+                        onClick={() => scrollToLetter(letter)}
+                        aria-label={`${ui.jumpToPrefix}${letter}`}
+                        className={
+                          active
+                            ? 'grid size-6 place-items-center rounded text-xs font-bold text-navy transition hover:bg-amarillo focus-visible:outline focus-visible:outline-2 focus-visible:outline-navy'
+                            : 'grid size-6 place-items-center rounded text-xs font-medium text-slate-300'
+                        }
+                      >
+                        {letter}
+                      </button>
+                    )
+                  })}
+                </nav>
 
-              {groups.length === 0 ? (
-                <p className="mt-12 text-center text-sm text-slate-500">
-                  No encontramos resultados. Prueba con otro término.
-                </p>
-              ) : (
-                groups.map(([letter, entries]) => (
-                  <LetterGroup key={letter} letter={letter} entries={entries} />
-                ))
-              )}
-            </div>
-          </div>
+                <div ref={listRef} className="flex-1 overflow-y-auto py-4 pr-1">
+                  <p className="mb-4 text-xs font-semibold tracking-wide text-slate-500 uppercase">
+                    {filtered.length} {filtered.length === 1 ? ui.resultSingular : ui.resultPlural}
+                    {deferredQuery.trim()
+                      ? `${ui.resultsForPrefix}${deferredQuery.trim()}${ui.resultsForSuffix}`
+                      : ''}
+                  </p>
+
+                  {groups.length === 0 ? (
+                    <p className="mt-12 text-center text-sm text-slate-500">{ui.emptyState}</p>
+                  ) : (
+                    groups.map(([letter, entries]) => (
+                      <LetterGroup key={letter} letter={letter} entries={entries} ui={ui} />
+                    ))
+                  )}
+                </div>
+              </div>
             </div>,
             document.body,
           )
