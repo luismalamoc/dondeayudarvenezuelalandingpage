@@ -571,7 +571,7 @@ export const informacionAdicional = [
     tag: 'Análisis',
     title: 'ABC — Terremotos y economía',
     description:
-      'Reportaje de ABC (España), diario para el que reporta David Alandete, sobre cómo los terremotos del 24 de junio entierran la esperanza de recuperación económica de Venezuela.',
+      'Reportaje de ABC (España) sobre cómo los terremotos del 24 de junio entierran la esperanza de recuperación económica de Venezuela.',
     href: 'https://www.abc.es/internacional/terremotos-entierran-esperanza-recuperacion-economica-venezolana-20260701185517-nt.html',
     instagram: 'https://www.instagram.com/abc_es/',
   },
@@ -664,15 +664,6 @@ export const informacionAdicional = [
 ] satisfies PortalRaw[]
 
 export const prensa = [
-  {
-    tag: 'Periodista',
-    title: 'David Alandete',
-    description:
-      'Periodista y analista que sigue de cerca la actualidad venezolana y la emergencia del terremoto; comparte reportería y análisis en sus redes.',
-    href: 'https://x.com/alandete',
-    x: 'https://x.com/alandete',
-    instagram: 'https://www.instagram.com/alandete/',
-  },
   {
     tag: 'Periodista',
     title: 'Germania Rodríguez Poleo',
@@ -795,5 +786,53 @@ export const prensa = [
     href: 'https://x.com/MiguelContigo',
     x: 'https://x.com/MiguelContigo',
     youtube: 'https://www.youtube.com/@MiguelContigo',
+  },
+  {
+    tag: 'Periodista',
+    title: 'César Miguel Rondón',
+    description:
+      'Periodista y comunicador que informa sobre la actualidad de Venezuela y la emergencia del terremoto; activo en X y su canal de YouTube.',
+    href: 'https://x.com/cmrondon',
+    x: 'https://x.com/cmrondon',
+    youtube: 'https://www.youtube.com/cesarmiguelrondonhoy',
+  },
+  {
+    tag: 'Periodista',
+    title: 'Román Camacho',
+    description:
+      'Periodista que reporta sobre la emergencia del terremoto y la actualidad de Venezuela en X e Instagram.',
+    href: 'https://x.com/rcamachovzla',
+    x: 'https://x.com/rcamachovzla',
+    instagram: 'https://www.instagram.com/rcamachovzla',
+  },
+  {
+    tag: 'Medio',
+    title: 'Caraota Digital',
+    description:
+      'Medio digital venezolano que cubre la emergencia del terremoto y la actualidad del país; publica reportería en su sitio web y en X.',
+    href: 'https://x.com/CaraotaDigital',
+    x: 'https://x.com/CaraotaDigital',
+    website:
+      'https://tucaraotica.com/venezuela/video-impactante-la-grieta-que-quedo-en-la-carretera-hacia-tucacas-tras-terremotos-podria-superar-los-seis-metros-de-profundidad/',
+  },
+  {
+    tag: 'Medio',
+    title: 'Contrapunto',
+    description:
+      'Medio digital venezolano que informa sobre la emergencia del terremoto y la actualidad del país, incluidas denuncias de derechos humanos; publica en su sitio web y en X.',
+    href: 'https://x.com/contrapuntovzla',
+    x: 'https://x.com/contrapuntovzla',
+    website:
+      'https://contrapunto.com/nacional/derechos-humanos/denuncian-la-desaparicion-de-el-topo-de-la-guaira-por-criticar-falta-de-ayuda-gubernamental-tras-doble-terremoto/',
+  },
+  {
+    tag: 'Medio',
+    title: 'El Pitazo',
+    description:
+      'Medio venezolano de investigación que cubre la emergencia del terremoto y la actualidad del país; publica reportería en su sitio web y en X.',
+    href: 'https://x.com/ElPitazoTV',
+    x: 'https://x.com/ElPitazoTV',
+    website:
+      'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
   },
 ] satisfies PeriodistaRaw[]

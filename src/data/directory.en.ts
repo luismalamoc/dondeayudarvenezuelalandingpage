@@ -570,7 +570,7 @@ export const informacionAdicional = [
     tag: 'Analysis',
     title: 'ABC — Earthquakes and the economy',
     description:
-      "Report by ABC (Spain), the paper David Alandete reports for, on how the June 24 earthquakes bury Venezuela's hopes of economic recovery.",
+      "Report by ABC (Spain) on how the June 24 earthquakes bury Venezuela's hopes of economic recovery.",
     href: 'https://www.abc.es/internacional/terremotos-entierran-esperanza-recuperacion-economica-venezolana-20260701185517-nt.html',
     instagram: 'https://www.instagram.com/abc_es/',
   },
@@ -663,15 +663,6 @@ export const informacionAdicional = [
 ] satisfies PortalRaw[]
 
 export const prensa = [
-  {
-    tag: 'Journalist',
-    title: 'David Alandete',
-    description:
-      'Journalist and analyst closely following Venezuelan current affairs and the earthquake emergency; he shares reporting and analysis on his social networks.',
-    href: 'https://x.com/alandete',
-    x: 'https://x.com/alandete',
-    instagram: 'https://www.instagram.com/alandete/',
-  },
   {
     tag: 'Journalist',
     title: 'Germania Rodríguez Poleo',
@@ -794,5 +785,53 @@ export const prensa = [
     href: 'https://x.com/MiguelContigo',
     x: 'https://x.com/MiguelContigo',
     youtube: 'https://www.youtube.com/@MiguelContigo',
+  },
+  {
+    tag: 'Journalist',
+    title: 'César Miguel Rondón',
+    description:
+      "Journalist and broadcaster reporting on Venezuela's current affairs and the earthquake emergency; active on X and his YouTube channel.",
+    href: 'https://x.com/cmrondon',
+    x: 'https://x.com/cmrondon',
+    youtube: 'https://www.youtube.com/cesarmiguelrondonhoy',
+  },
+  {
+    tag: 'Journalist',
+    title: 'Román Camacho',
+    description:
+      "Journalist reporting on the earthquake emergency and Venezuela's current affairs on X and Instagram.",
+    href: 'https://x.com/rcamachovzla',
+    x: 'https://x.com/rcamachovzla',
+    instagram: 'https://www.instagram.com/rcamachovzla',
+  },
+  {
+    tag: 'Media outlet',
+    title: 'Caraota Digital',
+    description:
+      "Venezuelan digital outlet covering the earthquake emergency and the country's current affairs; it publishes reporting on its website and on X.",
+    href: 'https://x.com/CaraotaDigital',
+    x: 'https://x.com/CaraotaDigital',
+    website:
+      'https://tucaraotica.com/venezuela/video-impactante-la-grieta-que-quedo-en-la-carretera-hacia-tucacas-tras-terremotos-podria-superar-los-seis-metros-de-profundidad/',
+  },
+  {
+    tag: 'Media outlet',
+    title: 'Contrapunto',
+    description:
+      "Venezuelan digital outlet reporting on the earthquake emergency and the country's current affairs, including human-rights complaints; it publishes on its website and on X.",
+    href: 'https://x.com/contrapuntovzla',
+    x: 'https://x.com/contrapuntovzla',
+    website:
+      'https://contrapunto.com/nacional/derechos-humanos/denuncian-la-desaparicion-de-el-topo-de-la-guaira-por-criticar-falta-de-ayuda-gubernamental-tras-doble-terremoto/',
+  },
+  {
+    tag: 'Media outlet',
+    title: 'El Pitazo',
+    description:
+      "Venezuelan investigative outlet covering the earthquake emergency and the country's current affairs; it publishes reporting on its website and on X.",
+    href: 'https://x.com/ElPitazoTV',
+    x: 'https://x.com/ElPitazoTV',
+    website:
+      'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
   },
 ] satisfies PeriodistaRaw[]
