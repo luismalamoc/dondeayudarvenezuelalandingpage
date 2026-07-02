@@ -794,6 +794,16 @@ export const prensa = [
     instagram: 'https://www.instagram.com/evtvmiami/',
   },
   {
+    tag: 'Live coverage',
+    title: 'NTN24',
+    description:
+      "International news channel broadcasting live coverage of the earthquake and Venezuela's current affairs on its website, YouTube and X.",
+    href: 'https://www.ntn24.com/en-vivo',
+    website: 'https://www.ntn24.com/en-vivo',
+    youtube: 'https://www.youtube.com/@ntn24',
+    x: 'https://x.com/NTN24',
+  },
+  {
     tag: 'Journalist',
     title: 'Miguel Contigo',
     description:

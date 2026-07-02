@@ -795,6 +795,16 @@ export const prensa = [
     instagram: 'https://www.instagram.com/evtvmiami/',
   },
   {
+    tag: 'Cobertura en vivo',
+    title: 'NTN24',
+    description:
+      'Canal de noticias internacional que transmite en vivo la cobertura del terremoto y la actualidad de Venezuela en su sitio web, YouTube y X.',
+    href: 'https://www.ntn24.com/en-vivo',
+    website: 'https://www.ntn24.com/en-vivo',
+    youtube: 'https://www.youtube.com/@ntn24',
+    x: 'https://x.com/NTN24',
+  },
+  {
     tag: 'Periodista',
     title: 'Miguel Contigo',
     description:
