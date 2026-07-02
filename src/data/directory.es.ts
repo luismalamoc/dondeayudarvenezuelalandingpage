@@ -166,6 +166,13 @@ export const portales = [
     href: 'https://heroes.yummyrides.com/',
     instagram: 'https://www.instagram.com/yummyridesvzla/',
   },
+  {
+    tag: 'Telemedicina',
+    title: 'SOS UCV — Facultad de Medicina',
+    description:
+      'Iniciativa de la Facultad de Medicina de la Universidad Central de Venezuela (UCV) con cientos de médicos voluntarios que atienden en línea a ciudadanos en toda Venezuela tras el terremoto. Consultas de atención primaria y orientación médica (síntomas leves, dosis de medicamentos, heridas menores); no atiende emergencias de riesgo vital. Impulsada con la plataforma UMIA.',
+    href: 'https://sosucv.umiasalud.com/',
+  },
 ] satisfies PortalRaw[]
 
 export const otrasDonaciones = [
@@ -456,6 +463,31 @@ export const otrasDonaciones = [
     href: 'https://www.gofundme.com/f/llamado-urgente-por-terremoto-para-familias-en-venezuela',
     instagram: 'https://www.instagram.com/gotasevzla',
   },
+  {
+    tag: 'Rescate USAR',
+    title: 'Serve On',
+    description:
+      'Organización benéfica británica de búsqueda y rescate, formada por voluntarios, desplegada en Venezuela tras el terremoto. Su equipo usa equipos acústicos y perros de búsqueda para localizar a personas atrapadas bajo los escombros. Se sostiene íntegramente con donaciones del público.',
+    href: 'https://www.serveon.org.uk/',
+    instagram: 'https://www.instagram.com/serveon_uk/',
+  },
+  {
+    tag: 'Médicos Sin Fronteras',
+    title: 'MSF — Dona para Venezuela',
+    description:
+      'Médicos Sin Fronteras prepara y distribuye kits médicos de emergencia desde el terremoto: ocho hospitales de Caracas y La Guaira ya recibieron suministros para unos 4.000 pacientes. Instaló una clínica móvil en La Guaira con médicos y profesionales de salud mental. Dona a través de su oficina en Chile (MSF Sudamérica).',
+    href: 'https://www.msf.cl/fondo-de-emergencias-especial/',
+    instagram: 'https://www.instagram.com/msf_sudamerica/',
+  },
+  {
+    tag: 'GoFundMe',
+    title: 'VAMA Foundation',
+    description:
+      'La Venezuelan American Medical Association (VAMA), organización sin fines de lucro 501(c)(3) con sede en Florida, trabaja directamente con médicos y personal de ayuda en el terreno para atender a las víctimas del terremoto. Afirma destinar el 100% de las donaciones a labores de socorro y atención sanitaria; recauda por GoFundMe.',
+    href: 'https://www.gofundme.com/f/help-vama',
+    instagram: 'https://www.instagram.com/vamainfo/',
+    socials: ['https://vamainfo.com/'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -604,6 +636,22 @@ export const informacionAdicional = [
     description:
       'Artículo enciclopédico que documenta los terremotos del 24 de junio de 2026 en Venezuela: magnitud, epicentro, daños, víctimas y respuesta. Reúne datos de múltiples fuentes con referencias verificables para entender el contexto de la emergencia.',
     href: 'https://es.wikipedia.org/wiki/Terremotos_de_Venezuela_de_2026',
+  },
+  {
+    tag: 'Noticias',
+    title: 'Soy Arepita',
+    description:
+      'Medio independiente venezolano con boletines como «Un relleno», que resume las noticias más importantes de Venezuela. Útil para seguir el contexto del país y la emergencia del terremoto desde el periodismo independiente.',
+    href: 'https://www.soyarepita.com/',
+    instagram: 'https://www.instagram.com/soyarepita/',
+  },
+  {
+    tag: 'Gobierno de Suiza',
+    title: 'Suiza — Rescate y ayuda humanitaria',
+    description:
+      'Comunicado oficial del Departamento Federal de Asuntos Exteriores de Suiza: su equipo Swiss Rescue (80 especialistas y ocho perros) trabajó en La Guaira tras el terremoto, y la Cooperación Suiza (COSUDE) mantiene la ayuda humanitaria con especialistas en agua potable y saneamiento, destinando 2,5 millones de francos suizos a las personas afectadas.',
+    href: 'https://www.eda.admin.ch/en/newnsb/2ldLJYcIZKerT91eqF38L',
+    instagram: 'https://www.instagram.com/eda_dfae/',
   },
 ] satisfies PortalRaw[]
 
