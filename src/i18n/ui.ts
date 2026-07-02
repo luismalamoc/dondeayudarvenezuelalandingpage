@@ -48,6 +48,7 @@ export interface UiStrings {
   footerAudit: string
   footerGithub: string
   footerContact: string
+  footerContactAlt: string
   categoryLabels: Record<Categoria, string>
 }
 
@@ -113,6 +114,7 @@ const UI: Record<Locale, UiStrings> = {
     footerAudit: '. Puedes auditar el código fuente, es un proyecto open source en ',
     footerGithub: 'GitHub',
     footerContact: ', o escribe a ',
+    footerContactAlt: ' o por ',
     categoryLabels: {
       Acción: 'Acción',
       Ayuda: 'Ayuda',
@@ -174,6 +176,7 @@ const UI: Record<Locale, UiStrings> = {
     footerAudit: '. You can audit the source code, it is an open source project on ',
     footerGithub: 'GitHub',
     footerContact: ', or write to ',
+    footerContactAlt: ' or via ',
     categoryLabels: {
       Acción: 'Action',
       Ayuda: 'Help',
