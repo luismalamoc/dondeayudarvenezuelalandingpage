@@ -590,6 +590,15 @@ export const otrasDonaciones = [
     href: 'https://www.gofundme.com/f/support-mi-primer-rescates-100-rescued-pets',
     instagram: 'https://www.instagram.com/miprimerrescate/',
   },
+  {
+    tag: 'Prosthetics',
+    title: 'Fundación Juan Pablo Santos',
+    description:
+      'Juan Pablo Santos’ foundation, together with Ortoprotecnica, builds and delivers prosthetics to people —including children— who lost their legs in the earthquake, to restore their mobility. Donate via PayPal.',
+    href: 'https://www.paypal.com/paypalme/fundacionjp2santos',
+    instagram: 'https://www.instagram.com/fundacionjuanpablo2santos/',
+    socials: ['https://www.instagram.com/juanpablo2santos/'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -611,6 +620,17 @@ export const informacionAdicional = [
       'Internet Society examines how the earthquake damaged the country’s already deteriorated Internet infrastructure —including a break in a submarine cable— and why connectivity is vital to coordinate rescues, locate people and distribute aid. It details the work of its partner Colnodo and the Venezuela Chapter to restore networks with solar panels and satellite connectivity.',
     href: 'https://www.internetsociety.org/blog/2026/07/connectivity-is-a-lifeline-in-venezuelas-humanitarian-emergency/',
     socials: ['https://x.com/internetsociety'],
+  },
+  {
+    tag: 'Bomberos de Quito',
+    title: 'Humanitarian mission in Venezuela',
+    description:
+      'Quito Fire Department’s USAR ECU-01 team carried out a seven-day humanitarian mission in La Guaira state after the earthquake: search-and-rescue operations alongside the affected communities. At a press conference they presented the mission report before returning to Ecuador.',
+    href: 'https://x.com/BomberosQuito/status/2073097749797433836',
+    socials: [
+      'https://x.com/BomberosQuito',
+      'https://x.com/BomberosQuito/status/2072803864592429128',
+    ],
   },
   {
     tag: 'U.S. Department of State',
