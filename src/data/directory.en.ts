@@ -29,6 +29,7 @@ export const portales = [
     description:
       'Search for missing people, found children, hospitals and volunteers. Includes a quick guide for the community.',
     href: 'https://redayudavenezuela.com/',
+    keywords: ['hospitals', 'volunteers', 'quake'],
   },
   {
     tag: 'Missing',
@@ -52,6 +53,7 @@ export const portales = [
       'PSF Venezuela offers free psychosocial support to people and communities affected by the earthquake: crisis intervention, grief support and psychological first aid, also for Venezuelans abroad.',
     href: 'https://psfvenezuela.wordpress.com/',
     instagram: 'https://www.instagram.com/psfvenezuela/',
+    keywords: ['grief', 'therapy', 'counseling'],
   },
   {
     tag: 'Mental health',
@@ -73,6 +75,7 @@ export const portales = [
       'Map of free satellite internet points and emergency phone numbers to coordinate aid.',
     href: 'https://www.reconectavenezuela.com/',
     instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
+    keywords: ['internet', 'wifi', 'satellite'],
   },
   {
     tag: 'Coordination',
@@ -169,6 +172,7 @@ export const portales = [
       'https://www.instagram.com/hacha.machete/',
       'https://www.instagram.com/adrireyes.bim/',
     ],
+    keywords: ['engineer', 'habitability', 'water'],
   },
   {
     tag: 'Centers & shelters',
@@ -191,6 +195,7 @@ export const portales = [
       'Emergency network to report and search for pets lost or in shelters after the earthquake. Post a photo, area and contact, browse the case gallery and the "missing" map. From the HuellaScan QR digital-profile service.',
     href: 'https://www.huellascan.com/terremoto',
     instagram: 'https://instagram.com/huella_scan',
+    keywords: ['dogs', 'cats', 'vets'],
   },
   {
     tag: 'Pets',
@@ -198,6 +203,7 @@ export const portales = [
     description:
       'Community network to reunite pets that are lost, found or in need of medical care after the earthquake. Search by area on the map, report cases and access a directory of 24-hour veterinary clinics and animal rescue foundations.',
     href: 'https://migenteve.com/',
+    keywords: ['dogs', 'cats', 'vets'],
   },
   {
     tag: 'Supplies',

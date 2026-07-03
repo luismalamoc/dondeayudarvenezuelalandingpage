@@ -30,6 +30,7 @@ export const portales = [
     description:
       'Busca personas desaparecidas, niños encontrados, hospitales y voluntarios. Incluye una guía rápida para la comunidad.',
     href: 'https://redayudavenezuela.com/',
+    keywords: ['hospitales', 'voluntarios', 'sismo'],
   },
   {
     tag: 'Desaparecidos',
@@ -53,6 +54,7 @@ export const portales = [
       'PSF Venezuela ofrece asistencia psicosocial gratuita a personas y comunidades afectadas por el terremoto: intervención en crisis, duelo y primeros auxilios psicológicos, también para venezolanos en el exterior.',
     href: 'https://psfvenezuela.wordpress.com/',
     instagram: 'https://www.instagram.com/psfvenezuela/',
+    keywords: ['duelo', 'terapia', 'psicosocial'],
   },
   {
     tag: 'Salud mental',
@@ -74,6 +76,7 @@ export const portales = [
       'Mapa de puntos de internet satelital gratuito y teléfonos de emergencia para coordinar la ayuda.',
     href: 'https://www.reconectavenezuela.com/',
     instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
+    keywords: ['internet', 'wifi', 'satelital'],
   },
   {
     tag: 'Coordinación',
@@ -170,6 +173,7 @@ export const portales = [
       'https://www.instagram.com/hacha.machete/',
       'https://www.instagram.com/adrireyes.bim/',
     ],
+    keywords: ['ingeniero', 'habitabilidad', 'agua'],
   },
   {
     tag: 'Acopios y refugios',
@@ -192,6 +196,7 @@ export const portales = [
       'Red de emergencia para reportar y buscar mascotas perdidas o en refugio tras el terremoto. Publica foto, zona y contacto, consulta la galería de casos y el mapa "Se busca". Del servicio de perfiles digitales QR HuellaScan.',
     href: 'https://www.huellascan.com/terremoto',
     instagram: 'https://instagram.com/huella_scan',
+    keywords: ['perros', 'gatos', 'veterinaria'],
   },
   {
     tag: 'Mascotas',
@@ -199,6 +204,7 @@ export const portales = [
     description:
       'Red comunitaria para reencontrar mascotas perdidas, encontradas o con necesidad médica tras el terremoto. Busca por zona en el mapa, reporta casos y accede a un directorio de clínicas veterinarias 24 h y fundaciones de rescate animal.',
     href: 'https://migenteve.com/',
+    keywords: ['perros', 'gatos', 'veterinaria'],
   },
   {
     tag: 'Insumos',

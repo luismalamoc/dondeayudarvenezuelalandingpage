@@ -17,6 +17,7 @@ export interface PortalRaw {
   href: string
   instagram?: string
   socials?: string[]
+  keywords?: string[]
 }
 
 export interface PeriodistaRaw extends PortalRaw {
@@ -143,6 +144,7 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
       items.map((item): DirectoryItem => {
         const socials = socialsFor(item)
         const tag = 'tag' in item ? item.tag : undefined
+        const keywords = 'keywords' in item ? (item.keywords ?? []) : []
         return {
           title: item.title,
           description: item.description,
@@ -152,7 +154,9 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
           categoria,
           domain: domainFromHref(item.href),
           letter: letterFor(item.title),
-          search: normalizeText(`${item.title} ${tag ?? ''} ${socials.map(handleFor).join(' ')}`),
+          search: normalizeText(
+            `${item.title} ${tag ?? ''} ${keywords.join(' ')} ${socials.map(handleFor).join(' ')}`,
+          ),
         }
       }),
     )

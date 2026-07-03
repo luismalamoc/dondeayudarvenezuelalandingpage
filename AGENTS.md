@@ -112,7 +112,7 @@ al **terremoto de junio de 2026**.
 Los enlaces viven en arreglos tipados exportados:
 
 - `acciones` (`AccionRaw`): botones principales. `{ title, description, href, instagram? }`.
-- `portales` (`PortalRaw`): "Otras formas de ayudar". `{ tag, title, description, href, instagram?, socials? }`.
+- `portales` (`PortalRaw`): "Otras formas de ayudar". `{ tag, title, description, href, instagram?, socials?, keywords? }`.
 - `otrasDonaciones` (`PortalRaw`): "Otras formas de donar".
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
 - `informacionAdicional` (`PortalRaw`): "Información adicional".
@@ -125,6 +125,20 @@ Notas:
 - Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en prensa).
   El componente detecta el ícono (Instagram, X, YouTube, sitio) automáticamente.
 - `PortalCard.astro` acepta `variant="alerta"` (rojo) para "Dónde NO donar".
+
+### `keywords` (búsqueda del directorio)
+
+Campo **opcional** `keywords?: string[]` que **solo alimenta el buscador** local
+(`buildDirectory()`); no se muestra en las tarjetas ni en los endpoints. El buscador
+indexa `título + tag + keywords + handles` (la descripción **no** se indexa, para no
+recargar el filtrado en el navegador del cliente).
+
+- Usa **1 a 4 keywords** por recurso; nunca más de 4.
+- **No repitas** palabras que ya estén en el título (ya se indexan).
+- **Evita genéricos** (`venezuela`, `terremoto`, `ayuda`, `donación`).
+- Prioriza **sinónimos que no aparecen** en el texto (p. ej. `sismo`, `mascotas`,
+  `psicólogo`) para mejorar la búsqueda sin inflar el índice.
+- Localiza los keywords por idioma (es: `mascotas`; en: `pets`).
 
 ### `prensa` vs `informacionAdicional` (regla)
 
