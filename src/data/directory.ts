@@ -8,6 +8,7 @@ export interface AccionRaw {
   description: string
   href: string
   instagram?: string
+  keywords?: string[]
 }
 
 export interface PortalRaw {
