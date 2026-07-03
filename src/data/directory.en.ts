@@ -172,6 +172,14 @@ export const portales = [
       'Initiative by the Faculty of Medicine of the Central University of Venezuela (UCV) with hundreds of volunteer doctors providing online care to citizens across Venezuela after the earthquake. Primary-care consultations and medical guidance (mild symptoms, medication doses, minor injuries); it does not handle life-threatening emergencies. Powered by the UMIA platform.',
     href: 'https://sosucv.umiasalud.com/',
   },
+  {
+    tag: 'Rescue',
+    title: 'Venezuela Rescate',
+    description:
+      'A citizen network by Bomberos USB to report, coordinate and assist in emergencies after the earthquake: report emergency zones (collapses, injured or trapped people), register or search for missing and found people, and check the consolidated list of hospitalized patients by hospital, status or need for help.',
+    href: 'https://venezuelarescate.com/',
+    instagram: 'https://www.instagram.com/bomberosusb/',
+  },
 ] satisfies PortalRaw[]
 
 export const otrasDonaciones = [
@@ -495,6 +503,38 @@ export const otrasDonaciones = [
     href: 'https://misionessalesianas.org/emergencia-terremotos-en-venezuela/',
     instagram: 'https://www.instagram.com/misionessalesianas/',
   },
+  {
+    tag: 'Victoria Venezuela',
+    title: 'Venezuela Earthquake Relief',
+    description:
+      'Victoria Venezuela Foundation, a 501(c)(3) organization based in Weston, Florida, has its own team on the ground delivering aid directly to displaced families alongside trusted local partners: food, water, medical supplies and shelter. Donations are tax-deductible in the U.S. and processed by Donorbox.',
+    href: 'https://victoriavenezuelafoundation.org/venezuela-earthquake-relief/',
+    instagram: 'https://www.instagram.com/victoriavenezuelafoundation/',
+  },
+  {
+    tag: 'Children',
+    title: 'Mamás con VZLA',
+    description:
+      "A network of volunteer mothers, founded by Dana Jiménez and incorporated as a nonprofit in Texas, protecting Venezuela's children after the earthquake. Through its NiñosSeguros VE platform it registers, verifies and safely reunites children separated from their families. It fundraises via GoFundMe to care for the most vulnerable.",
+    href: 'https://www.gofundme.com/f/emergency-fund-to-protect-venezuelas-earthquake-children',
+    instagram: 'https://www.instagram.com/mamasconvzla/',
+  },
+  {
+    tag: 'Food',
+    title: 'Cocinando por Venezuela',
+    description:
+      'A grassroots foundation born after the earthquake that, from its kitchen in Cumbres de Curumo (Caracas), prepares more than 3,000 meals a day for affected families in La Guaira, San Bernardino, El Junquito and other areas. It also delivers essential supplies and medical materials. It fundraises via GoFundMe, with a public, transparent donor wall.',
+    href: 'https://www.gofundme.com/f/ayudanos-a-alimentar-a-mas-de-2000-personas-diarias',
+    instagram: 'https://www.instagram.com/cocinandoxvzla/',
+  },
+  {
+    tag: 'Pets',
+    title: 'Mi Primer Rescate',
+    description:
+      'A Venezuelan animal rescue foundation caring for more than 100 rescued dogs and cats. Donations cover their food and medical care, all the more urgent amid the crisis left by the earthquake. It fundraises via GoFundMe.',
+    href: 'https://www.gofundme.com/f/support-mi-primer-rescates-100-rescued-pets',
+    instagram: 'https://www.instagram.com/miprimerrescate/',
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -636,6 +676,7 @@ export const informacionAdicional = [
       'Independent Venezuelan outlet covering the earthquake with verified data: casualty toll, rescue efforts, shelters and affected services, against disinformation and official silence.',
     href: 'https://efectococuyo.com/la-humanidad/semana-doblete-sismico-dicen-los-expertos/',
     instagram: 'https://www.instagram.com/efecto.cocuyo/',
+    socials: ['https://www.youtube.com/@EfectoCocuyo'],
   },
   {
     tag: 'Encyclopedia',
@@ -683,6 +724,47 @@ export const informacionAdicional = [
       "Report by El Pitazo, 'From morgue to morgue,' on the painful maze of families searching for their dead across morgues after the earthquakes.",
     href: 'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
     instagram: 'https://x.com/ElPitazoTV',
+  },
+  {
+    tag: 'International press',
+    title: 'The Washington Post',
+    description:
+      "A Washington Post publication, one of the leading U.S. newspapers, on the Venezuela earthquake: the international press's view of the scale of the emergency.",
+    href: 'https://www.instagram.com/p/DaQ_IkxjEKQ/',
+    instagram: 'https://www.instagram.com/washingtonpost/',
+  },
+  {
+    tag: 'Opinion',
+    title: 'CEDICE Libertad — Why Nations Fail',
+    description:
+      'A post by CEDICE Libertad, a Venezuelan free-market think tank, linking the earthquake tragedy to the thesis of the book "Why Nations Fail" by Acemoglu and Robinson: it argues that years of institutional decay left the country unable to respond to the emergency, and calls for solidarity and action among all.',
+    href: 'https://www.instagram.com/p/DaQ5CoOiF9a/',
+    instagram: 'https://www.instagram.com/cedicelibertad/',
+  },
+  {
+    tag: 'Human rights',
+    title: 'Derechos Humanos en Acción — 40 NGOs on La Guaira',
+    description:
+      'A statement by more than 40 Venezuelan organizations on the militarization of La Guaira state after the earthquake: they demand that the emergency response respect human rights, with civilian oversight, transparency and free access for medical staff, rescuers, journalists and humanitarian organizations. They recall the abuses of the 1999 Vargas mudslide so they are not repeated.',
+    href: 'https://derechoshumanosenaccion.org/40-ong-emergencia-humanitaria-en-la-guairaante-la-militarizacion-la-respuesta-debe-respetar-derechos-humanos/',
+    instagram: 'https://www.instagram.com/ddhhenaccion/',
+  },
+  {
+    tag: 'Civil society',
+    title: 'Laboratorio de Paz — Under threat',
+    description:
+      "An analysis by Laboratorio de Paz on how civil organizations survive under authoritarian rule, with lessons from Turkey, Hong Kong and China. It helps make sense of the environment of repression and persecution in which the volunteers and NGOs responding to Venezuela's earthquake emergency operate today.",
+    href: 'https://labpaz.org/2025/04/29/bajo-amenaza-como-sobreviven-las-organizaciones-civiles-en-contextos-autoritarios/',
+    instagram: 'https://www.instagram.com/lab.paz.ve/',
+  },
+  {
+    tag: 'Analysis',
+    title: 'Guacamaya — Information that saves lives',
+    description:
+      'A report by Guacamaya, a Venezuelan analysis outlet, on how citizens filled the information vacuum after the earthquake: with no official figures on the missing, citizen platforms emerged and social media became the main channel to coordinate rescues and donations, along with its risks of misinformation.',
+    href: 'https://guacamayave.com/informacion-que-salva-vidas-como-venezuela-se-comunica-tras-el-terremoto-ante-el-vacio-informativo/',
+    instagram: 'https://www.instagram.com/theguacamayave/',
+    socials: ['https://x.com/theguacamayave'],
   },
 ] satisfies PortalRaw[]
 
@@ -829,5 +911,35 @@ export const prensa = [
     href: 'https://x.com/rcamachovzla',
     x: 'https://x.com/rcamachovzla',
     instagram: 'https://www.instagram.com/rcamachovzla',
+  },
+  {
+    tag: 'Journalist',
+    title: 'Mariana Atencio',
+    description:
+      "Venezuelan journalist with an international profile covering Venezuela's current affairs and the earthquake emergency; she publishes on X, Instagram and her YouTube channel.",
+    href: 'https://x.com/marianaatencio',
+    x: 'https://x.com/marianaatencio',
+    instagram: 'https://www.instagram.com/marianaatencio/',
+    youtube: 'https://www.youtube.com/@Mariana_atencio',
+    website: 'https://www.marianaatencio.com/',
+  },
+  {
+    tag: 'Journalist',
+    title: 'Orlando Avendaño',
+    description:
+      "Venezuelan journalist and writer analyzing Venezuela's current affairs and the earthquake emergency; active on X and Instagram.",
+    href: 'https://x.com/orlvndoa',
+    x: 'https://x.com/orlvndoa',
+    instagram: 'https://www.instagram.com/ojavendano/',
+  },
+  {
+    tag: 'Journalist',
+    title: 'Andreína Ramos',
+    description:
+      "Journalist reporting on the earthquake emergency and Venezuela's current affairs on Instagram and X, and through her Ponte al Día News channel on YouTube.",
+    href: 'https://x.com/aramoss8',
+    x: 'https://x.com/aramoss8',
+    instagram: 'https://www.instagram.com/aramos8/',
+    youtube: 'https://www.youtube.com/@pontealdianews',
   },
 ] satisfies PeriodistaRaw[]

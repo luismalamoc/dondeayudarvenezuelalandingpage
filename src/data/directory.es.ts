@@ -173,6 +173,14 @@ export const portales = [
       'Iniciativa de la Facultad de Medicina de la Universidad Central de Venezuela (UCV) con cientos de médicos voluntarios que atienden en línea a ciudadanos en toda Venezuela tras el terremoto. Consultas de atención primaria y orientación médica (síntomas leves, dosis de medicamentos, heridas menores); no atiende emergencias de riesgo vital. Impulsada con la plataforma UMIA.',
     href: 'https://sosucv.umiasalud.com/',
   },
+  {
+    tag: 'Rescate',
+    title: 'Venezuela Rescate',
+    description:
+      'Red ciudadana de los Bomberos USB para reportar, coordinar y asistir en emergencias tras el terremoto: reporta zonas de emergencia (derrumbes, heridos o atrapados), registra o busca personas desaparecidas y encontradas, y consulta el listado consolidado de pacientes hospitalizados por hospital, estado o necesidad de ayuda.',
+    href: 'https://venezuelarescate.com/',
+    instagram: 'https://www.instagram.com/bomberosusb/',
+  },
 ] satisfies PortalRaw[]
 
 export const otrasDonaciones = [
@@ -496,6 +504,38 @@ export const otrasDonaciones = [
     href: 'https://misionessalesianas.org/emergencia-terremotos-en-venezuela/',
     instagram: 'https://www.instagram.com/misionessalesianas/',
   },
+  {
+    tag: 'Victoria Venezuela',
+    title: 'Venezuela Earthquake Relief',
+    description:
+      'Victoria Venezuela Foundation, organización 501(c)(3) con sede en Weston (Florida), tiene a su propio equipo en el terreno entregando ayuda directa a las familias desplazadas junto a socios locales de confianza: alimentos, agua, insumos médicos y refugio. Las donaciones son deducibles de impuestos en EE. UU. y se procesan por Donorbox.',
+    href: 'https://victoriavenezuelafoundation.org/venezuela-earthquake-relief/',
+    instagram: 'https://www.instagram.com/victoriavenezuelafoundation/',
+  },
+  {
+    tag: 'Niñez',
+    title: 'Mamás con VZLA',
+    description:
+      'Red de madres voluntarias, fundada por Dana Jiménez y constituida como organización sin fines de lucro en Texas, que protege a la niñez de Venezuela tras el terremoto. Con su plataforma NiñosSeguros VE registra, verifica y reunifica de forma segura a niños separados de sus familias. Recauda por GoFundMe para atender a los más vulnerables.',
+    href: 'https://www.gofundme.com/f/emergency-fund-to-protect-venezuelas-earthquake-children',
+    instagram: 'https://www.instagram.com/mamasconvzla/',
+  },
+  {
+    tag: 'Comida',
+    title: 'Cocinando por Venezuela',
+    description:
+      'Fundación solidaria nacida tras el terremoto que, desde su cocina en Cumbres de Curumo (Caracas), prepara más de 3.000 comidas diarias para las familias afectadas en La Guaira, San Bernardino, El Junquito y otras zonas. También entrega insumos de primera necesidad y material médico. Recauda por GoFundMe, con un muro de donantes público y transparente.',
+    href: 'https://www.gofundme.com/f/ayudanos-a-alimentar-a-mas-de-2000-personas-diarias',
+    instagram: 'https://www.instagram.com/cocinandoxvzla/',
+  },
+  {
+    tag: 'Mascotas',
+    title: 'Mi Primer Rescate',
+    description:
+      'Fundación venezolana de rescate animal que cuida a más de 100 perros y gatos rescatados. Las donaciones cubren su alimento y atención médica, aún más urgentes con la crisis que dejó el terremoto. Recauda por GoFundMe.',
+    href: 'https://www.gofundme.com/f/support-mi-primer-rescates-100-rescued-pets',
+    instagram: 'https://www.instagram.com/miprimerrescate/',
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -637,6 +677,7 @@ export const informacionAdicional = [
       'Medio independiente venezolano que cubre el terremoto con datos verificados: balance de víctimas, labores de rescate, refugios y servicios afectados, frente a la desinformación y el silencio oficial.',
     href: 'https://efectococuyo.com/la-humanidad/semana-doblete-sismico-dicen-los-expertos/',
     instagram: 'https://www.instagram.com/efecto.cocuyo/',
+    socials: ['https://www.youtube.com/@EfectoCocuyo'],
   },
   {
     tag: 'Enciclopedia',
@@ -684,6 +725,47 @@ export const informacionAdicional = [
       'Reportaje de El Pitazo, «De morgue en morgue», sobre el doloroso laberinto de las familias que buscan a sus muertos entre morgues después de los terremotos.',
     href: 'https://elpitazo.net/regiones/gran-caracas/de-morgue-en-morgue-el-doloroso-laberinto-de-buscar-a-los-muertos-despues-de-los-terremotos/',
     instagram: 'https://x.com/ElPitazoTV',
+  },
+  {
+    tag: 'Prensa internacional',
+    title: 'The Washington Post',
+    description:
+      'Publicación de The Washington Post, diario estadounidense de referencia, sobre el terremoto de Venezuela: la mirada de la prensa internacional a la magnitud de la emergencia.',
+    href: 'https://www.instagram.com/p/DaQ_IkxjEKQ/',
+    instagram: 'https://www.instagram.com/washingtonpost/',
+  },
+  {
+    tag: 'Opinión',
+    title: 'CEDICE Libertad — ¿Por qué fracasan los países?',
+    description:
+      'Publicación de CEDICE Libertad, think tank venezolano del libre mercado, que vincula la tragedia del terremoto con la tesis del libro «Por qué fracasan los países» de Acemoglu y Robinson: sostiene que el deterioro institucional de los últimos años dejó al país sin capacidad para responder a la emergencia y llama a la acción solidaria entre todos.',
+    href: 'https://www.instagram.com/p/DaQ5CoOiF9a/',
+    instagram: 'https://www.instagram.com/cedicelibertad/',
+  },
+  {
+    tag: 'Derechos humanos',
+    title: 'Derechos Humanos en Acción — 40 ONG por La Guaira',
+    description:
+      'Comunicado de más de 40 organizaciones venezolanas ante la militarización del estado La Guaira tras el terremoto: exigen que la respuesta de emergencia respete los derechos humanos, con conducción civil, transparencia y acceso libre para personal médico, rescatistas, periodistas y organizaciones humanitarias. Recuerdan los abusos del deslave de Vargas de 1999 para que no se repitan.',
+    href: 'https://derechoshumanosenaccion.org/40-ong-emergencia-humanitaria-en-la-guairaante-la-militarizacion-la-respuesta-debe-respetar-derechos-humanos/',
+    instagram: 'https://www.instagram.com/ddhhenaccion/',
+  },
+  {
+    tag: 'Sociedad civil',
+    title: 'Laboratorio de Paz — Bajo amenaza',
+    description:
+      'Análisis del Laboratorio de Paz sobre cómo sobreviven las organizaciones civiles en contextos autoritarios, con lecciones de Turquía, Hong Kong y China. Ayuda a entender el entorno de represión y persecución en el que hoy operan los voluntarios y las ONG que atienden la emergencia del terremoto en Venezuela.',
+    href: 'https://labpaz.org/2025/04/29/bajo-amenaza-como-sobreviven-las-organizaciones-civiles-en-contextos-autoritarios/',
+    instagram: 'https://www.instagram.com/lab.paz.ve/',
+  },
+  {
+    tag: 'Análisis',
+    title: 'Guacamaya — Información que salva vidas',
+    description:
+      'Reportaje de Guacamaya, medio venezolano de análisis, sobre cómo los ciudadanos llenaron el vacío informativo tras el terremoto: ante la falta de cifras oficiales de personas desaparecidas, surgieron plataformas ciudadanas y las redes sociales se volvieron el principal canal para coordinar rescates y donaciones, con sus riesgos de desinformación.',
+    href: 'https://guacamayave.com/informacion-que-salva-vidas-como-venezuela-se-comunica-tras-el-terremoto-ante-el-vacio-informativo/',
+    instagram: 'https://www.instagram.com/theguacamayave/',
+    socials: ['https://x.com/theguacamayave'],
   },
 ] satisfies PortalRaw[]
 
@@ -830,5 +912,35 @@ export const prensa = [
     href: 'https://x.com/rcamachovzla',
     x: 'https://x.com/rcamachovzla',
     instagram: 'https://www.instagram.com/rcamachovzla',
+  },
+  {
+    tag: 'Periodista',
+    title: 'Mariana Atencio',
+    description:
+      'Periodista venezolana de proyección internacional que cubre la actualidad de Venezuela y la emergencia del terremoto; publica en X, Instagram y su canal de YouTube.',
+    href: 'https://x.com/marianaatencio',
+    x: 'https://x.com/marianaatencio',
+    instagram: 'https://www.instagram.com/marianaatencio/',
+    youtube: 'https://www.youtube.com/@Mariana_atencio',
+    website: 'https://www.marianaatencio.com/',
+  },
+  {
+    tag: 'Periodista',
+    title: 'Orlando Avendaño',
+    description:
+      'Periodista y escritor venezolano que analiza la actualidad de Venezuela y la emergencia del terremoto; activo en X e Instagram.',
+    href: 'https://x.com/orlvndoa',
+    x: 'https://x.com/orlvndoa',
+    instagram: 'https://www.instagram.com/ojavendano/',
+  },
+  {
+    tag: 'Periodista',
+    title: 'Andreína Ramos',
+    description:
+      'Periodista que reporta sobre la emergencia del terremoto y la actualidad de Venezuela en Instagram y X, y a través de su canal Ponte al Día News en YouTube.',
+    href: 'https://x.com/aramoss8',
+    x: 'https://x.com/aramoss8',
+    instagram: 'https://www.instagram.com/aramos8/',
+    youtube: 'https://www.youtube.com/@pontealdianews',
   },
 ] satisfies PeriodistaRaw[]
