@@ -139,6 +139,13 @@ export const portales = [
     instagram: 'https://x.com/AccesoLibreRed',
   },
   {
+    tag: 'Emergency map',
+    title: 'Unidos Venezuela',
+    description:
+      'Live map gathering emergency reports after the earthquake from multiple sources: filter by type and state, contribute data and browse the resource directory. It offers a public API and explains how it works.',
+    href: 'https://unidosvenezuela.io/',
+  },
+  {
     tag: 'Centers & shelters',
     title: 'AcopioVE',
     description:
@@ -597,6 +604,14 @@ export const advertencias = [
 ] satisfies PortalRaw[]
 
 export const informacionAdicional = [
+  {
+    tag: 'Internet Society',
+    title: 'Connectivity Is a Lifeline',
+    description:
+      'Internet Society examines how the earthquake damaged the country’s already deteriorated Internet infrastructure —including a break in a submarine cable— and why connectivity is vital to coordinate rescues, locate people and distribute aid. It details the work of its partner Colnodo and the Venezuela Chapter to restore networks with solar panels and satellite connectivity.',
+    href: 'https://www.internetsociety.org/blog/2026/07/connectivity-is-a-lifeline-in-venezuelas-humanitarian-emergency/',
+    socials: ['https://x.com/internetsociety'],
+  },
   {
     tag: 'U.S. Department of State',
     title: 'Responding to Venezuela Earthquakes',

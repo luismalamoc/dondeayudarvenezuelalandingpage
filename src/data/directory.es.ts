@@ -140,6 +140,13 @@ export const portales = [
     instagram: 'https://x.com/AccesoLibreRed',
   },
   {
+    tag: 'Mapa de emergencia',
+    title: 'Unidos Venezuela',
+    description:
+      'Mapa en vivo que reúne reportes de la emergencia tras el terremoto a partir de múltiples fuentes: filtra por tipo y estado, aporta datos y consulta el directorio de recursos. Ofrece una API pública y explica cómo funciona.',
+    href: 'https://unidosvenezuela.io/',
+  },
+  {
     tag: 'Acopios y refugios',
     title: 'AcopioVE',
     description:
@@ -598,6 +605,14 @@ export const advertencias = [
 ] satisfies PortalRaw[]
 
 export const informacionAdicional = [
+  {
+    tag: 'Internet Society',
+    title: 'La conectividad como salvavidas',
+    description:
+      'Internet Society analiza cómo el terremoto dañó la ya deteriorada infraestructura de internet del país —incluida la ruptura de un cable submarino— y por qué la conectividad es vital para coordinar rescates, ubicar personas y distribuir ayuda. Detalla el trabajo de su socio Colnodo y del Capítulo Venezuela para restablecer redes con paneles solares y conexión satelital.',
+    href: 'https://www.internetsociety.org/blog/2026/07/connectivity-is-a-lifeline-in-venezuelas-humanitarian-emergency/',
+    socials: ['https://x.com/internetsociety'],
+  },
   {
     tag: 'U.S. Department of State',
     title: 'Responding to Venezuela Earthquakes',
