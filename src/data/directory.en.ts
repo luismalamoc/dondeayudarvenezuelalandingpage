@@ -647,6 +647,15 @@ export const informacionAdicional = [
     instagram: 'https://www.instagram.com/amnistia',
   },
   {
+    tag: 'Journalism',
+    title: 'TalCual — Bureaucracy, censorship and political control',
+    description:
+      'Report by TalCual, an independent Venezuelan outlet founded by Teodoro Petkoff, on the first week after the quakes: shortage of heavy machinery, obstacles to the entry and work of international rescuers, dismantling of neighborhood collection centers and harassment of the press. The regime blocks its website.',
+    href: 'https://talcualdigital.com/burocracia-censura-y-control-politico-marcan-la-primera-semana-tras-los-terremotos/',
+    instagram: 'https://www.instagram.com/talcualdigital',
+    socials: ['https://x.com/DiarioTalCual', 'https://www.youtube.com/@talcual.digital'],
+  },
+  {
     tag: 'Analysis',
     title: 'Caracas Chronicles',
     description:

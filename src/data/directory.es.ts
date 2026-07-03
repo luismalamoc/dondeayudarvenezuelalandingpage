@@ -648,6 +648,15 @@ export const informacionAdicional = [
     instagram: 'https://www.instagram.com/amnistia',
   },
   {
+    tag: 'Periodismo',
+    title: 'TalCual — Burocracia, censura y control político',
+    description:
+      'Reportaje de TalCual, medio venezolano independiente fundado por Teodoro Petkoff, sobre la primera semana tras los sismos: escasez de maquinaria pesada, trabas al ingreso y la operación de rescatistas internacionales, desmantelamiento de centros de acopio vecinales y hostigamiento a la prensa. El régimen bloquea su web.',
+    href: 'https://talcualdigital.com/burocracia-censura-y-control-politico-marcan-la-primera-semana-tras-los-terremotos/',
+    instagram: 'https://www.instagram.com/talcualdigital',
+    socials: ['https://x.com/DiarioTalCual', 'https://www.youtube.com/@talcual.digital'],
+  },
+  {
     tag: 'Análisis',
     title: 'Caracas Chronicles',
     description:
