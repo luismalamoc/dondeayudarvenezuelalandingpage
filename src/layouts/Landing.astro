@@ -2,7 +2,7 @@
 import PortalCard from '../components/PortalCard.astro'
 import Directory from '../components/Directory.tsx'
 import { getContent, buildDirectory, type Locale } from '../data/directory'
-import { getUi, getMeta, localizedPath } from '../i18n/ui'
+import { getUi, getMeta, localizedPath, aboutPath } from '../i18n/ui'
 import { withUtm } from '../lib/links'
 import '../styles/global.css'
 
@@ -410,22 +410,10 @@ const jsonLd = {
               d="M12 21s-6.716-4.35-9.428-8.06C.86 10.223 1.05 6.94 3.343 5.05c2.02-1.66 4.79-1.2 6.303.42L12 7.8l2.354-2.33c1.513-1.62 4.283-2.08 6.303-.42 2.293 1.89 2.483 5.173.771 7.89C18.716 16.65 12 21 12 21z"
             ></path>
           </svg>
-          <span class="sr-only">{ui.footerHeartSr}</span>{ui.footerAudit}
-          <a
-            href="https://github.com/luismalamoc/dondeayudarvenezuelalandingpage"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-semibold text-slate-600 hover:text-navy">{ui.footerGithub}</a
-          >{ui.footerContact}
-          <a
-            href="mailto:luismalamoc@gmail.com"
-            class="font-semibold text-slate-600 hover:text-navy">luismalamoc@gmail.com</a
-          >{ui.footerContactAlt}<a
-            href="https://www.instagram.com/luismalamoc/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-semibold text-slate-600 hover:text-navy">Instagram</a
-          >.
+          <span class="sr-only">{ui.footerHeartSr}</span> —
+          <a href={aboutPath(locale)} class="font-semibold text-slate-600 hover:text-navy"
+            >{ui.footerSeeAbout}</a
+          >
         </p>
       </div>
     </footer>

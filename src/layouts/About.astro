@@ -1,0 +1,186 @@
+---
+import { getUi, getMeta, getAbout, aboutPath, type Locale } from '../i18n/ui'
+import '../styles/global.css'
+
+interface Props {
+  locale: Locale
+}
+
+const { locale } = Astro.props
+const ui = getUi(locale)
+const meta = getMeta(locale)
+const about = getAbout(locale)
+
+const site = 'https://dondeayudarvenezuela.com'
+const canonical = `${site}${aboutPath(locale)}`
+const esUrl = `${site}/acerca/`
+const enUrl = `${site}/en/about/`
+const homeHref = locale === 'en' ? '/en/' : '/'
+---
+
+<!doctype html>
+<html lang={ui.htmlLang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{about.metaTitle}</title>
+    <meta name="description" content={about.metaDescription} />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="es" href={esUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="x-default" href={esUrl} />
+    <meta name="theme-color" content="#071a3d" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={meta.siteName} />
+    <meta property="og:title" content={about.metaTitle} />
+    <meta property="og:description" content={about.metaDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={ui.ogLocale} />
+    <meta property="og:locale:alternate" content={ui.ogLocaleAlternate} />
+  </head>
+
+  <body class="flex min-h-screen flex-col text-slate-800">
+    <a
+      href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-navy focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-amarillo"
+    >
+      {ui.skipToContent}
+    </a>
+    <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+      <div class="mx-auto flex max-w-5xl items-center gap-3 px-4 py-4 sm:px-6">
+        <a href={homeHref} class="flex items-center gap-3">
+          <span class="grid size-10 shrink-0 place-items-center rounded-md bg-amarillo text-navy">
+            <svg
+              class="size-6"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M11 14h2a3 3 0 0 0 0-6h-3l-3 3M7 16l3 3 7-7M5 11l3-3"></path>
+            </svg>
+          </span>
+          <span class="hidden text-lg font-black text-navy sm:inline">{ui.brand}</span>
+        </a>
+        <nav
+          aria-label={ui.langSwitchLabel}
+          class="ml-auto flex items-center rounded-full border border-slate-200 bg-white p-0.5 text-xs font-bold"
+        >
+          <a
+            href="/acerca/"
+            aria-current={locale === 'es' ? 'page' : undefined}
+            class={`rounded-full px-2.5 py-1 transition ${locale === 'es' ? 'bg-navy text-white' : 'text-slate-500 hover:text-navy'}`}
+          >
+            ES
+          </a>
+          <a
+            href="/en/about/"
+            aria-current={locale === 'en' ? 'page' : undefined}
+            class={`rounded-full px-2.5 py-1 transition ${locale === 'en' ? 'bg-navy text-white' : 'text-slate-500 hover:text-navy'}`}
+          >
+            EN
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" tabindex="-1" class="flex-1">
+      <section class="mx-auto w-full max-w-3xl px-4 pt-12 pb-16 sm:px-6 sm:pt-16">
+        <p class="text-sm font-bold tracking-wide text-slate-500 uppercase">{about.eyebrow}</p>
+        <h1 class="mt-3 text-3xl leading-tight font-black text-navy sm:text-4xl">
+          {about.heading}
+        </h1>
+        <p class="mt-5 text-base leading-7 text-slate-600 sm:text-lg">{about.intro}</p>
+        <p class="mt-3 text-base leading-7 text-slate-600">
+          {about.altBefore}
+          <a
+            href="https://www.wheretohelpvenezuela.com/"
+            class="font-semibold text-navy underline hover:text-navy-700">{about.altLink}</a
+          >{about.altAfter}
+        </p>
+
+        <h2 class="mt-10 text-2xl font-black text-navy">{about.openHeading}</h2>
+        <p class="mt-3 text-base leading-7 text-slate-600">
+          {about.openBefore}
+          <a
+            href="https://github.com/luismalamoc/dondeayudarvenezuelalandingpage"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-navy underline hover:text-navy-700">{about.openLink}</a
+          >{about.openAfter}
+        </p>
+
+        <h2 class="mt-10 text-2xl font-black text-navy">{about.aiHeading}</h2>
+        <p class="mt-3 text-base leading-7 text-slate-600">
+          {about.aiBefore}
+          <a href={about.aiJsonLink} class="font-semibold text-navy underline hover:text-navy-700"
+            >{about.aiJsonLink}</a
+          >{about.aiMid}
+          <a href={about.aiLlmsLink} class="font-semibold text-navy underline hover:text-navy-700"
+            >{about.aiLlmsLink}</a
+          >{about.aiAfter}
+        </p>
+
+        <h2 class="mt-10 text-2xl font-black text-navy">{about.contactHeading}</h2>
+        <p class="mt-3 text-base leading-7 text-slate-600">
+          {about.contactBefore}
+          <a
+            href="mailto:luismalamoc@gmail.com"
+            class="font-semibold text-navy underline hover:text-navy-700">luismalamoc@gmail.com</a
+          >{about.contactMid}
+          <a
+            href="https://www.instagram.com/luismalamoc/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-semibold text-navy underline hover:text-navy-700">Instagram</a
+          >{about.contactAfter}
+        </p>
+
+        <p class="mt-10">
+          <a
+            href={homeHref}
+            class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+          >
+            {about.backHome}
+          </a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="mt-4 border-t border-slate-200 bg-white">
+      <div class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+        <p class="text-xs leading-5 text-slate-500">
+          {ui.footerMadeWith}&nbsp;
+          <svg
+            class="inline size-3.5 align-[-2px] text-red-500"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 21s-6.716-4.35-9.428-8.06C.86 10.223 1.05 6.94 3.343 5.05c2.02-1.66 4.79-1.2 6.303.42L12 7.8l2.354-2.33c1.513-1.62 4.283-2.08 6.303-.42 2.293 1.89 2.483 5.173.771 7.89C18.716 16.65 12 21 12 21z"
+            ></path>
+          </svg>
+          <span class="sr-only">{ui.footerHeartSr}</span> —
+          <a href={aboutPath(locale)} class="font-semibold text-slate-600 hover:text-navy"
+            >{ui.footerSeeAbout}</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
