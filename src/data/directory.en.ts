@@ -54,6 +54,13 @@ export const portales = [
     instagram: 'https://www.instagram.com/psfvenezuela/',
   },
   {
+    tag: 'Mental health',
+    title: 'Contigo Venezuela',
+    description:
+      'Network of over 340 volunteer therapists from Venezuela, Latin America and Spain offering free, confidential emotional support after the earthquake via WhatsApp, Zoom or call. Fill out a form and they contact you within 48 hours; no cost, no account needed. It also offers telemedicine. It is not a substitute for emergency services.',
+    href: 'https://contigo-venezuela.netlify.app/',
+  },
+  {
     tag: 'Near you',
     title: 'VZLA Ayuda',
     description: 'Request or offer help near you, with no accounts and instantly.',
@@ -144,6 +151,24 @@ export const portales = [
     description:
       'Live map gathering emergency reports after the earthquake from multiple sources: filter by type and state, contribute data and browse the resource directory. It offers a public API and explains how it works.',
     href: 'https://unidosvenezuela.io/',
+  },
+  {
+    tag: 'Buildings',
+    title: 'Data Proven — Buildings',
+    description:
+      'Citizen directory that centralizes reports of buildings affected by the earthquake: last sign of life, associated people, recent events and what is needed (machinery, rescuers, supplies) at each site. It includes a collaborative map. Every case must be confirmed in the field.',
+    href: 'https://venezuela.dataproven.org/edificios',
+  },
+  {
+    tag: 'Structural assessment',
+    title: 'SismoAyuda VE',
+    description:
+      'Post-earthquake structural assessment platform: report your building with its address and photos of the damage, and a volunteer civil engineer or architect reviews it under ATC-20 and EMS-98 standards and emails you a habitability report. Free and no registration; it also lets you report damage to the water service. An initiative by Hacha y Machete. It is a preliminary guidance, not a substitute for the official on-site inspection.',
+    href: 'https://www.sismoayudave.com/',
+    socials: [
+      'https://www.instagram.com/hacha.machete/',
+      'https://www.instagram.com/adrireyes.bim/',
+    ],
   },
   {
     tag: 'Centers & shelters',
@@ -751,6 +776,14 @@ export const informacionAdicional = [
     description:
       "Venezuelan NGO for digital verification and investigation (OSINT). It debunks disinformation about the earthquake —such as inflated death tolls or the 'seismic doublet'— so you can decide and donate with real data, not rumors or lies.",
     href: 'https://www.cazadores.info/usgs-10-100-mil-estimacion/',
+    instagram: 'https://www.instagram.com/cazamosfakenews/',
+  },
+  {
+    tag: 'Fact-checking',
+    title: 'Cazadores de Fake News — Hoax logbook',
+    description:
+      'Continuously updated logbook by Cazadores de Fake News gathering the most viral hoaxes after the June 24 earthquake: videogame clips and footage from other countries passed off as real, AI-generated images, fake official statements and scams. Each debunk relies on official sources, synthetic-content detection and reverse image search.',
+    href: 'https://www.cazadores.info/bitacora-terremotos-del-24-de-junio-en-venezuela/',
     instagram: 'https://www.instagram.com/cazamosfakenews/',
   },
   {
