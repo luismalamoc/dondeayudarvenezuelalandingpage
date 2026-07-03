@@ -457,6 +457,13 @@ export const otrasDonaciones = [
     instagram: 'https://www.instagram.com/alianzaxvenezuela/',
   },
   {
+    tag: 'Educación',
+    title: 'FIFA Global Citizen Education Fund',
+    description:
+      'Fondo de educación de FIFA y Global Citizen, con Shakira como portavoz, que asignó 500.000 dólares para reincorporar a las aulas a niños en Venezuela cuya escolaridad se interrumpió por los sismos. Súmate al llamado para apoyar a estudiantes y docentes en la reconstrucción.',
+    href: 'https://www.globalcitizen.org/es/connect/join-shakiras-call/',
+  },
+  {
     tag: 'Rescate USAR',
     title: 'Bomberos de Chile',
     description:

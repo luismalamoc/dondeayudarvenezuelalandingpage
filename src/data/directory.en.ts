@@ -456,6 +456,13 @@ export const otrasDonaciones = [
     instagram: 'https://www.instagram.com/alianzaxvenezuela/',
   },
   {
+    tag: 'Education',
+    title: 'FIFA Global Citizen Education Fund',
+    description:
+      'Education fund by FIFA and Global Citizen, with Shakira as spokesperson, that allocated $500,000 to bring children in Venezuela whose schooling was interrupted by the earthquakes back to the classroom. Join the call to support students and teachers in the recovery.',
+    href: 'https://www.globalcitizen.org/es/connect/join-shakiras-call/',
+  },
+  {
     tag: 'USAR rescue',
     title: 'Firefighters of Chile',
     description:

@@ -179,3 +179,4 @@ actualizan solos en el build. No dupliques datos en ellos manualmente.
 
 - Verifica en qué rama estás antes de commitear (`git branch --show-current`).
 - No hagas `push`, `merge` ni operaciones destructivas sin que el usuario lo pida.
+- Nunca uses `git commit --amend` ni reescribas commits existentes; si hace falta, crea un commit nuevo.
