@@ -114,6 +114,14 @@ export const portales = [
     instagram: 'https://www.instagram.com/apoyavenezuela.app/',
   },
   {
+    tag: 'Link directory',
+    title: 'SOS Guía',
+    description:
+      'Directory gathering hundreds of links after the earthquake: search and reporting of people, hospitals and relief networks, verified donations, live earthquakes and aftershocks, emergency lines and aid from Spain, the United States and Colombia. It includes an earthquake survival guide. SOSguia.com redirects to this portal.',
+    href: 'https://vzla.invertronico.com/',
+    instagram: 'https://www.instagram.com/lnvertronico',
+  },
+  {
     tag: 'Citizen map',
     title: 'terremotoVE',
     description:
