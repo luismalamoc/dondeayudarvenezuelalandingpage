@@ -76,6 +76,14 @@ export const portales = [
     href: 'https://ayudaencamino.com/',
   },
   {
+    tag: 'Mano a mano',
+    title: 'Da una Mano',
+    description:
+      'Plataforma que coordina ayuda humanitaria en Venezuela tras el terremoto: conecta a quien necesita con quien puede dar y evita el desperdicio. Publica una solicitud o explora las existentes filtrando por municipio, categoría y estado; ofrece tu ayuda y coordinen la entrega por WhatsApp. No administra dinero ni insumos.',
+    href: 'https://daunamano.com/',
+    instagram: 'https://www.instagram.com/daunamano.ve/',
+  },
+  {
     tag: 'Centros de acopio',
     title: 'Te Ayudo Venezuela',
     description:
@@ -97,6 +105,7 @@ export const portales = [
     description:
       'Plataforma comunitaria con un mapa en vivo de la emergencia: busca o reporta desaparecidos, avisa que estás a salvo, reporta edificios dañados, pide ayuda u ofrece tu apoyo y encuentra centros de acopio. Iniciativa ciudadana independiente.',
     href: 'https://terremoto.hazlohoy.org/',
+    instagram: 'https://www.instagram.com/terremoto.hazlohoy/',
   },
   {
     tag: 'Donar seguro',
@@ -407,6 +416,15 @@ export const otrasDonaciones = [
     instagram: 'https://www.instagram.com/wckitchen/',
   },
   {
+    tag: 'Sun.Risas',
+    title: 'Venezuela Earthquake Relief',
+    description:
+      'Sun.Risas Inc, organización 501(c)(3) con sede en Doral (Florida), activa su red de respuesta de emergencia tras el terremoto. Junto a aliados y voluntarios locales entrega recursos esenciales y coordina la ayuda para las comunidades más afectadas.',
+    href: 'https://fundraise.sunrisas.org/campaign/815513/donate',
+    instagram: 'https://www.instagram.com/sun.risas/',
+    socials: ['https://www.sunrisas.org/'],
+  },
+  {
     tag: 'Fondo funerario',
     title: 'PANA Fondo Funerario',
     description:
@@ -429,6 +447,14 @@ export const otrasDonaciones = [
       'ONG internacional de ayuda humanitaria con oficina en Venezuela y amplia experiencia en sismos y desastres. Ante el terremoto canaliza ayuda directa: rescate, agua segura, alimentos y atención a las familias afectadas.',
     href: 'https://donate.cadena.ngo/campaign/815508/donate',
     instagram: 'https://www.instagram.com/cadenainternational/',
+  },
+  {
+    tag: 'Desde Argentina',
+    title: 'Red de Ayuda a Venezuela',
+    description:
+      'Iniciativa de Alianza por Venezuela (organización de venezolanos en Argentina) que articula campañas solidarias para la respuesta al terremoto. Alianza no recibe ni administra donaciones: los fondos se transfieren directamente a las cuentas oficiales de ACNUR para alojamiento temporal, artículos de primera necesidad y protección de las comunidades afectadas.',
+    href: 'https://alianzaporvenezuela.org/red-de-ayuda-a-venezuela/',
+    instagram: 'https://www.instagram.com/alianzaxvenezuela/',
   },
   {
     tag: 'Rescate USAR',

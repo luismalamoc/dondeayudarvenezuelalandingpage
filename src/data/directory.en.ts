@@ -75,6 +75,14 @@ export const portales = [
     href: 'https://ayudaencamino.com/',
   },
   {
+    tag: 'Hand to hand',
+    title: 'Da una Mano',
+    description:
+      'Platform that coordinates humanitarian aid in Venezuela after the earthquake: it connects those in need with those who can give and avoids waste. Post a request or browse existing ones filtering by municipality, category and status; offer your help and coordinate delivery via WhatsApp. It does not handle money or supplies.',
+    href: 'https://daunamano.com/',
+    instagram: 'https://www.instagram.com/daunamano.ve/',
+  },
+  {
     tag: 'Collection centers',
     title: 'Te Ayudo Venezuela',
     description:
@@ -96,6 +104,7 @@ export const portales = [
     description:
       'Community platform with a live emergency map: search for or report missing people, let others know you are safe, report damaged buildings, ask for help or offer your support, and find collection centers. An independent citizen initiative.',
     href: 'https://terremoto.hazlohoy.org/',
+    instagram: 'https://www.instagram.com/terremoto.hazlohoy/',
   },
   {
     tag: 'Donate safely',
@@ -406,6 +415,15 @@ export const otrasDonaciones = [
     instagram: 'https://www.instagram.com/wckitchen/',
   },
   {
+    tag: 'Sun.Risas',
+    title: 'Venezuela Earthquake Relief',
+    description:
+      'Sun.Risas Inc, a 501(c)(3) organization based in Doral (Florida), is activating its emergency response network after the earthquake. Together with trusted local partners and volunteers, it delivers essential resources and coordinates relief for the most affected communities.',
+    href: 'https://fundraise.sunrisas.org/campaign/815513/donate',
+    instagram: 'https://www.instagram.com/sun.risas/',
+    socials: ['https://www.sunrisas.org/'],
+  },
+  {
     tag: 'Funeral fund',
     title: 'PANA Fondo Funerario',
     description:
@@ -428,6 +446,14 @@ export const otrasDonaciones = [
       'International humanitarian aid NGO with an office in Venezuela and extensive experience in earthquakes and disasters. Facing the earthquake it channels direct aid: rescue, safe water, food and care for affected families.',
     href: 'https://donate.cadena.ngo/campaign/815508/donate',
     instagram: 'https://www.instagram.com/cadenainternational/',
+  },
+  {
+    tag: 'From Argentina',
+    title: 'Red de Ayuda a Venezuela',
+    description:
+      'Initiative by Alianza por Venezuela (an organization of Venezuelans in Argentina) that coordinates solidarity campaigns for the earthquake response. Alianza does not receive or manage donations: funds are transferred directly to UNHCR’s official accounts for temporary shelter, essential items and protection for affected communities.',
+    href: 'https://alianzaporvenezuela.org/red-de-ayuda-a-venezuela/',
+    instagram: 'https://www.instagram.com/alianzaxvenezuela/',
   },
   {
     tag: 'USAR rescue',
