@@ -166,6 +166,13 @@ export const portales = [
     href: 'https://www.demanoenmanove.org/',
   },
   {
+    tag: 'Hospitals',
+    title: 'S.O.S. Hospitales Venezuela',
+    description:
+      'Emergency hospital information network after the earthquake. It shows a ranking, updated every hour, of the supplies most needed by hospitals and connects with organizations supporting the humanitarian response. Public information is read-only; the data is updated by collaborators with a code.',
+    href: 'https://soshospitalesvzla.org/venezuela-solidaria',
+  },
+  {
     tag: 'Front line',
     title: 'Yummy Héroes',
     description:
