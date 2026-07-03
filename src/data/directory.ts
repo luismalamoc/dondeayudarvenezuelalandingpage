@@ -142,16 +142,17 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
     .flatMap(({ categoria, items }) =>
       items.map((item): DirectoryItem => {
         const socials = socialsFor(item)
+        const tag = 'tag' in item ? item.tag : undefined
         return {
           title: item.title,
           description: item.description,
           href: item.href,
-          tag: 'tag' in item ? item.tag : undefined,
+          tag,
           instagram: socials[0],
           categoria,
           domain: domainFromHref(item.href),
           letter: letterFor(item.title),
-          search: normalizeText(`${item.title} ${socials.map(handleFor).join(' ')}`),
+          search: normalizeText(`${item.title} ${tag ?? ''} ${socials.map(handleFor).join(' ')}`),
         }
       }),
     )
