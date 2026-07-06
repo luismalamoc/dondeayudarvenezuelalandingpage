@@ -16,10 +16,10 @@ const FEED: Record<Locale, FeedStrings> = {
   es: {
     categorias: [
       { id: 'acciones', label: 'Acciones rápidas', avoid: false },
-      { id: 'ayuda', label: 'Otras formas de ayudar y encontrar ayuda', avoid: false },
+      { id: 'ayuda', label: 'Plataformas de ayuda', avoid: false },
       { id: 'donaciones', label: 'Otras formas de donar', avoid: false },
       { id: 'evitar', label: 'Dónde NO donar', avoid: true },
-      { id: 'informacion', label: 'Información adicional', avoid: false },
+      { id: 'investigacion', label: 'Periodismo de investigación', avoid: false },
       { id: 'prensa', label: 'Quién lo está contando', avoid: false },
     ],
     llmsIntro:
@@ -32,10 +32,10 @@ const FEED: Record<Locale, FeedStrings> = {
   en: {
     categorias: [
       { id: 'acciones', label: 'Quick actions', avoid: false },
-      { id: 'ayuda', label: 'Other ways to help and find help', avoid: false },
+      { id: 'ayuda', label: 'Help platforms', avoid: false },
       { id: 'donaciones', label: 'Other ways to donate', avoid: false },
       { id: 'evitar', label: 'Where NOT to donate', avoid: true },
-      { id: 'informacion', label: 'Additional information', avoid: false },
+      { id: 'investigacion', label: 'Investigative journalism', avoid: false },
       { id: 'prensa', label: 'Who is reporting it', avoid: false },
     ],
     llmsIntro:
@@ -62,7 +62,7 @@ function categoryGroups(locale: Locale) {
     content.portales,
     content.otrasDonaciones,
     content.advertencias,
-    content.informacionAdicional,
+    content.organizaciones,
     content.prensa,
   ]
   return FEED[locale].categorias.map((categoria, index) => ({

@@ -40,6 +40,7 @@ export interface UiStrings {
   infoSubheading: string
   pressHeading: string
   pressSubheading: string
+  helpGroups: Record<string, string>
   ctaVisit: string
   ctaAvoid: string
   socialWebsite: string
@@ -112,7 +113,7 @@ const UI: Record<Locale, UiStrings> = {
     emptyState: 'No encontramos resultados. Prueba con otro término.',
     showMoreLabel: 'Ver más',
     hide: 'Ocultar',
-    helpHeading: 'Otras formas de ayudar y encontrar ayuda',
+    helpHeading: 'Plataformas de ayuda',
     donateHeading: 'Otras formas de donar',
     donateSubheading:
       'Organizaciones y campañas que también reciben donaciones para la emergencia.',
@@ -123,12 +124,22 @@ const UI: Record<Locale, UiStrings> = {
     avoidHeading: 'Dónde NO donar',
     avoidSubheading:
       'Organizaciones que perdieron su independencia. Te recomendamos evitarlas como canal de donación.',
-    infoHeading: 'Información adicional',
+    infoHeading: 'Periodismo de investigación',
     infoSubheading:
-      'Fuentes para verificar organizaciones, contrastar las cifras del terremoto y seguir la actividad sísmica: organismos oficiales, periodismo independiente, derechos humanos e internet libre.',
+      'Organizaciones venezolanas de periodismo independiente y verificación de datos que investigan la emergencia del terremoto, muchas veces frente a la censura. Síguelas en sus canales y redes.',
     pressHeading: 'Quién lo está contando',
     pressSubheading:
       'Periodistas y comunicadores que informan sobre el terremoto y su contexto, muchas veces frente a la censura. Síguelos en sus redes y canales.',
+    helpGroups: {
+      personas: 'Buscar personas',
+      mapas: 'Mapas y reportes',
+      acopio: 'Acopio y logística',
+      salud: 'Salud y hospitales',
+      rescate: 'Rescate',
+      mascotas: 'Mascotas',
+      servicios: 'Denuncias y ayuda cercana',
+      directorios: 'Directorios verificados',
+    },
     ctaVisit: 'Visitar',
     ctaAvoid: 'Por qué evitarla',
     socialWebsite: 'Sitio web',
@@ -139,7 +150,7 @@ const UI: Record<Locale, UiStrings> = {
       Acción: 'Acción',
       Ayuda: 'Ayuda',
       Donar: 'Donar',
-      Info: 'Info',
+      Info: 'Investigación',
       Evitar: 'Evitar',
       Prensa: 'Prensa',
     },
@@ -171,7 +182,7 @@ const UI: Record<Locale, UiStrings> = {
     emptyState: 'No results found. Try another term.',
     showMoreLabel: 'Show more',
     hide: 'Hide',
-    helpHeading: 'Other ways to help and find help',
+    helpHeading: 'Help platforms',
     donateHeading: 'Other ways to donate',
     donateSubheading:
       'Organizations and campaigns that are also receiving donations for the emergency.',
@@ -182,12 +193,22 @@ const UI: Record<Locale, UiStrings> = {
     avoidHeading: 'Where NOT to donate',
     avoidSubheading:
       'Organizations that lost their independence. We recommend avoiding them as a donation channel.',
-    infoHeading: 'Additional information',
+    infoHeading: 'Investigative journalism',
     infoSubheading:
-      'Sources to verify organizations, contrast the earthquake figures and follow seismic activity: official bodies, independent journalism, human rights and free internet.',
+      'Venezuelan independent journalism and fact-checking organizations investigating the earthquake emergency, often in the face of censorship. Follow them on their channels and networks.',
     pressHeading: 'Who is reporting it',
     pressSubheading:
       'Journalists and communicators reporting on the earthquake and its context, often in the face of censorship. Follow them on their networks and channels.',
+    helpGroups: {
+      personas: 'Find people',
+      mapas: 'Maps & reports',
+      acopio: 'Aid & logistics',
+      salud: 'Health & hospitals',
+      rescate: 'Rescue',
+      mascotas: 'Pets',
+      servicios: 'Reports & local help',
+      directorios: 'Verified directories',
+    },
     ctaVisit: 'Visit',
     ctaAvoid: 'Why avoid it',
     socialWebsite: 'Website',
@@ -198,7 +219,7 @@ const UI: Record<Locale, UiStrings> = {
       Acción: 'Action',
       Ayuda: 'Help',
       Donar: 'Donate',
-      Info: 'Info',
+      Info: 'Research',
       Evitar: 'Avoid',
       Prensa: 'Press',
     },

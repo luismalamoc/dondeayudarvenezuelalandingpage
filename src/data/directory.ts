@@ -8,6 +8,10 @@ export interface AccionRaw {
   description: string
   href: string
   instagram?: string
+  x?: string
+  youtube?: string
+  website?: string
+  socials?: string[]
   keywords?: string[]
 }
 
@@ -16,6 +20,7 @@ export interface PortalRaw {
   title: string
   description: string
   href: string
+  grupo?: string
   instagram?: string
   socials?: string[]
   keywords?: string[]
@@ -46,7 +51,7 @@ export interface LocaleContent {
   portales: readonly PortalRaw[]
   otrasDonaciones: readonly PortalRaw[]
   advertencias: readonly PortalRaw[]
-  informacionAdicional: readonly PortalRaw[]
+  organizaciones: readonly PeriodistaRaw[]
   prensa: readonly PeriodistaRaw[]
 }
 
@@ -62,7 +67,7 @@ const ARRAY_KEYS = [
   'portales',
   'otrasDonaciones',
   'advertencias',
-  'informacionAdicional',
+  'organizaciones',
   'prensa',
 ] as const
 
@@ -136,7 +141,7 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
     { categoria: 'Ayuda', items: content.portales },
     { categoria: 'Donar', items: content.otrasDonaciones },
     { categoria: 'Evitar', items: content.advertencias },
-    { categoria: 'Info', items: content.informacionAdicional },
+    { categoria: 'Info', items: content.organizaciones },
     { categoria: 'Prensa', items: content.prensa },
   ]
 
