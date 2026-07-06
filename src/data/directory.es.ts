@@ -98,6 +98,15 @@ export const portales = [
     keywords: ['desaparecidos', 'deep search', 'apps'],
   },
   {
+    tag: 'Personas',
+    title: 'Venezuela Reporta',
+    description:
+      'Registro comunitario, gratuito y sin fines de lucro que consolida decenas de miles de reportes de personas desaparecidas, encontradas y hospitalizadas tras el terremoto, cruzando múltiples fuentes y depurando duplicados. Busca por nombre, cédula o zona en un solo buscador. Iniciativa civil independiente, sin afiliación ni financiación política; la información la envía la comunidad y no está verificada.',
+    href: 'https://venezuelareporta.org/',
+    grupo: 'personas',
+    keywords: ['desaparecidos', 'hospitales', 'sismo'],
+  },
+  {
     tag: 'Centros de acopio',
     title: 'Te Ayudo Venezuela',
     description:
@@ -106,6 +115,15 @@ export const portales = [
     grupo: 'acopio',
     instagram: 'https://www.instagram.com/sisnova.io/',
     keywords: ['insumos', 'mapa'],
+  },
+  {
+    tag: 'Centros de acopio',
+    title: 'Ayuda por Venezuela',
+    description:
+      'Plataforma ciudadana e informativa, sin fines de lucro, que centraliza cientos de centros de acopio activos tras el terremoto —dentro y fuera de Venezuela— y comunidades que necesitan ayuda. Filtra por estado, país e insumo, ubica el punto más cercano para dejar donaciones o ser voluntario, y registra nuevos puntos. La información la aporta la comunidad y la verifica el equipo voluntario.',
+    href: 'https://ayudaparavenezuela.com/',
+    grupo: 'acopio',
+    keywords: ['insumos', 'voluntarios', 'mapa'],
   },
   {
     tag: 'Donación física',
@@ -181,6 +199,15 @@ export const portales = [
     href: 'https://sosucv.umiasalud.com/',
     grupo: 'salud',
     keywords: ['medicos', 'consultas', 'ucv'],
+  },
+  {
+    tag: 'Telemedicina',
+    title: 'Reservadoc',
+    description:
+      'Respuesta médica de emergencia con miles de profesionales voluntarios —médicos, psicólogos, terapeutas y trabajadores sociales, dentro y fuera de Venezuela— que atienden gratis por videollamada tras el terremoto. Conéctate con el primero disponible sin instalar nada y recibe récipe digital si lo necesitas. Para consultas no urgentes; no reemplaza al 171 ni a las emergencias vitales.',
+    href: 'https://sos.reservadoc.com/',
+    grupo: 'salud',
+    keywords: ['medicos', 'psicologo', 'videollamada'],
   },
   {
     tag: 'Hospitales',
@@ -305,6 +332,15 @@ export const portales = [
     grupo: 'directorios',
     instagram: 'https://www.instagram.com/lnvertronico',
     keywords: ['directorio', 'replicas', 'hospitales'],
+  },
+  {
+    tag: 'Centro de información',
+    title: 'VeneConnect',
+    description:
+      'Espacio creado por venezolanos para mostrar lo bueno del país —empresas, talento, recursos y oportunidades—. Tras el terremoto habilitó un centro de información verificada: las fundaciones que están respondiendo (con su proceso de verificación), los puntos de recolección dentro y fuera del país y una guía de prevención, todo en un solo lugar.',
+    href: 'https://www.veneconnect.com/',
+    grupo: 'directorios',
+    keywords: ['fundaciones', 'verificado', 'recoleccion'],
   },
 ] satisfies PortalRaw[]
 
@@ -443,7 +479,7 @@ export const otrasDonaciones = [
     href: 'https://donorbox.org/emergency-relief-for-venezuela-s-earthquake-survivors',
     grupo: 'rescate',
     instagram: 'https://www.instagram.com/givepandevida/',
-    socials: ['https://www.instagram.com/ucvfirefighters/'],
+    socials: ['https://www.instagram.com/ucvfirefighters/','https://www.instagram.com/bomberosucv/'],
     keywords: ['bomberos', 'ucv', 'caracas'],
   },
   {
@@ -728,6 +764,45 @@ export const otrasDonaciones = [
     grupo: 'comida',
     instagram: 'https://www.instagram.com/acaure.ve/',
     keywords: ['proteina', 'cocinas', 'porciones'],
+  },
+  {
+    tag: 'Meals4Hope',
+    title: 'SOS Terremoto Venezuela',
+    description:
+      'Meals4Hope desarrolla programas comunitarios de alimentación y nutrición para niños y familias en comunidades pobres de Venezuela. Ante el terremoto activó su campaña SOS Terremoto para llevar comida y atención a las comunidades afectadas; declara destinar el 96% de las donaciones a sus programas. Dona en línea desde el exterior.',
+    href: 'https://sosterremoto.meals4hope.org/',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/meals4hope/',
+    keywords: ['nutricion', 'ninez', 'comunidades'],
+  },
+  {
+    tag: 'Alimenta la Solidaridad',
+    title: 'Venezuela Nos Necesita',
+    description:
+      'Alimenta la Solidaridad, red comunitaria venezolana conocida por sus comedores para la niñez, activó su campaña Venezuela Nos Necesita tras el terremoto. A través de sus líderes comunitarios y aliados en el terreno identifica necesidades urgentes y lleva ayuda a las comunidades afectadas. Organización 501(c)(3); tu donación es deducible de impuestos en EE. UU.',
+    href: 'https://donate.alimentalasolidaridad.org/campaign/815565/donate',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/alimentalasolidaridad/',
+    keywords: ['comedores', 'ninez', 'comunidades'],
+  },
+  {
+    tag: 'The House Project',
+    title: 'Venezuela necesita ser luz',
+    description:
+      'The House Project, organización 501(c)(3) sin fines de lucro, brinda comida nutritiva a niños y familias vulnerables en Maracaibo (Venezuela) —cerca de 3.200 platos al mes— además de proyectos en Colombia, República Dominicana, India y Jordania. Ante el terremoto activó una campaña de ayuda de emergencia para llevar comida, agua potable y kits de higiene a las familias afectadas. Ofrece certificados de donación deducibles en EE. UU.',
+    href: 'https://thehouse-project.org/products/support-the-house-project-make-a-difference-today',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/thehouseproject/',
+    keywords: ['comedores', 'maracaibo', 'ninez'],
+  },
+  {
+    tag: 'World Central Kitchen',
+    title: 'Comidas para Venezuela',
+    description:
+      'World Central Kitchen (WCK), la organización del chef José Andrés, activó a su equipo de respuesta tras el terremoto y, junto a aliados de larga data en Venezuela, prepara y entrega comidas recién hechas a las familias afectadas. Organización 501(c)(3) con calificación de cuatro estrellas en Charity Navigator y sello Platinum de transparencia de Candid. Tu donación es deducible en EE. UU.',
+    href: 'https://donate.wck.org/campaign/815521/donate',
+    grupo: 'comida',
+    keywords: ['jose andres', 'chef', 'cocina'],
   },
 ] satisfies PortalRaw[]
 

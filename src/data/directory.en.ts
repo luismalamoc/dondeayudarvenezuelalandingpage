@@ -98,6 +98,15 @@ export const portales = [
     keywords: ['missing', 'deep search', 'apps'],
   },
   {
+    tag: 'People',
+    title: 'Venezuela Reporta',
+    description:
+      'Community-run, free and non-profit registry that consolidates tens of thousands of reports of missing, found and hospitalized people after the earthquake, cross-checking multiple sources and removing duplicates. Search by name, ID or area in a single search box. An independent civic initiative with no political affiliation or funding; entries are submitted by the community and unverified.',
+    href: 'https://venezuelareporta.org/',
+    grupo: 'personas',
+    keywords: ['missing', 'hospitals', 'quake'],
+  },
+  {
     tag: 'Collection centers',
     title: 'Te Ayudo Venezuela',
     description:
@@ -106,6 +115,15 @@ export const portales = [
     grupo: 'acopio',
     instagram: 'https://www.instagram.com/sisnova.io/',
     keywords: ['supplies', 'map'],
+  },
+  {
+    tag: 'Collection centers',
+    title: 'Ayuda por Venezuela',
+    description:
+      'Citizen-run, non-profit information platform that centralizes hundreds of active collection centers after the earthquake —inside and outside Venezuela— and communities that need help. Filter by state, country and supply, find the nearest point to drop off donations or volunteer, and register new points. Information is contributed by the community and verified by the volunteer team.',
+    href: 'https://ayudaparavenezuela.com/',
+    grupo: 'acopio',
+    keywords: ['supplies', 'volunteers', 'map'],
   },
   {
     tag: 'In-kind donation',
@@ -181,6 +199,15 @@ export const portales = [
     href: 'https://sosucv.umiasalud.com/',
     grupo: 'salud',
     keywords: ['doctors', 'consultations', 'ucv'],
+  },
+  {
+    tag: 'Telemedicine',
+    title: 'Reservadoc',
+    description:
+      'Emergency medical response with thousands of volunteer professionals —doctors, psychologists, therapists and social workers, inside and outside Venezuela— who provide free video-call care after the earthquake. Connect with the first available professional without installing anything and get a digital prescription if you need one. For non-urgent consultations; it does not replace 171 or life-threatening emergencies.',
+    href: 'https://sos.reservadoc.com/',
+    grupo: 'salud',
+    keywords: ['doctors', 'psychologist', 'video call'],
   },
   {
     tag: 'Hospitals',
@@ -305,6 +332,15 @@ export const portales = [
     grupo: 'directorios',
     instagram: 'https://www.instagram.com/lnvertronico',
     keywords: ['directory', 'aftershocks', 'hospitals'],
+  },
+  {
+    tag: 'Information hub',
+    title: 'VeneConnect',
+    description:
+      'A space created by Venezuelans to showcase the good of the country —companies, talent, resources and opportunities—. After the earthquake it opened a verified information hub: the foundations that are responding (with their verification process), collection points inside and outside the country and a prevention guide, all in one place.',
+    href: 'https://www.veneconnect.com/',
+    grupo: 'directorios',
+    keywords: ['foundations', 'verified', 'collection'],
   },
 ] satisfies PortalRaw[]
 
@@ -728,6 +764,45 @@ export const otrasDonaciones = [
     grupo: 'comida',
     instagram: 'https://www.instagram.com/acaure.ve/',
     keywords: ['protein', 'kitchens', 'meals'],
+  },
+  {
+    tag: 'Meals4Hope',
+    title: 'SOS Terremoto Venezuela',
+    description:
+      'Meals4Hope runs community food and nutrition programs for children and families in poor communities across Venezuela. After the earthquake it launched its SOS Terremoto campaign to bring food and care to the affected communities; it states that 96% of donations go to its programs. Donate online from abroad.',
+    href: 'https://sosterremoto.meals4hope.org/',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/meals4hope/',
+    keywords: ['nutrition', 'children', 'communities'],
+  },
+  {
+    tag: 'Alimenta la Solidaridad',
+    title: 'Venezuela Nos Necesita',
+    description:
+      'Alimenta la Solidaridad, a Venezuelan community network known for its soup kitchens for children, launched its Venezuela Nos Necesita campaign after the earthquake. Through its community leaders and partners on the ground it identifies urgent needs and delivers aid to the affected communities. A 501(c)(3) organization; your donation is tax-deductible in the US.',
+    href: 'https://donate.alimentalasolidaridad.org/campaign/815565/donate',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/alimentalasolidaridad/',
+    keywords: ['soup kitchens', 'children', 'communities'],
+  },
+  {
+    tag: 'The House Project',
+    title: 'Venezuela necesita ser luz',
+    description:
+      'The House Project, a 501(c)(3) non-profit, provides nutritious meals to children and vulnerable families in Maracaibo, Venezuela —around 3,200 plates a month— alongside projects in Colombia, the Dominican Republic, India and Jordan. After the earthquake it launched an emergency relief campaign to deliver food, clean water and hygiene kits to affected families. It offers tax-deductible donation certificates in the US.',
+    href: 'https://thehouse-project.org/products/support-the-house-project-make-a-difference-today',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/thehouseproject/',
+    keywords: ['soup kitchens', 'maracaibo', 'children'],
+  },
+  {
+    tag: 'World Central Kitchen',
+    title: 'Comidas para Venezuela',
+    description:
+      'World Central Kitchen (WCK), the organization founded by chef José Andrés, activated its Relief Team after the earthquake and, together with longtime partners in Venezuela, prepares and delivers freshly made meals to affected families. A 501(c)(3) organization with a four-star Charity Navigator rating and Candid Platinum transparency seal. Your donation is tax-deductible in the US.',
+    href: 'https://donate.wck.org/campaign/815521/donate',
+    grupo: 'comida',
+    keywords: ['jose andres', 'chef', 'kitchen'],
   },
 ] satisfies PortalRaw[]
 
