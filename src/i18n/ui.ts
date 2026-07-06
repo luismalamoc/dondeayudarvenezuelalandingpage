@@ -31,9 +31,6 @@ export interface UiStrings {
   helpHeading: string
   donateHeading: string
   donateSubheading: string
-  donateDisclaimerBefore: string
-  donateDisclaimerLink: string
-  donateDisclaimerAfter: string
   avoidHeading: string
   avoidSubheading: string
   infoHeading: string
@@ -41,6 +38,7 @@ export interface UiStrings {
   pressHeading: string
   pressSubheading: string
   helpGroups: Record<string, string>
+  donateGroups: Record<string, string>
   ctaVisit: string
   ctaAvoid: string
   socialWebsite: string
@@ -117,10 +115,6 @@ const UI: Record<Locale, UiStrings> = {
     donateHeading: 'Otras formas de donar',
     donateSubheading:
       'Organizaciones y campañas que también reciben donaciones para la emergencia.',
-    donateDisclaimerBefore:
-      'No recibimos ni gestionamos donaciones. El botón de donar te lleva al canal oficial de cada organización y te mostramos el dominio real antes de que salgas. Para ver qué trampas evitar antes de transferir, lee ',
-    donateDisclaimerLink: 'cómo donar sin caer en fraude',
-    donateDisclaimerAfter: '.',
     avoidHeading: 'Dónde NO donar',
     avoidSubheading:
       'Organizaciones que perdieron su independencia. Te recomendamos evitarlas como canal de donación.',
@@ -139,6 +133,16 @@ const UI: Record<Locale, UiStrings> = {
       mascotas: 'Mascotas',
       servicios: 'Denuncias y ayuda cercana',
       directorios: 'Directorios verificados',
+    },
+    donateGroups: {
+      ninez: 'Niñez',
+      comida: 'Comida',
+      salud: 'Salud y medicinas',
+      rescate: 'Rescate y bomberos',
+      fe: 'Iglesia y fe',
+      fondos: 'Fondos y ONG',
+      mascotas: 'Mascotas',
+      vias: 'Otras vías',
     },
     ctaVisit: 'Visitar',
     ctaAvoid: 'Por qué evitarla',
@@ -186,10 +190,6 @@ const UI: Record<Locale, UiStrings> = {
     donateHeading: 'Other ways to donate',
     donateSubheading:
       'Organizations and campaigns that are also receiving donations for the emergency.',
-    donateDisclaimerBefore:
-      'We do not receive or manage donations. The donate button takes you to each organization\u2019s official channel and we show you the real domain before you leave. To learn which traps to avoid before transferring, read ',
-    donateDisclaimerLink: 'how to donate without falling for fraud',
-    donateDisclaimerAfter: '.',
     avoidHeading: 'Where NOT to donate',
     avoidSubheading:
       'Organizations that lost their independence. We recommend avoiding them as a donation channel.',
@@ -208,6 +208,16 @@ const UI: Record<Locale, UiStrings> = {
       mascotas: 'Pets',
       servicios: 'Reports & local help',
       directorios: 'Verified directories',
+    },
+    donateGroups: {
+      ninez: 'Children',
+      comida: 'Food',
+      salud: 'Health & medicine',
+      rescate: 'Rescue & firefighters',
+      fe: 'Church & faith',
+      fondos: 'Funds & NGOs',
+      mascotas: 'Pets',
+      vias: 'Other channels',
     },
     ctaVisit: 'Visit',
     ctaAvoid: 'Why avoid it',

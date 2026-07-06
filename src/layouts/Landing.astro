@@ -67,6 +67,15 @@ const portalesPorGrupo = helpGroupOrder
   }))
   .filter((g) => g.items.length > 0)
 
+const donateGroupOrder = ['ninez', 'comida', 'salud', 'rescate', 'fe', 'fondos', 'mascotas', 'vias']
+const donacionesPorGrupo = donateGroupOrder
+  .map((grupo) => ({
+    grupo,
+    label: ui.donateGroups[grupo] ?? grupo,
+    items: otrasDonaciones.filter((p) => p.grupo === grupo),
+  }))
+  .filter((g) => g.items.length > 0)
+
 const site = 'https://dondeayudarvenezuela.com'
 const canonical = `${site}${localizedPath(locale)}`
 const esUrl = `${site}/`
@@ -382,37 +391,34 @@ const jsonLd = {
         <p class="mt-2 text-sm leading-6 text-slate-600">
           {ui.donateSubheading}
         </p>
-        <div
-          class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-          role="list"
-          data-collapsible
-          data-collapsed="true"
-        >
-          {otrasDonaciones.map((portal) => <PortalCard {...portal} {...cardLabels} />)}
-        </div>
         {
-          otrasDonaciones.length > 3 && (
-            <button
-              type="button"
-              class="ver-mas mt-6 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
-              aria-expanded="false"
-              data-ver-mas={`${ui.showMoreLabel} (${otrasDonaciones.length - 3})`}
-              data-ocultar={ui.hide}
-            >
-              {`${ui.showMoreLabel} (${otrasDonaciones.length - 3})`}
-            </button>
-          )
+          donacionesPorGrupo.map((grupo) => (
+            <div class="mt-8 first:mt-6" data-group>
+              <h3 class="text-lg font-black text-navy/80">{grupo.label}</h3>
+              <div
+                class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+                role="list"
+                data-collapsible
+                data-collapsed="true"
+              >
+                {grupo.items.map((portal) => (
+                  <PortalCard {...portal} {...cardLabels} />
+                ))}
+              </div>
+              {grupo.items.length > 3 && (
+                <button
+                  type="button"
+                  class="ver-mas mt-4 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+                  aria-expanded="false"
+                  data-ver-mas={`${ui.showMoreLabel} (${grupo.items.length - 3})`}
+                  data-ocultar={ui.hide}
+                >
+                  {`${ui.showMoreLabel} (${grupo.items.length - 3})`}
+                </button>
+              )}
+            </div>
+          ))
         }
-        <p class="mt-6 text-xs leading-5 text-slate-500">
-          {ui.donateDisclaimerBefore}
-          <a
-            href={withUtm('https://donarseguro.com/dinero/seguridad')}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-semibold text-navy underline hover:text-navy-700"
-            >{ui.donateDisclaimerLink}</a
-          >{ui.donateDisclaimerAfter}
-        </p>
       </section>
 
       <section class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">

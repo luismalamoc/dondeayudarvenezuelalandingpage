@@ -298,6 +298,7 @@ export const otrasDonaciones = [
     description:
       'GlobalGiving fund (a 501(c)(3) organization with a four-star Charity Navigator rating) that provides fast, flexible funding to local organizations for emergency medical care, search and rescue, temporary shelter, food, clean water and hygiene supplies in the affected communities.',
     href: 'https://www.globalgiving.org/projects/venezuela-earthquake-relief-fund/',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/globalgiving/',
     keywords: ['water', 'shelter', 'rescue'],
   },
@@ -307,6 +308,7 @@ export const otrasDonaciones = [
     description:
       'Hogar Bambi Venezuela (Caracas) provides a home, education, medical care and food to 120 orphaned or abandoned children and youth. With the earthquake worsening the crisis, its work protecting vulnerable children is even more urgent. A verified project featured on GlobalGiving.',
     href: 'https://www.globalgiving.org/projects/integral-support-program-for-children/',
+    grupo: 'ninez',
     instagram: 'https://www.instagram.com/hogarbambi/',
     keywords: ['children', 'orphans', 'caracas'],
   },
@@ -316,6 +318,7 @@ export const otrasDonaciones = [
     description:
       'UNICEF scaled up its response after the June 24, 2026 earthquakes: it estimates 1.8 million people affected, 680,000 of them children. It brings clean water, health, nutrition, child protection and education to affected families.',
     href: 'https://help.unicef.org/global/venezuela-earthquake',
+    grupo: 'ninez',
     instagram: 'https://www.instagram.com/unicef/',
     keywords: ['children', 'water', 'nutrition'],
   },
@@ -325,6 +328,7 @@ export const otrasDonaciones = [
     description:
       "Save the Children released $1.5 million from its Children's Emergency Fund and works with local partners on health, shelter, food and child protection. It has a 4-star Charity Navigator rating and is currently matching every donation it receives.",
     href: 'https://www.savethechildren.org/us/where-we-work/venezuela',
+    grupo: 'ninez',
     instagram: 'https://www.instagram.com/savethechildren/',
     keywords: ['children', 'shelter', 'matching'],
   },
@@ -334,6 +338,7 @@ export const otrasDonaciones = [
     description:
       'Canadian Red Cross earthquake appeal: until July 14, 2026 the Government of Canada matches every individual donation dollar for dollar, so each $1 becomes $2 to help those affected. This is the Red Cross of Canada, independent from the Venezuelan one.',
     href: 'https://www.redcross.ca/how-we-help/current-emergency-responses/venezuela-earthquakes',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/redcrosscanada/',
     keywords: ['matching', 'canada', 'red cross'],
   },
@@ -343,6 +348,7 @@ export const otrasDonaciones = [
     description:
       'Spanish Red Cross campaign for the 2026 Venezuela earthquake: it channels donations for humanitarian assistance to those affected. This is the Red Cross of Spain, independent from the Venezuelan one.',
     href: 'https://www2.cruzroja.es/-/ayuda-terremoto-venezuela-2026',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/cruzrojaesp/',
     socials: ['https://x.com/CruzRojaEsp'],
     keywords: ['spain', 'red cross', 'humanitarian'],
@@ -353,6 +359,7 @@ export const otrasDonaciones = [
     description:
       'Campaign by the Conexión Segura y Libre association (VE sin Filtro) to deploy internet-connection and phone-charging points in Venezuela. It is key because the regime blocks free-internet sites, isolating those who coordinate rescues and search for their relatives.',
     href: 'https://www.gofundme.com/f/internet-for-rescuers-and-earthquake-victims-in-venezuela',
+    grupo: 'vias',
     instagram: 'https://x.com/conexionsegura',
     socials: [
       'https://x.com/vesinfiltro',
@@ -367,6 +374,7 @@ export const otrasDonaciones = [
     description:
       "Bitcoin fund from UCAB's BTC Academy (Universidad Católica Andrés Bello) to channel aid to those affected by the earthquake, using a fast donation route with no banking intermediaries.",
     href: 'https://btc.academiasucab.com/fondo-emergencia-sismo-vzla-2026/',
+    grupo: 'vias',
     instagram: 'https://www.instagram.com/academiabtcucab/',
     keywords: ['bitcoin', 'crypto', 'ucab'],
   },
@@ -376,6 +384,7 @@ export const otrasDonaciones = [
     description:
       "Campaign by Fundación Loyola, a work of the Jesuits of Mexico, to support families affected by the earthquakes in Venezuela. Donations are channeled through the Unidos en la Misión office with the reference 'Emergencia 2026 MX'.",
     href: 'https://www.fundacionloyola.mx/atenci%C3%B3n-a-emergencias',
+    grupo: 'fe',
     instagram: 'https://www.instagram.com/fundacionloyola/',
     keywords: ['jesuits', 'mexico', 'families'],
   },
@@ -385,6 +394,7 @@ export const otrasDonaciones = [
     description:
       'Venezuelan NGO that supports hospitalized or chronically ill children and their caregiving mothers. Facing the earthquake emergency it is delivering medical supplies, diapers, wet wipes and personal and menstrual hygiene items to hospitals. It accepts donations via PayPal, Pago Móvil and bank transfer.',
     href: 'https://preparafamilia.org/como-apoyar/',
+    grupo: 'ninez',
     instagram: 'https://www.instagram.com/preparafamilia/',
     keywords: ['children', 'hospitals', 'paypal'],
   },
@@ -394,6 +404,7 @@ export const otrasDonaciones = [
     description:
       'Help for Venezuela Foundation delivers mattresses directly to displaced families in Caracas; the distributor is in Venezuela, so aid arrives fast. With $25 you give a mattress: rest, warmth and dignity.',
     href: 'https://www.gofundme.com/f/donahevenf',
+    grupo: 'vias',
     instagram: 'https://www.instagram.com/helpforvenezuelafoundation',
     socials: ['https://www.hevenf.org/es'],
     keywords: ['mattresses', 'caracas', 'displaced'],
@@ -404,6 +415,7 @@ export const otrasDonaciones = [
     description:
       'Campaign by Fundana, a Venezuelan foundation that protects and cares for children in situations of abandonment or risk. Facing the earthquake emergency it raises funds to care for the vulnerable children under its protection.',
     href: 'https://www.gofundme.com/f/fundana-emergencia-venezuela',
+    grupo: 'ninez',
     instagram: 'https://www.instagram.com/fundana_fundacion/',
     keywords: ['children', 'abandonment', 'foundation'],
   },
@@ -413,6 +425,7 @@ export const otrasDonaciones = [
     description:
       'Florida-based organization (PAHPV) that, in partnership with Locatel, equips University Firefighters and rescue teams with medical supplies delivered directly in Venezuela. It accepts donations from the U.S. via Zelle, PayPal and check.',
     href: 'https://www.ayudahumanitariavenezuela.org/donar/',
+    grupo: 'rescate',
     instagram: 'https://www.instagram.com/ayudahumanitariavzla/',
     keywords: ['united states', 'zelle', 'firefighters'],
   },
@@ -422,6 +435,7 @@ export const otrasDonaciones = [
     description:
       'Campaign by Give Pan de Vida and the UCV Firefighters Foundation to buy rescue equipment for immediate delivery in Caracas.',
     href: 'https://donorbox.org/emergency-relief-for-venezuela-s-earthquake-survivors',
+    grupo: 'rescate',
     instagram: 'https://www.instagram.com/givepandevida/',
     socials: ['https://www.instagram.com/ucvfirefighters/'],
     keywords: ['firefighters', 'ucv', 'caracas'],
@@ -432,6 +446,7 @@ export const otrasDonaciones = [
     description:
       'Humanitarian aid for the most vulnerable families: food, safe water, health and hygiene kits across the country.',
     href: 'https://caritasvenezuela.org/donaciones/',
+    grupo: 'fe',
     instagram: 'https://www.instagram.com/caritasdevzla/',
     keywords: ['church', 'food', 'hygiene'],
   },
@@ -441,6 +456,7 @@ export const otrasDonaciones = [
     description:
       'Response from Entreculturas, Alboan, Fe y Alegría and JRS: shelter, essential items, protection and psychosocial support.',
     href: 'https://emergencias-sj.org/emergencia-venezuela/',
+    grupo: 'fe',
     instagram: 'https://www.instagram.com/alboanong/',
     keywords: ['jesuits', 'shelter', 'psychosocial'],
   },
@@ -450,6 +466,7 @@ export const otrasDonaciones = [
     description:
       'Organization authorized by the U.S. Department of State to respond to the emergency caused by the earthquakes in Venezuela.',
     href: 'https://www.samaritanspurse.org/article/samaritans-purse-responding-to-venezuela-quakes/',
+    grupo: 'fe',
     instagram: 'https://www.instagram.com/samaritanspurse/',
     keywords: ['united states', 'christian', 'state department'],
   },
@@ -459,6 +476,7 @@ export const otrasDonaciones = [
     description:
       'Organization authorized by the U.S. Department of State to receive donations for Venezuela.',
     href: 'https://www.crs.org/donate/venezuela-earthquake',
+    grupo: 'fe',
     instagram: 'https://www.instagram.com/catholicreliefservices/',
     keywords: ['catholic', 'united states', 'state department'],
   },
@@ -468,6 +486,7 @@ export const otrasDonaciones = [
     description:
       'Farmatodo campaign to channel medicines and essential supplies to those affected.',
     href: 'https://www.farmatodo.com.ve/marcas/unidosporvenezuela',
+    grupo: 'salud',
     instagram: 'https://www.instagram.com/farmatodovzla/',
     keywords: ['pharmacy', 'medicine', 'supplies'],
   },
@@ -477,6 +496,7 @@ export const otrasDonaciones = [
     description:
       'Contributions for education, health and livelihoods in vulnerable communities, directed to where they are needed most.',
     href: 'https://www.dividendovoluntario.org/dona/',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/dvc_ve/',
     keywords: ['education', 'health', 'communities'],
   },
@@ -486,6 +506,7 @@ export const otrasDonaciones = [
     description:
       'Campaign by the I Love Venezuela Foundation (We Love Foundation Inc.) together with Global Empowerment Mission: food, clean water, medical care, hygiene kits, temporary shelter and support for vulnerable families.',
     href: 'https://www.gofundme.com/f/emergency-relief-for-venezuela-earthquake-victims',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/welove_foundation/',
     keywords: ['water', 'hygiene', 'shelter'],
   },
@@ -495,6 +516,7 @@ export const otrasDonaciones = [
     description:
       'JustGiving campaign by Healing Venezuela, a UK charity, to support hospitals, resident doctors and rescue services, and to buy medical supplies.',
     href: 'https://www.justgiving.com/campaign/venezuelaearthquake2026',
+    grupo: 'salud',
     instagram: 'https://www.instagram.com/healingvenezuela/',
     keywords: ['united kingdom', 'hospitals', 'supplies'],
   },
@@ -504,6 +526,7 @@ export const otrasDonaciones = [
     description:
       '501(c)(3) organization that, together with I Love Venezuela, is allocating an initial $35 million in aid: food, water, hygiene, shelter materials and medical supplies for hospitals in the affected areas.',
     href: 'https://www.globalempowermentmission.org/es/mission/venezuela-earthquakes/',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/globalempowermentmission/',
     keywords: ['water', 'shelter', 'hospitals'],
   },
@@ -513,6 +536,7 @@ export const otrasDonaciones = [
     description:
       'World Central Kitchen delivers hot meals to the front lines of disasters. This campaign has a matching contribution from Endemol Shine Boomdog, which doubles every donation.',
     href: 'https://donate.wck.org/team/835442',
+    grupo: 'comida',
     instagram: 'https://www.instagram.com/wckitchen/',
     keywords: ['food', 'matching', 'meals'],
   },
@@ -522,6 +546,7 @@ export const otrasDonaciones = [
     description:
       'Sun.Risas Inc, a 501(c)(3) organization based in Doral (Florida), is activating its emergency response network after the earthquake. Together with trusted local partners and volunteers, it delivers essential resources and coordinates relief for the most affected communities.',
     href: 'https://fundraise.sunrisas.org/campaign/815513/donate',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/sun.risas/',
     socials: ['https://www.sunrisas.org/'],
     keywords: ['florida', 'resources', 'communities'],
@@ -532,6 +557,7 @@ export const otrasDonaciones = [
     description:
       'Initiative by the Venezuelan insurance sector to support families through the funeral process, so that no Venezuelan is left without a dignified farewell. Contribute in bolívares or dollars via PagoDirecto.',
     href: 'https://dona.pagodirecto.com/en/donate/panafondofunerario',
+    grupo: 'vias',
     instagram: 'https://www.instagram.com/panatech/',
     keywords: ['funeral', 'insurance', 'pagodirecto'],
   },
@@ -541,6 +567,7 @@ export const otrasDonaciones = [
     description:
       'Communities affected by the earthquake in Venezuela need urgent help. Your donation will support search-and-rescue operations, humanitarian assistance, clean water, medical supplies, temporary shelter and other essential resources.',
     href: 'https://donate.stripe.com/eVq14m62u9BRdpm4Xw2sM02',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/venamcham_oficial/',
     keywords: ['rescue', 'water', 'supplies'],
   },
@@ -550,6 +577,7 @@ export const otrasDonaciones = [
     description:
       'International humanitarian aid NGO with an office in Venezuela and extensive experience in earthquakes and disasters. Facing the earthquake it channels direct aid: rescue, safe water, food and care for affected families.',
     href: 'https://donate.cadena.ngo/campaign/815508/donate',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/cadenainternational/',
     keywords: ['international', 'rescue', 'water'],
   },
@@ -559,6 +587,7 @@ export const otrasDonaciones = [
     description:
       'Initiative by Alianza por Venezuela (an organization of Venezuelans in Argentina) that coordinates solidarity campaigns for the earthquake response. Alianza does not receive or manage donations: funds are transferred directly to UNHCR’s official accounts for temporary shelter, essential items and protection for affected communities.',
     href: 'https://alianzaporvenezuela.org/red-de-ayuda-a-venezuela/',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/alianzaxvenezuela/',
     keywords: ['argentina', 'unhcr', 'shelter'],
   },
@@ -568,6 +597,7 @@ export const otrasDonaciones = [
     description:
       'Education fund by FIFA and Global Citizen, with Shakira as spokesperson, that allocated $500,000 to bring children in Venezuela whose schooling was interrupted by the earthquakes back to the classroom. Join the call to support students and teachers in the recovery.',
     href: 'https://www.globalcitizen.org/es/connect/join-shakiras-call/',
+    grupo: 'ninez',
     keywords: ['education', 'children', 'shakira'],
   },
   {
@@ -576,6 +606,7 @@ export const otrasDonaciones = [
     description:
       'Colombian foundation (Bogotá) that from day one coordinated the citizen response to the earthquake: it reconnected thousands of families with their missing relatives, sent medical missions to collapsed hospitals and dispatched dozens of tons of aid to Caracas, La Guaira and Caraballeda. Donate in Colombian pesos.',
     href: 'https://donaronline.org/fundacion-taap/nuestra-amistaap',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/fundaciontaap',
     keywords: ['colombia', 'missing', 'medical'],
   },
@@ -585,6 +616,7 @@ export const otrasDonaciones = [
     description:
       'Colombian nonprofit with 60 years of delivering medical care by air to remote areas and disaster victims. It mobilizes doctors, supplies and humanitarian aid to communities affected by the earthquake; every flight carries health staff and rescuers. Donate in Colombian pesos.',
     href: 'https://donaronline.org/patrulla-aerea-civil-colombiana/salvemos-vidas-en-venezuela',
+    grupo: 'rescate',
     instagram: 'https://www.instagram.com/patrullaaereacivilcolombia/',
     keywords: ['colombia', 'air', 'doctors'],
   },
@@ -594,6 +626,7 @@ export const otrasDonaciones = [
     description:
       'Campaign by UN Crisis Relief, managed by the UN Office for the Coordination of Humanitarian Affairs (OCHA). Donations go to the Humanitarian Fund for Venezuela, which works with dozens of local NGOs and response teams to bring health, safe water, food, shelter and education to families affected by the earthquake.',
     href: 'https://crisisrelief.un.org/en/donate-venezuela-crisis',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/ocha_venezuela/',
     keywords: ['ocha', 'water', 'shelter'],
   },
@@ -603,6 +636,7 @@ export const otrasDonaciones = [
     description:
       'Fund from CAF (Development Bank of Latin America and the Caribbean) to channel donations toward the earthquake emergency response and the recovery of affected communities in Venezuela.',
     href: 'https://www.caf.com/fondo-venezuela',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/agendacaf/',
     keywords: ['bank', 'recovery', 'communities'],
   },
@@ -612,6 +646,7 @@ export const otrasDonaciones = [
     description:
       'Campaign by the Gotas de Esperanza Venezuela foundation, with a collection center in Guanare, to bring direct aid to families affected by the earthquake: clean water, food, hygiene kits, medicine and first aid, and temporary housing for those who lost everything.',
     href: 'https://www.gofundme.com/f/llamado-urgente-por-terremoto-para-familias-en-venezuela',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/gotasevzla',
     keywords: ['water', 'medicine', 'guanare'],
   },
@@ -621,6 +656,7 @@ export const otrasDonaciones = [
     description:
       'Doctors Without Borders (MSF) has been preparing and distributing emergency medical kits since the earthquake: eight hospitals in Caracas and La Guaira have received supplies for about 4,000 patients. It set up a mobile clinic in La Guaira with doctors and mental-health professionals. Donate through its Chile office (MSF South America).',
     href: 'https://www.msf.cl/fondo-de-emergencias-especial/',
+    grupo: 'salud',
     instagram: 'https://www.instagram.com/msf_sudamerica/',
     keywords: ['doctors', 'mobile clinic', 'chile'],
   },
@@ -630,6 +666,7 @@ export const otrasDonaciones = [
     description:
       'The Venezuelan American Medical Association (VAMA), a Florida-based 501(c)(3) nonprofit, works directly with doctors and relief workers on the ground to treat earthquake victims. It states that 100% of donations go to relief and healthcare efforts; it raises funds via GoFundMe.',
     href: 'https://www.gofundme.com/f/help-vama',
+    grupo: 'salud',
     instagram: 'https://www.instagram.com/vamainfo/',
     socials: ['https://vamainfo.com/'],
     keywords: ['doctors', 'florida', 'healthcare'],
@@ -640,6 +677,7 @@ export const otrasDonaciones = [
     description:
       'Misiones Salesianas (Spain) campaign for the earthquake. The Salesians have been in Venezuela since 1894 and accompany affected families, children and youth: support for those who lost their homes, educational and community aid, delivery of basic goods and recovery of damaged schools and parishes. Their long-standing presence lets them quickly identify where action is most urgent.',
     href: 'https://misionessalesianas.org/emergencia-terremotos-en-venezuela/',
+    grupo: 'fe',
     instagram: 'https://www.instagram.com/misionessalesianas/',
     keywords: ['salesians', 'spain', 'schools'],
   },
@@ -649,6 +687,7 @@ export const otrasDonaciones = [
     description:
       'Victoria Venezuela Foundation, a 501(c)(3) organization based in Weston, Florida, has its own team on the ground delivering aid directly to displaced families alongside trusted local partners: food, water, medical supplies and shelter. Donations are tax-deductible in the U.S. and processed by Donorbox.',
     href: 'https://victoriavenezuelafoundation.org/venezuela-earthquake-relief/',
+    grupo: 'fondos',
     instagram: 'https://www.instagram.com/victoriavenezuelafoundation/',
     keywords: ['florida', 'deductible', 'shelter'],
   },
@@ -658,6 +697,7 @@ export const otrasDonaciones = [
     description:
       "A network of volunteer mothers, founded by Dana Jiménez and incorporated as a nonprofit in Texas, protecting Venezuela's children after the earthquake. Through its NiñosSeguros VE platform it registers, verifies and safely reunites children separated from their families. It fundraises via GoFundMe to care for the most vulnerable.",
     href: 'https://www.gofundme.com/f/emergency-fund-to-protect-venezuelas-earthquake-children',
+    grupo: 'ninez',
     instagram: 'https://www.instagram.com/mamasconvzla/',
     keywords: ['children', 'texas', 'reunification'],
   },
@@ -667,6 +707,7 @@ export const otrasDonaciones = [
     description:
       'A grassroots foundation born after the earthquake that, from its kitchen in Cumbres de Curumo (Caracas), prepares more than 3,000 meals a day for affected families in La Guaira, San Bernardino, El Junquito and other areas. It also delivers essential supplies and medical materials. It fundraises via GoFundMe, with a public, transparent donor wall.',
     href: 'https://www.gofundme.com/f/ayudanos-a-alimentar-a-mas-de-2000-personas-diarias',
+    grupo: 'comida',
     instagram: 'https://www.instagram.com/cocinandoxvzla/',
     keywords: ['food', 'caracas', 'supplies'],
   },
@@ -676,6 +717,7 @@ export const otrasDonaciones = [
     description:
       'A Venezuelan animal rescue foundation caring for more than 100 rescued dogs and cats. Donations cover their food and medical care, all the more urgent amid the crisis left by the earthquake. It fundraises via GoFundMe.',
     href: 'https://www.gofundme.com/f/support-mi-primer-rescates-100-rescued-pets',
+    grupo: 'mascotas',
     instagram: 'https://www.instagram.com/miprimerrescate/',
     keywords: ['dogs', 'cats', 'animal rescue'],
   },
@@ -685,9 +727,20 @@ export const otrasDonaciones = [
     description:
       'Juan Pablo Santos’ foundation, together with Ortoprotecnica, builds and delivers prosthetics to people —including children— who lost their legs in the earthquake, to restore their mobility. Donate via PayPal.',
     href: 'https://www.paypal.com/paypalme/fundacionjp2santos',
+    grupo: 'salud',
     instagram: 'https://www.instagram.com/fundacionjuanpablo2santos/',
     socials: ['https://www.instagram.com/juanpablo2santos/'],
     keywords: ['prosthetics', 'mobility', 'paypal'],
+  },
+  {
+    tag: 'Food',
+    title: 'Donaciones Acaure',
+    description:
+      'Acaure initiative that sustains the delivery of 1,500 kg of protein per week —around 8,000 meal portions— through partner kitchens, to feed earthquake victims, rescuers and volunteers. Donate by bank transfer (EUR and other channels).',
+    href: 'https://www.donacionesacaure.com/',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/acaure.ve/',
+    keywords: ['protein', 'kitchens', 'meals'],
   },
 ] satisfies PortalRaw[]
 
@@ -752,17 +805,6 @@ export const organizaciones = [
     keywords: ['newsletter', 'independent'],
   },
   {
-    tag: 'Journalism',
-    title: 'TalCual',
-    description:
-      'Independent Venezuelan outlet founded by Teodoro Petkoff. It investigates the earthquake response: obstacles to international rescuers, dismantling of neighborhood collection centers and harassment of the press. The regime blocks its website.',
-    href: 'https://talcualdigital.com/',
-    instagram: 'https://www.instagram.com/talcualdigital',
-    x: 'https://x.com/DiarioTalCual',
-    youtube: 'https://www.youtube.com/@talcual.digital',
-    keywords: ['independent', 'censorship'],
-  },
-  {
     tag: 'Analysis',
     title: 'Caracas Chronicles',
     description:
@@ -779,6 +821,15 @@ export const organizaciones = [
     href: 'https://vocesve.com/',
     instagram: 'https://www.instagram.com/voces.ve/',
     keywords: ['investigation', 'independent'],
+  },
+  {
+    tag: 'Investigation',
+    title: 'Válvula Política',
+    description:
+      'Venezuelan political journalism and investigative outlet covering the country’s current affairs and the earthquake emergency. Follow them on their site and networks for their analysis and reporting.',
+    href: 'https://valvulapolitica.com/',
+    instagram: 'https://www.instagram.com/valvulapolitica/',
+    keywords: ['investigation', 'politics'],
   },
 ] satisfies PeriodistaRaw[]
 
