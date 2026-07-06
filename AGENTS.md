@@ -112,8 +112,8 @@ al **terremoto de junio de 2026**.
 Los enlaces viven en arreglos tipados exportados:
 
 - `acciones` (`AccionRaw`): botones principales (6, siempre visibles). `{ title, description, href, instagram?, x?, youtube?, website?, socials? }`. Renderizan todas las redes disponibles, no solo una.
-- `portales` (`PortalRaw`): "Otras formas de ayudar". `{ tag, title, description, href, grupo?, instagram?, socials?, keywords? }`. El campo `grupo` agrupa las tarjetas en subsecciones con título (ver `helpGroups` en `i18n/ui.ts`).
-- `otrasDonaciones` (`PortalRaw`): "Otras formas de donar". Solo campañas cuya ayuda llega a Venezuela.
+- `portales` (`PortalRaw`): "Plataformas de ayuda". `{ tag, title, description, href, grupo?, instagram?, socials?, keywords? }`. El campo `grupo` agrupa las tarjetas en subsecciones con título (ver `helpGroups` en `i18n/ui.ts`).
+- `otrasDonaciones` (`PortalRaw`): "Otras formas de donar". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
 - `organizaciones` (`PeriodistaRaw`): "Periodismo de investigación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
 - `prensa` (`PeriodistaRaw`): "Quién lo está contando". Agrega `x?`, `youtube?`, `website?`.
@@ -125,6 +125,9 @@ Notas:
 - Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en prensa).
   El componente detecta el ícono (Instagram, X, YouTube, sitio) automáticamente.
 - `PortalCard.astro` acepta `variant="alerta"` (rojo) para "Dónde NO donar".
+- Las secciones con `grupo` (`portales`, `otrasDonaciones`) se renderizan en subsecciones con `h3`
+  y cada una tiene su botón "Ver más / Ocultar" (muestra 3 tarjetas por defecto). Un ítem sin
+  `grupo` válido no se muestra: asigna siempre un grupo del orden definido en `Landing.astro`.
 
 ### `keywords` (búsqueda del directorio)
 

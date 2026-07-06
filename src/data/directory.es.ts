@@ -2,9 +2,9 @@ import type { AccionRaw, PortalRaw, PeriodistaRaw } from './directory'
 
 export const acciones = [
   {
-    title: 'Donar',
+    title: 'Dona ahora',
     description:
-      'Aporta con Pago Móvil, tarjeta internacional o cripto. Yummy y aliados igualan el 25%.',
+      'La vía más rápida para aportar: Pago Móvil, tarjeta internacional o cripto. Yummy y sus aliados igualan el 25% de cada donación para multiplicar tu ayuda.',
     href: 'https://dona.yummyrides.com/',
     instagram: 'https://www.instagram.com/yummyridesvzla/',
     keywords: ['cripto', 'tarjeta', 'yummy'],
@@ -27,29 +27,6 @@ export const acciones = [
     href: 'https://efecto-red.com/',
     instagram: 'https://www.instagram.com/yummyridesvzla/',
     keywords: ['voluntarios', 'medicos', 'psicologo'],
-  },
-  {
-    title: 'Reconecta Venezuela',
-    description:
-      'Mapa de puntos de internet satelital gratuito y teléfonos de emergencia para coordinar la ayuda.',
-    href: 'https://www.reconectavenezuela.com/',
-    instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
-    keywords: ['internet', 'wifi', 'satelital'],
-  },
-  {
-    title: 'Hazlo Hoy',
-    description:
-      'Mapa en vivo de la emergencia: busca o reporta desaparecidos, avisa que estás a salvo, reporta edificios dañados, pide ayuda u ofrece tu apoyo y encuentra centros de acopio.',
-    href: 'https://terremoto.hazlohoy.org/',
-    instagram: 'https://www.instagram.com/terremoto.hazlohoy/',
-    keywords: ['mapa', 'edificios', 'desaparecidos'],
-  },
-  {
-    title: 'Ayuda en Camino',
-    description:
-      'Centros de acopio, refugios y ONG publican en tiempo real qué necesitan. Filtra por zona o tipo de suministro, comprométete a llevar lo que puedas y entrégalo en la dirección exacta.',
-    href: 'https://ayudaencamino.com/',
-    keywords: ['acopio', 'refugios', 'insumos'],
   },
 ] satisfies AccionRaw[]
 
@@ -102,13 +79,23 @@ export const portales = [
     keywords: ['mapa', 'reportes', 'api'],
   },
   {
-    tag: 'Edificios',
-    title: 'Data Proven — Edificios',
+    tag: 'Mapa de ayuda',
+    title: 'Hazlo Hoy — Venezuela Ayuda',
     description:
-      'Directorio ciudadano que centraliza los reportes de edificios afectados por el terremoto: última señal de vida, personas asociadas, eventos recientes y qué se necesita (maquinaria, rescatistas, insumos) en cada lugar. Incluye un mapa colaborativo. Cada caso debe confirmarse en campo.',
-    href: 'https://venezuela.dataproven.org/edificios',
+      'Plataforma comunitaria con un mapa en vivo de la emergencia: busca o reporta desaparecidos, avisa que estás a salvo, reporta edificios dañados, pide ayuda u ofrece tu apoyo y encuentra centros de acopio. Iniciativa ciudadana independiente.',
+    href: 'https://terremoto.hazlohoy.org/',
     grupo: 'mapas',
-    keywords: ['rescatistas', 'maquinaria', 'mapa'],
+    instagram: 'https://www.instagram.com/terremoto.hazlohoy/',
+    keywords: ['mapa', 'edificios', 'desaparecidos'],
+  },
+  {
+    tag: 'Búsqueda unificada',
+    title: 'Data Proven — Deep Search',
+    description:
+      'Búsqueda unificada que consulta a la vez varias apps ciudadanas de desaparecidos y personas encontradas tras el terremoto, estandarizando reportes duplicados o contradictorios. También reúne edificaciones y casos. Esfuerzo ciudadano que conecta iniciativas sin reemplazarlas; cada caso debe confirmarse en campo.',
+    href: 'https://venezuela.dataproven.org/',
+    grupo: 'personas',
+    keywords: ['desaparecidos', 'deep search', 'apps'],
   },
   {
     tag: 'Centros de acopio',
@@ -139,6 +126,15 @@ export const portales = [
     grupo: 'acopio',
     instagram: 'https://www.instagram.com/daunamano.ve/',
     keywords: ['solicitudes', 'insumos', 'whatsapp'],
+  },
+  {
+    tag: 'Coordinación',
+    title: 'Ayuda en Camino',
+    description:
+      'Plataforma donde centros de acopio, refugios y ONG publican sus necesidades en tiempo real. Filtra por zona o tipo de suministro, comprométete a llevar lo que puedas y entrégalo en la dirección exacta.',
+    href: 'https://ayudaencamino.com/',
+    grupo: 'acopio',
+    keywords: ['acopio', 'refugios', 'insumos'],
   },
   {
     tag: 'Insumos',
@@ -225,6 +221,16 @@ export const portales = [
     keywords: ['traslados', 'rescatistas', 'bomberos'],
   },
   {
+    tag: 'SOS',
+    title: 'Yummy SOS',
+    description:
+      'Plataforma de Yummy para reportar estructuras dañadas y emergencias tras el terremoto: sube fotos y la ubicación para acelerar los rescates y coordinar la respuesta.',
+    href: 'https://sos.yummyrides.com/',
+    grupo: 'rescate',
+    instagram: 'https://www.instagram.com/yummyridesvzla/',
+    keywords: ['edificios', 'estructuras', 'rescate'],
+  },
+  {
     tag: 'Mascotas',
     title: 'HuellaScan — S.O.S. Terremoto',
     description:
@@ -259,6 +265,16 @@ export const portales = [
     href: 'https://vzlayuda.com/',
     grupo: 'servicios',
     keywords: ['pedir ayuda', 'ofrecer ayuda', 'local'],
+  },
+  {
+    tag: 'Conectividad',
+    title: 'Reconecta Venezuela',
+    description:
+      'Mapa de puntos de internet satelital gratuito y teléfonos de emergencia para coordinar la ayuda.',
+    href: 'https://www.reconectavenezuela.com/',
+    grupo: 'servicios',
+    instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
+    keywords: ['internet', 'wifi', 'satelital'],
   },
   {
     tag: 'Donar seguro',
@@ -344,17 +360,6 @@ export const otrasDonaciones = [
     keywords: ['igualada', 'canada', 'cruz roja'],
   },
   {
-    tag: 'Cruz Roja Española',
-    title: 'Cruz Roja Española — Ayuda terremoto Venezuela',
-    description:
-      'Campaña de la Cruz Roja Española para el terremoto de Venezuela 2026: canaliza donaciones para asistencia humanitaria a las personas afectadas. Es la Cruz Roja de España, independiente de la venezolana.',
-    href: 'https://www2.cruzroja.es/-/ayuda-terremoto-venezuela-2026',
-    grupo: 'fondos',
-    instagram: 'https://www.instagram.com/cruzrojaesp/',
-    socials: ['https://x.com/CruzRojaEsp'],
-    keywords: ['espana', 'cruz roja', 'humanitaria'],
-  },
-  {
     tag: 'Internet libre',
     title: 'Internet para rescatistas y víctimas',
     description:
@@ -400,10 +405,10 @@ export const otrasDonaciones = [
     keywords: ['ninez', 'hospitales', 'paypal'],
   },
   {
-    tag: 'Colchones',
-    title: 'HEVENF — Un colchón para una familia',
+    tag: 'Ayuda directa',
+    title: 'HEVENF — Help for Venezuela Foundation',
     description:
-      'Help for Venezuela Foundation entrega colchones directamente a las familias damnificadas en Caracas; el distribuidor está en Venezuela, así que la ayuda llega rápido. Con $25 regalas un colchón: descanso, abrigo y dignidad.',
+      'Help for Venezuela Foundation lleva ayuda urgente a las familias damnificadas en Venezuela —alimentos, insumos médicos, artículos de primera necesidad y colchones—, con entrega en Caracas. Recauda por GoFundMe.',
     href: 'https://www.gofundme.com/f/donahevenf',
     grupo: 'vias',
     instagram: 'https://www.instagram.com/helpforvenezuelafoundation',
@@ -414,7 +419,7 @@ export const otrasDonaciones = [
     tag: 'Fundana',
     title: 'Emergencia Venezuela',
     description:
-      'Campaña de Fundana, fundación venezolana que protege y cuida a niños en situación de abandono o riesgo. Ante la emergencia del terremoto recauda fondos para atender a la niñez vulnerable bajo su resguardo.',
+      'Campaña de Fundana, fundación venezolana aliada de UNICEF con 34 años protegiendo a niños en situación de abandono o riesgo. Todas las donaciones van directo a Fundana en Venezuela para atender a la niñez vulnerable tras el terremoto.',
     href: 'https://www.gofundme.com/f/fundana-emergencia-venezuela',
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/fundana_fundacion/',
@@ -462,24 +467,24 @@ export const otrasDonaciones = [
     keywords: ['jesuitas', 'refugio', 'psicosocial'],
   },
   {
-    tag: 'Avalada por EE. UU.',
+    tag: 'Cristiana',
     title: "Samaritan's Purse",
     description:
-      'Organización autorizada por el Departamento de Estado de EE. UU. para responder a la emergencia por los terremotos en Venezuela.',
+      'Organización cristiana de respuesta a desastres que tras el terremoto aerotransportó insumos a Venezuela e instaló un hospital de campaña en La Guaira, capaz de atender a más de 100 pacientes al día con atención médica y agua potable.',
     href: 'https://www.samaritanspurse.org/article/samaritans-purse-responding-to-venezuela-quakes/',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/samaritanspurse/',
-    keywords: ['estados unidos', 'cristiana', 'departamento de estado'],
+    keywords: ['estados unidos', 'cristiana', 'hospital de campana'],
   },
   {
-    tag: 'Avalada por EE. UU.',
+    tag: 'Iglesia Católica',
     title: 'Catholic Relief Services',
     description:
-      'Organización autorizada por el Departamento de Estado de EE. UU. para recibir donaciones destinadas a Venezuela.',
+      'Agencia oficial de ayuda humanitaria de los obispos católicos de EE. UU. (USCCB) y miembro de Caritas Internationalis. Responde al terremoto con ayuda de emergencia para las familias afectadas al oeste de Caracas.',
     href: 'https://www.crs.org/donate/venezuela-earthquake',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/catholicreliefservices/',
-    keywords: ['catolica', 'estados unidos', 'departamento de estado'],
+    keywords: ['catolica', 'estados unidos', 'caritas'],
   },
   {
     tag: 'Farmacias',
@@ -532,16 +537,6 @@ export const otrasDonaciones = [
     keywords: ['agua', 'refugio', 'hospitales'],
   },
   {
-    tag: 'World Central Kitchen',
-    title: 'Comidas para sobrevivientes',
-    description:
-      'World Central Kitchen lleva comidas calientes a la primera línea de los desastres. Esta campaña cuenta con un aporte igualado por Endemol Shine Boomdog, que duplica cada donación.',
-    href: 'https://donate.wck.org/team/835442',
-    grupo: 'comida',
-    instagram: 'https://www.instagram.com/wckitchen/',
-    keywords: ['comida', 'igualada', 'cocina'],
-  },
-  {
     tag: 'Sun.Risas',
     title: 'Venezuela Earthquake Relief',
     description:
@@ -591,15 +586,6 @@ export const otrasDonaciones = [
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/alianzaxvenezuela/',
     keywords: ['argentina', 'acnur', 'refugio'],
-  },
-  {
-    tag: 'Educación',
-    title: 'FIFA Global Citizen Education Fund',
-    description:
-      'Fondo de educación de FIFA y Global Citizen, con Shakira como portavoz, que asignó 500.000 dólares para reincorporar a las aulas a niños en Venezuela cuya escolaridad se interrumpió por los sismos. Súmate al llamado para apoyar a estudiantes y docentes en la reconstrucción.',
-    href: 'https://www.globalcitizen.org/es/connect/join-shakiras-call/',
-    grupo: 'ninez',
-    keywords: ['educacion', 'ninez', 'shakira'],
   },
   {
     tag: 'Colombia',
@@ -686,7 +672,7 @@ export const otrasDonaciones = [
     tag: 'Victoria Venezuela',
     title: 'Venezuela Earthquake Relief',
     description:
-      'Victoria Venezuela Foundation, organización 501(c)(3) con sede en Weston (Florida), tiene a su propio equipo en el terreno entregando ayuda directa a las familias desplazadas junto a socios locales de confianza: alimentos, agua, insumos médicos y refugio. Las donaciones son deducibles de impuestos en EE. UU. y se procesan por Donorbox.',
+      'Victoria Venezuela Foundation, organización 501(c)(3) con sede en Weston (Florida), atiende a familias desplazadas en dos centros de apoyo —en Caracas (La Trinidad) y La Guaira (Caraballeda)— con alimentos, agua, insumos médicos, refugio y atención a la niñez. Deducible de impuestos en EE. UU. y procesado por Donorbox.',
     href: 'https://victoriavenezuelafoundation.org/venezuela-earthquake-relief/',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/victoriavenezuelafoundation/',
@@ -831,6 +817,43 @@ export const organizaciones = [
     href: 'https://valvulapolitica.com/',
     instagram: 'https://www.instagram.com/valvulapolitica/',
     keywords: ['investigacion', 'politica'],
+  },
+  {
+    tag: 'Investigación',
+    title: 'Un Mundo Sin Mordaza',
+    description:
+      'Organización venezolana de derechos humanos y libertad de expresión que documenta y denuncia la censura y la persecución a voluntarios y prensa durante la emergencia del terremoto. Síguelos en su sitio y redes.',
+    href: 'https://sinmordaza.org/',
+    instagram: 'https://www.instagram.com/sinmordaza/',
+    keywords: ['derechos humanos', 'censura'],
+  },
+  {
+    tag: 'Sociedad civil',
+    title: 'Laboratorio de Paz',
+    description:
+      'Organización venezolana de derechos humanos y análisis que estudia cómo sobrevive la sociedad civil bajo contextos autoritarios; aporta contexto sobre la represión y persecución que enfrentan voluntarios y ONG durante la emergencia. Síguelos en su sitio y redes.',
+    href: 'https://labpaz.org/',
+    instagram: 'https://www.instagram.com/lab.paz.ve/',
+    keywords: ['derechos humanos', 'sociedad civil'],
+  },
+  {
+    tag: 'Análisis',
+    title: 'La Gran Aldea',
+    description:
+      'Medio venezolano independiente de análisis y opinión que cubre la actualidad del país y la emergencia del terremoto. Síguelos en su sitio, Instagram y YouTube.',
+    href: 'https://laldea.site/',
+    instagram: 'https://www.instagram.com/lagranaldea/',
+    youtube: 'https://www.youtube.com/@LaGranAldea',
+    keywords: ['analisis', 'opinion'],
+  },
+  {
+    tag: 'Investigación',
+    title: 'Ecosistema G',
+    description:
+      'Medio venezolano independiente de periodismo e investigación que cubre la actualidad del país y la emergencia del terremoto. Síguelos en su sitio y redes.',
+    href: 'https://ecosistemag.com/',
+    instagram: 'https://www.instagram.com/ecosistemag/',
+    keywords: ['investigacion', 'independiente'],
   },
 ] satisfies PeriodistaRaw[]
 
