@@ -45,6 +45,7 @@ export interface UiStrings {
   footerMadeWith: string
   footerHeartSr: string
   footerSeeAbout: string
+  backToTop: string
   categoryLabels: Record<Categoria, string>
 }
 
@@ -91,7 +92,7 @@ const UI: Record<Locale, UiStrings> = {
     skipToContent: 'Ir al contenido',
     brand: '¿Dónde ayudar a Venezuela?',
     langSwitchLabel: 'Cambiar idioma',
-    eyebrowPrefix: 'Meta-sitio · Terremoto 24 de junio de 2026 · ',
+    eyebrowPrefix: 'Meta-sitio del terremoto del 24 de junio de 2026 · ',
     eyebrowLink: 'Ver detalles',
     h1: 'Unimos esfuerzos para ayudar a Venezuela',
     intro:
@@ -150,6 +151,7 @@ const UI: Record<Locale, UiStrings> = {
     footerMadeWith: 'Hecho con',
     footerHeartSr: 'corazón',
     footerSeeAbout: 'Ver Acerca',
+    backToTop: 'Volver arriba',
     categoryLabels: {
       Acción: 'Acción',
       Ayuda: 'Ayuda',
@@ -166,7 +168,7 @@ const UI: Record<Locale, UiStrings> = {
     skipToContent: 'Skip to content',
     brand: 'Where to help Venezuela?',
     langSwitchLabel: 'Change language',
-    eyebrowPrefix: 'Meta-site · June 24, 2026 earthquake · ',
+    eyebrowPrefix: 'Meta-site for the June 24, 2026 earthquake · ',
     eyebrowLink: 'See details',
     h1: 'Joining forces to help Venezuela',
     intro:
@@ -225,6 +227,7 @@ const UI: Record<Locale, UiStrings> = {
     footerMadeWith: 'Made with',
     footerHeartSr: 'heart',
     footerSeeAbout: 'See About',
+    backToTop: 'Back to top',
     categoryLabels: {
       Acción: 'Action',
       Ayuda: 'Help',

@@ -97,7 +97,9 @@ const primarySocial = socials[0]
       href={outboundHref}
       target="_blank"
       rel="noopener noreferrer"
-      class="after:absolute after:inset-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+      class={`after:absolute after:inset-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${
+        isAlerta ? 'focus-visible:outline-red-600' : 'focus-visible:outline-navy'
+      }`}
     >
       {title}
     </a>

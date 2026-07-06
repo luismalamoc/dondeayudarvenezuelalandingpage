@@ -68,3 +68,24 @@ body.fondo-listo::before {
 [data-collapsible][data-collapsed='true'] > *:nth-child(n + 4) {
   display: none;
 }
+
+.back-to-top {
+  opacity: 0;
+  transform: translateY(0.5rem);
+  pointer-events: none;
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back-to-top {
+    transition: none;
+  }
+}
