@@ -60,10 +60,10 @@ function categoryGroups(locale: Locale) {
   const items = [
     content.acciones,
     content.portales,
-    content.otrasDonaciones,
+    content.campanasDeDonacion,
     content.advertencias,
-    content.investigacion,
-    content.medios,
+    content.periodismoYVerificacion,
+    content.comunicadores,
   ]
   return FEED[locale].categorias.map((categoria, index) => ({
     ...categoria,

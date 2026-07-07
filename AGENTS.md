@@ -113,19 +113,19 @@ Los enlaces viven en arreglos tipados exportados:
 
 - `acciones` (`AccionRaw`): botones principales (6, siempre visibles). `{ title, description, href, instagram?, x?, youtube?, website?, socials? }`. Renderizan todas las redes disponibles, no solo una.
 - `portales` (`PortalRaw`): "Plataformas de ayuda". `{ tag, title, description, href, grupo?, instagram?, socials?, keywords? }`. El campo `grupo` agrupa las tarjetas en subsecciones con título (ver `helpGroups` en `i18n/ui.ts`).
-- `otrasDonaciones` (`PortalRaw`): "Otras formas de donar". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
+- `campanasDeDonacion` (`PortalRaw`): "Elige una causa y dona". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
-- `investigacion` (`PeriodistaRaw`): "Periodismo de investigación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
-- `medios` (`PeriodistaRaw`): "Quién lo está contando". Agrega `x?`, `youtube?`, `website?`.
+- `periodismoYVerificacion` (`PeriodistaRaw`): "Periodismo y verificación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
+- `comunicadores` (`PeriodistaRaw`): "Quién lo está contando". Agrega `x?`, `youtube?`, `website?`.
 - `buildDirectory()` normaliza y ordena todo para el buscador; no la edites para agregar contenido.
 
 Notas:
 
 - El dominio mostrado se deriva de `href`; no lo escribas a mano.
-- Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en `medios`/`investigacion`).
+- Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en `comunicadores`/`periodismoYVerificacion`).
   El componente detecta el ícono (Instagram, X, YouTube, sitio) automáticamente.
 - `PortalCard.astro` acepta `variant="alerta"` (rojo) para "Dónde NO donar".
-- Las secciones con `grupo` (`portales`, `otrasDonaciones`) se renderizan en subsecciones con `h3`
+- Las secciones con `grupo` (`portales`, `campanasDeDonacion`) se renderizan en subsecciones con `h3`
   y cada una tiene su botón "Ver más / Ocultar" (muestra 3 tarjetas por defecto). Un ítem sin
   `grupo` válido no se muestra: asigna siempre un grupo del orden definido en `Landing.astro`.
 
@@ -143,18 +143,18 @@ recargar el filtrado en el navegador del cliente).
   `psicólogo`) para mejorar la búsqueda sin inflar el índice.
 - Localiza los keywords por idioma (es: `mascotas`; en: `pets`).
 
-### `medios` vs `investigacion` (regla)
+### `comunicadores` vs `periodismoYVerificacion` (regla)
 
 Distingue el tipo de enlace antes de agregarlo:
 
-- `medios` ("Quién lo está contando"): **personas o canales** que transmiten/reportan de
+- `comunicadores` ("Quién lo está contando"): **personas o canales** que transmiten/reportan de
   forma continua. `href` apunta a su **perfil o canal** (X, YouTube, Instagram, sitio).
-- `investigacion` ("Periodismo de investigación"): **medios de investigación y verificación**
+- `periodismoYVerificacion` ("Periodismo y verificación"): **medios de investigación y verificación**
   (Armando.info, Cazadores de Fake News, Guacamaya, etc.). `href` va a su **perfil o sitio**,
   no a un artículo puntual. Sin medios comerciales arbitrarios.
 
-Regla práctica: si es una **persona/canal** que cubre la emergencia, va en `medios`; si es una
-**organización de investigación/verificación**, va en `investigacion`. No se enlazan notas sueltas.
+Regla práctica: si es una **persona/canal** que cubre la emergencia, va en `comunicadores`; si es una
+**organización de investigación/verificación**, va en `periodismoYVerificacion`. No se enlazan notas sueltas.
 
 ## Endpoints generados (mantener sincronizados con los datos)
 

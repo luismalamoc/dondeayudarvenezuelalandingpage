@@ -22,11 +22,12 @@ const meta = getMeta(locale)
 const content = getContent(locale)
 const directory = buildDirectory(locale)
 
-const { acciones, portales, otrasDonaciones, advertencias, investigacion, medios } = content
+const { acciones, portales, campanasDeDonacion, advertencias, periodismoYVerificacion, comunicadores } =
+  content
 
 // Slugs de afiche por referencia de ítem, derivados del mismo orden que usa
 // getStaticPaths de las páginas póster, para que los enlaces coincidan.
-// La lista incluye la acción "Dona ahora" (Yummy) seguida de otrasDonaciones.
+// La lista incluye la acción "Dona ahora" (Yummy) seguida de campanasDeDonacion.
 const donationPosters = getDonationPosterItems(locale)
 const donationSlugs = posterSlugs(donationPosters.map((item) => item.title))
 const posterSlugByItem = new Map(donationPosters.map((item, i) => [item, donationSlugs[i]]))
@@ -86,7 +87,7 @@ const donacionesPorGrupo = donateGroupOrder
   .map((grupo) => ({
     grupo,
     label: ui.donateGroups[grupo] ?? grupo,
-    items: otrasDonaciones.filter((p) => p.grupo === grupo),
+    items: campanasDeDonacion.filter((p) => p.grupo === grupo),
   }))
   .filter((g) => g.items.length > 0)
 
@@ -142,7 +143,7 @@ const jsonLd = {
   dateModified: new Date().toISOString().slice(0, 10),
   mainEntity: {
     '@type': 'ItemList',
-    itemListElement: [...acciones, ...portales, ...otrasDonaciones, ...investigacion].map(
+    itemListElement: [...acciones, ...portales, ...campanasDeDonacion, ...periodismoYVerificacion].map(
       (item, index) => ({
         '@type': 'ListItem',
         position: index + 1,
@@ -494,18 +495,20 @@ const jsonLd = {
           data-collapsible
           data-collapsed="true"
         >
-          {investigacion.map((recurso) => <PortalCard {...recurso} {...cardLabels} />)}
+          {periodismoYVerificacion.map((recurso) => (
+            <PortalCard {...recurso} {...cardLabels} />
+          ))}
         </div>
         {
-          investigacion.length > 3 && (
+          periodismoYVerificacion.length > 3 && (
             <button
               type="button"
               class="ver-mas mt-6 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
               aria-expanded="false"
-              data-ver-mas={`${ui.showMoreLabel} (${investigacion.length - 3})`}
+              data-ver-mas={`${ui.showMoreLabel} (${periodismoYVerificacion.length - 3})`}
               data-ocultar={ui.hide}
             >
-              {`${ui.showMoreLabel} (${investigacion.length - 3})`}
+              {`${ui.showMoreLabel} (${periodismoYVerificacion.length - 3})`}
             </button>
           )
         }
@@ -522,18 +525,18 @@ const jsonLd = {
           data-collapsible
           data-collapsed="true"
         >
-          {medios.map((persona) => <PortalCard {...persona} {...cardLabels} />)}
+          {comunicadores.map((persona) => <PortalCard {...persona} {...cardLabels} />)}
         </div>
         {
-          medios.length > 3 && (
+          comunicadores.length > 3 && (
             <button
               type="button"
               class="ver-mas mt-6 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
               aria-expanded="false"
-              data-ver-mas={`${ui.showMoreLabel} (${medios.length - 3})`}
+              data-ver-mas={`${ui.showMoreLabel} (${comunicadores.length - 3})`}
               data-ocultar={ui.hide}
             >
-              {`${ui.showMoreLabel} (${medios.length - 3})`}
+              {`${ui.showMoreLabel} (${comunicadores.length - 3})`}
             </button>
           )
         }

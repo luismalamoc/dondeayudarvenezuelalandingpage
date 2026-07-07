@@ -50,10 +50,10 @@ export interface DirectoryItem {
 export interface LocaleContent {
   acciones: readonly AccionRaw[]
   portales: readonly PortalRaw[]
-  otrasDonaciones: readonly PortalRaw[]
+  campanasDeDonacion: readonly PortalRaw[]
   advertencias: readonly PortalRaw[]
-  investigacion: readonly PeriodistaRaw[]
-  medios: readonly PeriodistaRaw[]
+  periodismoYVerificacion: readonly PeriodistaRaw[]
+  comunicadores: readonly PeriodistaRaw[]
 }
 
 const CONTENT: Record<Locale, LocaleContent> = {
@@ -66,10 +66,10 @@ const CONTENT: Record<Locale, LocaleContent> = {
 const ARRAY_KEYS = [
   'acciones',
   'portales',
-  'otrasDonaciones',
+  'campanasDeDonacion',
   'advertencias',
-  'investigacion',
-  'medios',
+  'periodismoYVerificacion',
+  'comunicadores',
 ] as const
 
 for (const key of ARRAY_KEYS) {
@@ -100,7 +100,7 @@ export function getContent(locale: Locale): LocaleContent {
  * Fuente única para las páginas póster y sus enlaces desde las tarjetas.
  */
 export function getDonationPosterItems(locale: Locale): PortalRaw[] {
-  const { acciones, otrasDonaciones } = CONTENT[locale]
+  const { acciones, campanasDeDonacion } = CONTENT[locale]
   const dona = acciones[0]
   const donaPoster: PortalRaw = {
     tag: 'Yummy',
@@ -108,7 +108,7 @@ export function getDonationPosterItems(locale: Locale): PortalRaw[] {
     description: dona.description,
     href: dona.href,
   }
-  return [donaPoster, ...otrasDonaciones]
+  return [donaPoster, ...campanasDeDonacion]
 }
 
 function domainFromHref(href: string): string {
@@ -158,10 +158,10 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
   const groups: Array<{ categoria: Categoria; items: readonly (AccionRaw | PortalRaw)[] }> = [
     { categoria: 'Acción', items: content.acciones },
     { categoria: 'Ayuda', items: content.portales },
-    { categoria: 'Donar', items: content.otrasDonaciones },
+    { categoria: 'Donar', items: content.campanasDeDonacion },
     { categoria: 'Evitar', items: content.advertencias },
-    { categoria: 'Info', items: content.investigacion },
-    { categoria: 'Prensa', items: content.medios },
+    { categoria: 'Info', items: content.periodismoYVerificacion },
+    { categoria: 'Prensa', items: content.comunicadores },
   ]
 
   return groups

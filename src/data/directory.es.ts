@@ -365,7 +365,7 @@ export const portales = [
   },
 ] satisfies PortalRaw[]
 
-export const otrasDonaciones = [
+export const campanasDeDonacion = [
   {
     tag: 'GlobalGiving',
     title: 'Venezuela Earthquake Relief Fund',
@@ -756,6 +756,7 @@ export const otrasDonaciones = [
     href: 'https://www.gofundme.com/f/ayudanos-a-alimentar-a-mas-de-2000-personas-diarias',
     grupo: 'comida',
     instagram: 'https://www.instagram.com/cocinandoxvzla/',
+    socials: ['https://cocinandoporvenezuela.org/'],
     keywords: ['comida', 'caracas', 'insumos'],
   },
   {
@@ -871,7 +872,7 @@ export const advertencias = [
   },
 ] satisfies PortalRaw[]
 
-export const investigacion = [
+export const periodismoYVerificacion = [
   {
     tag: 'Investigación',
     title: 'Armando.info',
@@ -1015,7 +1016,7 @@ export const investigacion = [
   },
 ] satisfies PeriodistaRaw[]
 
-export const medios = [
+export const comunicadores = [
   {
     tag: 'Periodista',
     title: 'Germania Rodríguez Poleo',
