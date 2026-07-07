@@ -130,7 +130,7 @@ const homeHref = localizedPath(locale)
           </div>
           <p class="text-center text-sm font-bold text-navy">{ui.posterScanLabel}</p>
           <p class="text-center text-sm text-slate-500">
-            {ui.posterUrlLabel}
+            {ui.posterUrlLabel}{' '}
             <span class="font-bold break-all text-navy">{displayUrl}</span>
           </p>
         </div>
@@ -146,6 +146,12 @@ const homeHref = localizedPath(locale)
 
     <style>
       @media print {
+        /* Conserva colores de fondo (insignia amarilla, caja del QR, píldoras)
+           que los navegadores omiten por defecto al imprimir. */
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
         .no-print {
           display: none !important;
         }
@@ -155,12 +161,10 @@ const homeHref = localizedPath(locale)
         }
         .poster {
           border: none !important;
-          border-radius: 0 !important;
-          max-width: none !important;
-          padding: 0 !important;
+          box-shadow: none !important;
         }
         @page {
-          margin: 16mm;
+          margin: 12mm;
         }
       }
     </style>
