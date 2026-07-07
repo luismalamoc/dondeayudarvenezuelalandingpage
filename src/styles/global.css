@@ -12,6 +12,12 @@ html {
   background-color: var(--color-lienzo);
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 body {
   font-family:
     ui-sans-serif,
@@ -61,6 +67,24 @@ body.fondo-listo::before {
 
 @media (prefers-reduced-motion: reduce) {
   .directory-panel {
+    animation: none;
+  }
+}
+
+.menu-secciones > summary {
+  list-style: none;
+}
+
+.menu-secciones > summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu-secciones[open] .menu-panel {
+  animation: directory-in 160ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-secciones[open] .menu-panel {
     animation: none;
   }
 }

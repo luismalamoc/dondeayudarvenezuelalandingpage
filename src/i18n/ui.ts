@@ -9,6 +9,10 @@ export interface UiStrings {
   skipToContent: string
   brand: string
   langSwitchLabel: string
+  menuLabel: string
+  menuNavLabel: string
+  menuHome: string
+  menuAbout: string
   eyebrowPrefix: string
   eyebrowLink: string
   h1: string
@@ -99,6 +103,10 @@ const UI: Record<Locale, UiStrings> = {
     skipToContent: 'Ir al contenido',
     brand: '¿Dónde ayudar a Venezuela?',
     langSwitchLabel: 'Cambiar idioma',
+    menuLabel: 'Menú',
+    menuNavLabel: 'Secciones',
+    menuHome: 'Inicio',
+    menuAbout: 'Acerca',
     eyebrowPrefix: 'Meta-sitio del terremoto del 24 de junio de 2026 · ',
     eyebrowLink: 'Ver detalles',
     h1: 'Unimos esfuerzos para ayudar a Venezuela',
@@ -126,7 +134,7 @@ const UI: Record<Locale, UiStrings> = {
     avoidHeading: 'Dónde NO donar',
     avoidSubheading:
       'Organizaciones que perdieron su independencia. Te recomendamos evitarlas como canal de donación.',
-    infoHeading: 'Periodismo de investigación',
+    infoHeading: 'Periodismo y verificación',
     infoSubheading:
       'Organizaciones venezolanas de periodismo independiente y verificación de datos que investigan la emergencia del terremoto, muchas veces frente a la censura. Síguelas en sus canales y redes.',
     pressHeading: 'Quién lo está contando',
@@ -182,6 +190,10 @@ const UI: Record<Locale, UiStrings> = {
     skipToContent: 'Skip to content',
     brand: 'Where to help Venezuela?',
     langSwitchLabel: 'Change language',
+    menuLabel: 'Menu',
+    menuNavLabel: 'Sections',
+    menuHome: 'Home',
+    menuAbout: 'About',
     eyebrowPrefix: 'Meta-site for the June 24, 2026 earthquake · ',
     eyebrowLink: 'See details',
     h1: 'Joining forces to help Venezuela',
@@ -209,7 +221,7 @@ const UI: Record<Locale, UiStrings> = {
     avoidHeading: 'Where NOT to donate',
     avoidSubheading:
       'Organizations that lost their independence. We recommend avoiding them as a donation channel.',
-    infoHeading: 'Investigative journalism',
+    infoHeading: 'Journalism & fact-checking',
     infoSubheading:
       'Venezuelan independent journalism and fact-checking organizations investigating the earthquake emergency, often in the face of censorship. Follow them on their channels and networks.',
     pressHeading: 'Who is reporting it',

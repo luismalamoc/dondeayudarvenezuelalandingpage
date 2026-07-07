@@ -212,6 +212,66 @@ const jsonLd = {
     </a>
     <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div class="mx-auto flex max-w-5xl items-center gap-3 px-4 py-4 sm:px-6">
+        <details id="menu-secciones" class="menu-secciones relative shrink-0">
+          <summary
+            class="grid size-10 cursor-pointer place-items-center rounded-md text-slate-500 transition hover:bg-slate-100 hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+            aria-label={ui.menuLabel}
+            title={ui.menuLabel}
+          >
+            <svg
+              class="size-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </summary>
+          <nav
+            aria-label={ui.menuNavLabel}
+            class="menu-panel absolute top-full left-0 z-50 mt-2 w-60 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg"
+          >
+            <a
+              href="#inicio"
+              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.menuHome}</a
+            >
+            <a
+              href="#plataformas"
+              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.helpHeading}</a
+            >
+            <a
+              href="#donar"
+              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.donateHeading}</a
+            >
+            <a
+              href="#no-donar"
+              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.avoidHeading}</a
+            >
+            <a
+              href="#verificacion"
+              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.infoHeading}</a
+            >
+            <a
+              href="#prensa"
+              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.pressHeading}</a
+            >
+            <a
+              href={aboutPath(locale)}
+              class="block border-t border-slate-100 px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+              >{ui.menuAbout}</a
+            >
+          </nav>
+        </details>
         <span class="grid size-10 shrink-0 place-items-center rounded-md bg-amarillo text-navy">
           <svg
             class="size-6"
@@ -254,7 +314,7 @@ const jsonLd = {
 
     <span id="top-sentinel" aria-hidden="true" class="pointer-events-none absolute top-0"></span>
     <main id="contenido" tabindex="-1" class="flex-1">
-      <section class="mx-auto w-full max-w-5xl px-4 pt-12 pb-8 sm:px-6 sm:pt-16">
+      <section id="inicio" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 pt-12 pb-8 sm:px-6 sm:pt-16">
         <p class="text-sm font-bold tracking-wide text-slate-500 uppercase">
           {ui.eyebrowPrefix}
           <a
@@ -401,7 +461,7 @@ const jsonLd = {
         </div>
       </section>
 
-      <section class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+      <section id="plataformas" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
         <h2 class="text-2xl font-black text-navy">{ui.helpHeading}</h2>
         {
           portalesPorGrupo.map((grupo) => (
@@ -433,7 +493,7 @@ const jsonLd = {
         }
       </section>
 
-      <section class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+      <section id="donar" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
         <h2 class="text-2xl font-black text-navy">{ui.donateHeading}</h2>
         <p class="mt-2 text-sm leading-6 text-slate-600">
           {ui.donateSubheading}
@@ -473,7 +533,7 @@ const jsonLd = {
         }
       </section>
 
-      <section class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+      <section id="no-donar" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
         <h2 class="text-2xl font-black text-red-700">{ui.avoidHeading}</h2>
         <p class="mt-2 text-sm leading-6 text-slate-600">
           {ui.avoidSubheading}
@@ -483,7 +543,7 @@ const jsonLd = {
         </div>
       </section>
 
-      <section class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+      <section id="verificacion" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
         <h2 class="text-2xl font-black text-navy">{ui.infoHeading}</h2>
         <p class="mt-2 text-sm leading-6 text-slate-600">
           {ui.infoSubheading}
@@ -511,7 +571,7 @@ const jsonLd = {
         }
       </section>
 
-      <section class="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+      <section id="prensa" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
         <h2 class="text-2xl font-black text-navy">{ui.pressHeading}</h2>
         <p class="mt-2 text-sm leading-6 text-slate-600">
           {ui.pressSubheading}
@@ -582,6 +642,25 @@ const jsonLd = {
         <path d="M12 19V5M5 12l7-7 7 7"></path>
       </svg>
     </button>
+
+    <script>
+      // Cierra el menú de secciones al elegir un enlace, con Escape o al hacer click fuera.
+      // El scroll suave lo aporta `scroll-behavior` del CSS global.
+      const menu = document.getElementById('menu-secciones') as HTMLDetailsElement | null
+      if (menu) {
+        const cerrar = () => menu.removeAttribute('open')
+        menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', cerrar))
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && menu.open) {
+            cerrar()
+            menu.querySelector('summary')?.focus()
+          }
+        })
+        document.addEventListener('click', (e) => {
+          if (menu.open && !menu.contains(e.target as Node)) cerrar()
+        })
+      }
+    </script>
 
     <script>
       // Baraja las tarjetas de cada sección con "Ver más" en cada visita (Fisher-Yates),
