@@ -499,7 +499,10 @@ export const otrasDonaciones = [
     href: 'https://donorbox.org/emergency-relief-for-venezuela-s-earthquake-survivors',
     grupo: 'rescate',
     instagram: 'https://www.instagram.com/givepandevida/',
-    socials: ['https://www.instagram.com/ucvfirefighters/','https://www.instagram.com/bomberosucv/'],
+    socials: [
+      'https://www.instagram.com/ucvfirefighters/',
+      'https://www.instagram.com/bomberosucv/',
+    ],
     keywords: ['bomberos', 'ucv', 'caracas'],
   },
   {

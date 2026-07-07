@@ -19,6 +19,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
+      filter: (page) => !/\/(imprimir|en\/print)\//.test(page),
       i18n: {
         defaultLocale: 'es',
         locales: {

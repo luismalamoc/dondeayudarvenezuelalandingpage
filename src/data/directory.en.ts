@@ -526,7 +526,7 @@ export const otrasDonaciones = [
     tag: 'Christian',
     title: "Samaritan's Purse",
     description:
-      "Christian disaster-relief organization that airlifted supplies to Venezuela after the earthquake and set up an Emergency Field Hospital in La Guaira, able to treat more than 100 patients a day with medical care and clean water.",
+      'Christian disaster-relief organization that airlifted supplies to Venezuela after the earthquake and set up an Emergency Field Hospital in La Guaira, able to treat more than 100 patients a day with medical care and clean water.',
     href: 'https://www.samaritanspurse.org/article/samaritans-purse-responding-to-venezuela-quakes/',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/samaritanspurse/',
@@ -881,7 +881,7 @@ export const investigacion = [
     tag: 'Fact-checking',
     title: 'Cazadores de Fake News',
     description:
-      "Venezuelan NGO for digital verification and investigation (OSINT). It debunks disinformation about the earthquake —inflated tolls, fake videos and AI-generated images— so you can decide and donate with real data, not rumors.",
+      'Venezuelan NGO for digital verification and investigation (OSINT). It debunks disinformation about the earthquake —inflated tolls, fake videos and AI-generated images— so you can decide and donate with real data, not rumors.',
     href: 'https://www.cazadores.info/',
     instagram: 'https://www.instagram.com/cazamosfakenews/',
     keywords: ['osint', 'disinformation', 'hoaxes'],

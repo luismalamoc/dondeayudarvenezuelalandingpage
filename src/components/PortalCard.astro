@@ -16,6 +16,8 @@ interface Props {
   youtube?: string
   website?: string
   socials?: string[]
+  printHref?: string
+  printLabel?: string
 }
 
 const {
@@ -33,6 +35,8 @@ const {
   youtube,
   website,
   socials: extraSocials,
+  printHref,
+  printLabel = 'Imprimir',
 } = Astro.props
 const outboundHref = withUtm(href)
 const domain = new URL(href).hostname.replace(/^www\./, '')
@@ -233,4 +237,28 @@ const primarySocial = socials[0]
     </svg>
     {domain}
   </span>
+  {
+    printHref ? (
+      <a
+        href={printHref}
+        class="relative z-10 mt-4 inline-flex w-fit items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+        aria-label={`${printLabel}: ${title}`}
+      >
+        <svg
+          class="size-3.5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <rect x="6" y="14" width="12" height="8" />
+        </svg>
+        {printLabel}
+      </a>
+    ) : null
+  }
 </div>

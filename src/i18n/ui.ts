@@ -46,6 +46,14 @@ export interface UiStrings {
   footerHeartSr: string
   footerSeeAbout: string
   backToTop: string
+  printButton: string
+  posterBadge: string
+  posterScanLabel: string
+  posterUrlLabel: string
+  posterPrintAction: string
+  posterAntifraud: string
+  posterFooter: string
+  posterBack: string
   categoryLabels: Record<Categoria, string>
 }
 
@@ -152,6 +160,15 @@ const UI: Record<Locale, UiStrings> = {
     footerHeartSr: 'corazón',
     footerSeeAbout: 'Ver Acerca',
     backToTop: 'Volver arriba',
+    printButton: 'Imprimir',
+    posterBadge: 'Afiche para imprimir',
+    posterScanLabel: 'Escanea el código para donar',
+    posterUrlLabel: 'O visita',
+    posterPrintAction: 'Imprimir / Guardar como PDF',
+    posterAntifraud:
+      'Verifica siempre el canal oficial antes de donar. Este afiche solo enlaza a la organización; dondeayudarvenezuela.com no recibe ni gestiona donaciones.',
+    posterFooter: 'Directorio verificado de ayuda tras el terremoto de Venezuela (junio 2026)',
+    posterBack: 'Volver al directorio',
     categoryLabels: {
       Acción: 'Acción',
       Ayuda: 'Ayuda',
@@ -228,6 +245,15 @@ const UI: Record<Locale, UiStrings> = {
     footerHeartSr: 'heart',
     footerSeeAbout: 'See About',
     backToTop: 'Back to top',
+    printButton: 'Print',
+    posterBadge: 'Poster to print',
+    posterScanLabel: 'Scan the code to donate',
+    posterUrlLabel: 'Or visit',
+    posterPrintAction: 'Print / Save as PDF',
+    posterAntifraud:
+      'Always verify the official channel before donating. This poster only links to the organization; dondeayudarvenezuela.com does not receive or manage donations.',
+    posterFooter: 'Verified aid directory after the Venezuela earthquake (June 2026)',
+    posterBack: 'Back to the directory',
     categoryLabels: {
       Acción: 'Action',
       Ayuda: 'Help',
