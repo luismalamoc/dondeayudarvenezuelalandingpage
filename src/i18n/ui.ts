@@ -57,6 +57,7 @@ export interface UiStrings {
   posterAntifraud: string
   posterFooter: string
   posterBack: string
+  posterEmergency: string
   categoryLabels: Record<Categoria, string>
 }
 
@@ -174,6 +175,7 @@ const UI: Record<Locale, UiStrings> = {
     posterAntifraud: 'Verifica siempre el canal oficial antes de donar.',
     posterFooter: 'Directorio de ayuda tras el terremoto de Venezuela (junio 2026)',
     posterBack: 'Volver al directorio',
+    posterEmergency: 'Terremoto 2026',
     categoryLabels: {
       Acción: 'Acción',
       Ayuda: 'Ayuda',
@@ -261,6 +263,7 @@ const UI: Record<Locale, UiStrings> = {
     posterAntifraud: 'Always verify the official channel before donating.',
     posterFooter: 'Aid directory after the Venezuela earthquake (June 2026)',
     posterBack: 'Back to the directory',
+    posterEmergency: 'Earthquake 2026',
     categoryLabels: {
       Acción: 'Action',
       Ayuda: 'Help',

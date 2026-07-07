@@ -107,6 +107,10 @@ export function getDonationPosterItems(locale: Locale): PortalRaw[] {
     title: dona.title,
     description: dona.description,
     href: dona.href,
+    instagram: dona.instagram,
+    socials: [dona.x, dona.youtube, dona.website, ...(dona.socials ?? [])].filter(
+      (url): url is string => Boolean(url),
+    ),
   }
   return [donaPoster, ...campanasDeDonacion]
 }

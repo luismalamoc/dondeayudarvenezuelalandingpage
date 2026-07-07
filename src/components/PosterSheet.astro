@@ -24,6 +24,39 @@ const displayUrl = (() => {
 
 const pageTitle = `${item.title} · ${ui.brand}`
 const homeHref = localizedPath(locale)
+
+type SocialType = 'instagram' | 'x' | 'youtube' | 'website'
+
+function classifySocial(url: string): SocialType {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, '')
+    if (host === 'x.com' || host === 'twitter.com') return 'x'
+    if (host === 'instagram.com') return 'instagram'
+    if (host === 'youtube.com' || host === 'youtu.be') return 'youtube'
+  } catch {}
+  return 'website'
+}
+
+function socialHandle(url: string, type: SocialType): string {
+  try {
+    if (type === 'website') return new URL(url).hostname.replace(/^www\./, '')
+    const path = new URL(url).pathname.replace(/^\/+|\/+$/g, '')
+    return path.startsWith('@') ? path : `@${path}`
+  } catch {
+    return url
+  }
+}
+
+const primarySocialUrl = [item.instagram, ...(item.socials ?? [])].find((url): url is string =>
+  Boolean(url),
+)
+const primarySocial = primarySocialUrl
+  ? {
+      url: primarySocialUrl,
+      type: classifySocial(primarySocialUrl),
+      handle: socialHandle(primarySocialUrl, classifySocial(primarySocialUrl)),
+    }
+  : null
 ---
 
 <!doctype html>
@@ -86,26 +119,117 @@ const homeHref = localizedPath(locale)
       <article
         class="poster mx-auto flex flex-col rounded-2xl border border-slate-200 bg-white p-6 sm:p-8"
       >
-        <div class="flex items-center gap-2 text-sm font-black text-navy">
-          <span class="grid size-8 shrink-0 place-items-center rounded-md bg-amarillo text-navy">
+        <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <div class="flex items-center gap-2 text-sm font-black text-navy">
+            <span class="grid size-8 shrink-0 place-items-center rounded-md bg-amarillo text-navy">
+              <svg
+                class="size-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M11 14h2a3 3 0 0 0 0-6h-3l-3 3M7 16l3 3 7-7M5 11l3-3"></path>
+              </svg>
+            </span>
+            {ui.brand}
+          </div>
+
+          <div class="flex items-center gap-2">
             <svg
-              class="size-5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
+              class="h-5 w-[30px] shrink-0 rounded-[3px] ring-1 ring-slate-300"
+              viewBox="0 0 24 16"
               aria-hidden="true"
             >
-              <path d="M11 14h2a3 3 0 0 0 0-6h-3l-3 3M7 16l3 3 7-7M5 11l3-3"></path>
+              <defs>
+                <clipPath id="ve-flag">
+                  <rect width="24" height="16" rx="3"></rect>
+                </clipPath>
+                <path
+                  id="ve-star"
+                  d="M0 -1 0.235 -0.324 0.951 -0.309 0.38 0.124 0.588 0.809 0 0.4 -0.588 0.809 -0.38 0.124 -0.951 -0.309 -0.235 -0.324Z"
+                ></path>
+              </defs>
+              <g clip-path="url(#ve-flag)">
+                <rect width="24" height="16" fill="#cf142b"></rect>
+                <rect width="24" height="10.67" fill="#00247d"></rect>
+                <rect width="24" height="5.33" fill="#fcd116"></rect>
+                <g fill="#fff">
+                  <use href="#ve-star" transform="translate(6.8 8.7) scale(0.8)"></use>
+                  <use href="#ve-star" transform="translate(8.53 8.25) scale(0.8)"></use>
+                  <use href="#ve-star" transform="translate(10.27 7.9) scale(0.8)"></use>
+                  <use href="#ve-star" transform="translate(12 7.75) scale(0.8)"></use>
+                  <use href="#ve-star" transform="translate(13.73 7.9) scale(0.8)"></use>
+                  <use href="#ve-star" transform="translate(15.47 8.25) scale(0.8)"></use>
+                  <use href="#ve-star" transform="translate(17.2 8.7) scale(0.8)"></use>
+                </g>
+              </g>
             </svg>
-          </span>
-          {ui.brand}
+            <span class="text-sm font-black tracking-[0.14em] text-navy uppercase">
+              {ui.posterEmergency}
+            </span>
+          </div>
         </div>
 
         <h1 class="mt-6 text-3xl leading-tight font-black text-navy sm:text-4xl">{item.tag}</h1>
-        <p class="mt-2 text-lg leading-snug font-bold text-navy/70">{item.title}</p>
+        <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
+          <p class="text-lg leading-snug font-bold text-navy/70">{item.title}</p>
+          {
+            primarySocial && (
+              <a
+                href={primarySocial.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={primarySocial.handle}
+                class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy transition hover:text-navy-700"
+              >
+                {primarySocial.type === 'x' ? (
+                  <svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg>
+                ) : primarySocial.type === 'youtube' ? (
+                  <svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M23.5 6.2a3 3 0 0 0-2.11-2.13C19.53 3.55 12 3.55 12 3.55s-7.53 0-9.39.52A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.11 2.13c1.86.52 9.39.52 9.39.52s7.53 0 9.39-.52A3 3 0 0 0 23.5 17.8 31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.25 3.6z" />
+                  </svg>
+                ) : primarySocial.type === 'website' ? (
+                  <svg
+                    class="size-4 shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M2 12h20" />
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                ) : (
+                  <svg
+                    class="size-4 shrink-0"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                )}
+                <span class="break-all">{primarySocial.handle}</span>
+              </a>
+            )
+          }
+        </div>
         <p class="mt-3 text-base leading-6 text-slate-600">{item.description}</p>
 
         <div class="mt-6 flex flex-col items-center gap-3 rounded-xl bg-lienzo p-5">
