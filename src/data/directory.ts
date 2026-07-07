@@ -51,8 +51,8 @@ export interface LocaleContent {
   portales: readonly PortalRaw[]
   otrasDonaciones: readonly PortalRaw[]
   advertencias: readonly PortalRaw[]
-  organizaciones: readonly PeriodistaRaw[]
-  prensa: readonly PeriodistaRaw[]
+  investigacion: readonly PeriodistaRaw[]
+  medios: readonly PeriodistaRaw[]
 }
 
 const CONTENT: Record<Locale, LocaleContent> = {
@@ -67,8 +67,8 @@ const ARRAY_KEYS = [
   'portales',
   'otrasDonaciones',
   'advertencias',
-  'organizaciones',
-  'prensa',
+  'investigacion',
+  'medios',
 ] as const
 
 for (const key of ARRAY_KEYS) {
@@ -141,8 +141,8 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
     { categoria: 'Ayuda', items: content.portales },
     { categoria: 'Donar', items: content.otrasDonaciones },
     { categoria: 'Evitar', items: content.advertencias },
-    { categoria: 'Info', items: content.organizaciones },
-    { categoria: 'Prensa', items: content.prensa },
+    { categoria: 'Info', items: content.investigacion },
+    { categoria: 'Prensa', items: content.medios },
   ]
 
   return groups

@@ -62,8 +62,8 @@ function categoryGroups(locale: Locale) {
     content.portales,
     content.otrasDonaciones,
     content.advertencias,
-    content.organizaciones,
-    content.prensa,
+    content.investigacion,
+    content.medios,
   ]
   return FEED[locale].categorias.map((categoria, index) => ({
     ...categoria,

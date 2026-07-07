@@ -115,14 +115,14 @@ Los enlaces viven en arreglos tipados exportados:
 - `portales` (`PortalRaw`): "Plataformas de ayuda". `{ tag, title, description, href, grupo?, instagram?, socials?, keywords? }`. El campo `grupo` agrupa las tarjetas en subsecciones con título (ver `helpGroups` en `i18n/ui.ts`).
 - `otrasDonaciones` (`PortalRaw`): "Otras formas de donar". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
-- `organizaciones` (`PeriodistaRaw`): "Periodismo de investigación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
-- `prensa` (`PeriodistaRaw`): "Quién lo está contando". Agrega `x?`, `youtube?`, `website?`.
+- `investigacion` (`PeriodistaRaw`): "Periodismo de investigación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
+- `medios` (`PeriodistaRaw`): "Quién lo está contando". Agrega `x?`, `youtube?`, `website?`.
 - `buildDirectory()` normaliza y ordena todo para el buscador; no la edites para agregar contenido.
 
 Notas:
 
 - El dominio mostrado se deriva de `href`; no lo escribas a mano.
-- Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en prensa).
+- Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en `medios`/`investigacion`).
   El componente detecta el ícono (Instagram, X, YouTube, sitio) automáticamente.
 - `PortalCard.astro` acepta `variant="alerta"` (rojo) para "Dónde NO donar".
 - Las secciones con `grupo` (`portales`, `otrasDonaciones`) se renderizan en subsecciones con `h3`
@@ -143,18 +143,18 @@ recargar el filtrado en el navegador del cliente).
   `psicólogo`) para mejorar la búsqueda sin inflar el índice.
 - Localiza los keywords por idioma (es: `mascotas`; en: `pets`).
 
-### `prensa` vs `organizaciones` (regla)
+### `medios` vs `investigacion` (regla)
 
 Distingue el tipo de enlace antes de agregarlo:
 
-- `prensa` ("Quién lo está contando"): **personas o canales** que transmiten/reportan de
+- `medios` ("Quién lo está contando"): **personas o canales** que transmiten/reportan de
   forma continua. `href` apunta a su **perfil o canal** (X, YouTube, Instagram, sitio).
-- `organizaciones` ("Periodismo de investigación"): **medios de investigación y verificación**
+- `investigacion` ("Periodismo de investigación"): **medios de investigación y verificación**
   (Armando.info, Cazadores de Fake News, Guacamaya, etc.). `href` va a su **perfil o sitio**,
   no a un artículo puntual. Sin medios comerciales arbitrarios.
 
-Regla práctica: si es una **persona/canal** que cubre la emergencia, va en `prensa`; si es una
-**organización de investigación/verificación**, va en `organizaciones`. No se enlazan notas sueltas.
+Regla práctica: si es una **persona/canal** que cubre la emergencia, va en `medios`; si es una
+**organización de investigación/verificación**, va en `investigacion`. No se enlazan notas sueltas.
 
 ## Endpoints generados (mantener sincronizados con los datos)
 

@@ -867,7 +867,7 @@ export const advertencias = [
   },
 ] satisfies PortalRaw[]
 
-export const organizaciones = [
+export const investigacion = [
   {
     tag: 'Investigation',
     title: 'Armando.info',
@@ -1011,7 +1011,7 @@ export const organizaciones = [
   },
 ] satisfies PeriodistaRaw[]
 
-export const prensa = [
+export const medios = [
   {
     tag: 'Journalist',
     title: 'Germania Rodríguez Poleo',

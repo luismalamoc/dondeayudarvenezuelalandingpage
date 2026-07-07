@@ -16,7 +16,7 @@ const meta = getMeta(locale)
 const content = getContent(locale)
 const directory = buildDirectory(locale)
 
-const { acciones, portales, otrasDonaciones, advertencias, organizaciones, prensa } = content
+const { acciones, portales, otrasDonaciones, advertencias, investigacion, medios } = content
 
 type SocialType = 'instagram' | 'x' | 'youtube' | 'website'
 
@@ -128,7 +128,7 @@ const jsonLd = {
   dateModified: new Date().toISOString().slice(0, 10),
   mainEntity: {
     '@type': 'ItemList',
-    itemListElement: [...acciones, ...portales, ...otrasDonaciones, ...organizaciones].map(
+    itemListElement: [...acciones, ...portales, ...otrasDonaciones, ...investigacion].map(
       (item, index) => ({
         '@type': 'ListItem',
         position: index + 1,
@@ -443,18 +443,18 @@ const jsonLd = {
           data-collapsible
           data-collapsed="true"
         >
-          {organizaciones.map((recurso) => <PortalCard {...recurso} {...cardLabels} />)}
+          {investigacion.map((recurso) => <PortalCard {...recurso} {...cardLabels} />)}
         </div>
         {
-          organizaciones.length > 3 && (
+          investigacion.length > 3 && (
             <button
               type="button"
               class="ver-mas mt-6 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
               aria-expanded="false"
-              data-ver-mas={`${ui.showMoreLabel} (${organizaciones.length - 3})`}
+              data-ver-mas={`${ui.showMoreLabel} (${investigacion.length - 3})`}
               data-ocultar={ui.hide}
             >
-              {`${ui.showMoreLabel} (${organizaciones.length - 3})`}
+              {`${ui.showMoreLabel} (${investigacion.length - 3})`}
             </button>
           )
         }
@@ -471,18 +471,18 @@ const jsonLd = {
           data-collapsible
           data-collapsed="true"
         >
-          {prensa.map((persona) => <PortalCard {...persona} {...cardLabels} />)}
+          {medios.map((persona) => <PortalCard {...persona} {...cardLabels} />)}
         </div>
         {
-          prensa.length > 3 && (
+          medios.length > 3 && (
             <button
               type="button"
               class="ver-mas mt-6 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
               aria-expanded="false"
-              data-ver-mas={`${ui.showMoreLabel} (${prensa.length - 3})`}
+              data-ver-mas={`${ui.showMoreLabel} (${medios.length - 3})`}
               data-ocultar={ui.hide}
             >
-              {`${ui.showMoreLabel} (${prensa.length - 3})`}
+              {`${ui.showMoreLabel} (${medios.length - 3})`}
             </button>
           )
         }
