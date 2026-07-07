@@ -1097,7 +1097,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Maryorin Méndez',
     description:
-      'Periodista que reporta sobre la emergencia y la actualidad de Venezuela en X e Instagram.',
+      'Periodista, cronista y documentalista venezolana con más de dos décadas de trayectoria, enfocada en derechos humanos y en las voces más vulnerables. Reporta sobre la emergencia del terremoto y la actualidad de Venezuela.',
     href: 'https://x.com/maryorinmendez',
     x: 'https://x.com/maryorinmendez',
     instagram: 'https://www.instagram.com/maryorin_mendez/',
@@ -1127,7 +1127,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Román Camacho',
     description:
-      'Periodista que reporta sobre la emergencia del terremoto y la actualidad de Venezuela en X e Instagram.',
+      'Periodista de sucesos venezolano radicado en Caracas; ha trabajado en Contrapunto, Unión Radio y como fotógrafo en La Patilla, y ganó el Premio Nacional de Periodismo 2024 (Medio Digital). Detenido por el régimen en 2025, informa en tiempo real sobre la emergencia del terremoto.',
     href: 'https://x.com/rcamachovzla',
     x: 'https://x.com/rcamachovzla',
     instagram: 'https://www.instagram.com/rcamachovzla',

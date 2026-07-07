@@ -1094,7 +1094,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Maryorin Méndez',
     description:
-      "Journalist reporting on the emergency and Venezuela's current affairs on X and Instagram.",
+      "Venezuelan journalist, chronicler and documentary maker with over two decades of experience, focused on human rights and the most vulnerable voices. She reports on the earthquake emergency and Venezuela's current affairs.",
     href: 'https://x.com/maryorinmendez',
     x: 'https://x.com/maryorinmendez',
     instagram: 'https://www.instagram.com/maryorin_mendez/',
@@ -1124,7 +1124,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Román Camacho',
     description:
-      "Journalist reporting on the earthquake emergency and Venezuela's current affairs on X and Instagram.",
+      'Venezuelan breaking-news journalist based in Caracas; he has worked at Contrapunto, Unión Radio and as a photographer for La Patilla, and won the 2024 National Journalism Award (Digital Media). Detained by the regime in 2025, he reports in real time on the earthquake emergency.',
     href: 'https://x.com/rcamachovzla',
     x: 'https://x.com/rcamachovzla',
     instagram: 'https://www.instagram.com/rcamachovzla',
