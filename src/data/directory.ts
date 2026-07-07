@@ -1,5 +1,6 @@
 import * as esData from './directory.es'
 import * as enData from './directory.en'
+import { getUi } from '../i18n/ui'
 
 export type Locale = 'es' | 'en'
 
@@ -153,6 +154,7 @@ function letterFor(title: string): string {
 
 export function buildDirectory(locale: Locale): DirectoryItem[] {
   const content = CONTENT[locale]
+  const categoryLabels = getUi(locale).categoryLabels
   const groups: Array<{ categoria: Categoria; items: readonly (AccionRaw | PortalRaw)[] }> = [
     { categoria: 'Acción', items: content.acciones },
     { categoria: 'Ayuda', items: content.portales },
@@ -178,7 +180,7 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
           domain: domainFromHref(item.href),
           letter: letterFor(item.title),
           search: normalizeText(
-            `${item.title} ${tag ?? ''} ${keywords.join(' ')} ${socials.map(handleFor).join(' ')}`,
+            `${item.title} ${tag ?? ''} ${categoryLabels[categoria]} ${keywords.join(' ')} ${socials.map(handleFor).join(' ')}`,
           ),
         }
       }),
