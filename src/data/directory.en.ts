@@ -1017,7 +1017,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Germania Rodríguez Poleo',
     description:
-      "Journalist covering Venezuela's crisis and the earthquake; she publishes news and interviews on X, Instagram and YouTube.",
+      "Venezuelan-American journalist, Miami correspondent for The Independent and a contributor to Caracas Chronicles, with a decade covering politics and breaking news. Daughter of journalist Patricia Poleo, she covers Venezuela's crisis and the earthquake.",
     href: 'https://x.com/iamGermania',
     x: 'https://x.com/iamGermania',
     instagram: 'https://www.instagram.com/iamgermania',
@@ -1039,7 +1039,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'David Placer',
     description:
-      "Journalist analyzing Venezuela's current affairs and the earthquake emergency; he publishes on X, Instagram and his YouTube channel.",
+      "Venezuelan journalist and writer based in Spain, known for his investigations into chavismo and the diaspora (author of ‘Los brujos de Chávez’). He analyzes Venezuela's current affairs and the earthquake emergency on his networks and YouTube channel.",
     href: 'https://x.com/dplacer',
     x: 'https://x.com/dplacer',
     instagram: 'https://www.instagram.com/davidplacer/',
@@ -1050,7 +1050,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Goizeder Azúa',
     description:
-      'Journalist reporting on Venezuela and the earthquake emergency; she shares coverage and analysis on X, Instagram and YouTube.',
+      "Venezuelan journalist and TV host, a former news anchor at the Televen channel. She shares coverage and analysis on Venezuela's current affairs and the earthquake emergency on her social networks and YouTube channel.",
     href: 'https://x.com/goiazua',
     x: 'https://x.com/goiazua',
     instagram: 'https://www.instagram.com/goiazua/',
@@ -1061,7 +1061,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Sergio Novelli',
     description:
-      "Journalist and host following Venezuela's current affairs and the earthquake on his social networks and his YouTube channel.",
+      "Venezuelan journalist, broadcaster and TV host with a long career at RCTV and Globovisión, winner of the Premio Ondas. From Miami he hosts ‘Al Día con Sergio’ on his digital platforms, following Venezuela's current affairs and the earthquake emergency.",
     href: 'https://x.com/SergioNovelliE',
     x: 'https://x.com/SergioNovelliE',
     instagram: 'https://www.instagram.com/sergionovelli/',
@@ -1083,7 +1083,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Gladys Rodríguez',
     description:
-      "Journalist reporting on Venezuela's crisis and the earthquake; she publishes on X, Instagram and her YouTube channel.",
+      "Venezuelan journalist with some 30 years of experience, formerly at Globovisión. She now hosts ‘Con Gladys Rodríguez’ on TVV Network from the U.S., reporting on Venezuela's crisis and the earthquake.",
     href: 'https://x.com/rodriguezgladys',
     x: 'https://x.com/rodriguezgladys',
     instagram: 'https://www.instagram.com/rodriguez_gladys/',
@@ -1207,7 +1207,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Seir Contreras',
     description:
-      'Journalist and communicator covering Venezuela’s current affairs and the earthquake emergency; he publishes on Instagram, YouTube and his website.',
+      "Venezuelan journalist who became widely known after being fired from Globovisión in 2023 for confronting a ruling-party lawmaker live on air. Now independent, he covers Venezuela's current affairs and the earthquake emergency from the ground.",
     href: 'https://seircontreras.com/',
     youtube: 'https://www.youtube.com/@seircontreras',
     instagram: 'https://www.instagram.com/seircontreras',

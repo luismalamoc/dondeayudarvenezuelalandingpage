@@ -1020,7 +1020,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Germania Rodríguez Poleo',
     description:
-      'Periodista que cubre la crisis de Venezuela y el terremoto; publica información y entrevistas en X, Instagram y YouTube.',
+      'Periodista venezolano-estadounidense, corresponsal en Miami de The Independent y colaboradora de Caracas Chronicles, con una década cubriendo política y sucesos. Hija de la periodista Patricia Poleo, cubre la crisis de Venezuela y el terremoto.',
     href: 'https://x.com/iamGermania',
     x: 'https://x.com/iamGermania',
     instagram: 'https://www.instagram.com/iamgermania',
@@ -1042,7 +1042,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'David Placer',
     description:
-      'Periodista que analiza la actualidad de Venezuela y la emergencia del terremoto; publica en X, Instagram y su canal de YouTube.',
+      'Periodista y escritor venezolano radicado en España, conocido por sus investigaciones sobre el chavismo y la diáspora (autor de «Los brujos de Chávez»). Analiza la actualidad de Venezuela y la emergencia del terremoto en sus redes y su canal de YouTube.',
     href: 'https://x.com/dplacer',
     x: 'https://x.com/dplacer',
     instagram: 'https://www.instagram.com/davidplacer/',
@@ -1053,7 +1053,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Goizeder Azúa',
     description:
-      'Periodista que informa sobre Venezuela y la emergencia del terremoto; comparte coberturas y análisis en X, Instagram y YouTube.',
+      'Periodista y presentadora venezolana, ex ancla de noticias del canal Televen. Comparte coberturas y análisis sobre la actualidad de Venezuela y la emergencia del terremoto en sus redes y su canal de YouTube.',
     href: 'https://x.com/goiazua',
     x: 'https://x.com/goiazua',
     instagram: 'https://www.instagram.com/goiazua/',
@@ -1064,7 +1064,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Sergio Novelli',
     description:
-      'Periodista y presentador que sigue la actualidad de Venezuela y el terremoto en sus redes y su canal de YouTube.',
+      'Periodista, locutor y presentador venezolano con una larga trayectoria en RCTV y Globovisión, ganador del Premio Ondas. Desde Miami conduce «Al Día con Sergio» en sus plataformas digitales, siguiendo la actualidad de Venezuela y la emergencia del terremoto.',
     href: 'https://x.com/SergioNovelliE',
     x: 'https://x.com/SergioNovelliE',
     instagram: 'https://www.instagram.com/sergionovelli/',
@@ -1086,7 +1086,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Gladys Rodríguez',
     description:
-      'Periodista que informa sobre la crisis de Venezuela y el terremoto; publica en X, Instagram y su canal de YouTube.',
+      'Periodista venezolana con unos 30 años de trayectoria, ex-Globovisión. Hoy conduce «Con Gladys Rodríguez» en TVV Network desde EE. UU., informando sobre la crisis de Venezuela y el terremoto.',
     href: 'https://x.com/rodriguezgladys',
     x: 'https://x.com/rodriguezgladys',
     instagram: 'https://www.instagram.com/rodriguez_gladys/',
@@ -1210,7 +1210,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Seir Contreras',
     description:
-      'Periodista y comunicador que cubre la actualidad de Venezuela y la emergencia del terremoto; publica en Instagram, YouTube y su sitio web.',
+      'Periodista venezolano que se hizo conocido tras ser despedido de Globovisión en 2023 por confrontar en vivo a un diputado oficialista. Hoy, de forma independiente, cubre la actualidad de Venezuela y la emergencia del terremoto desde el terreno.',
     href: 'https://seircontreras.com/',
     youtube: 'https://www.youtube.com/@seircontreras',
     instagram: 'https://www.instagram.com/seircontreras',
