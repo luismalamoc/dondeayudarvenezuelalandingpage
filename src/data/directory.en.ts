@@ -537,7 +537,7 @@ export const otrasDonaciones = [
     tag: 'Catholic Church',
     title: 'Catholic Relief Services',
     description:
-      'Official humanitarian relief agency of the U.S. Conference of Catholic Bishops (USCCB) and a member of Caritas Internationalis. It is responding to the earthquake with emergency aid for families affected west of Caracas.',
+      "One of the world's largest Catholic humanitarian agencies: the official relief arm of the U.S. Catholic Bishops (USCCB) and a member of Caritas Internationalis. It is already responding to the earthquake with emergency aid for families affected west of Caracas.",
     href: 'https://www.crs.org/donate/venezuela-earthquake',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/catholicreliefservices/',

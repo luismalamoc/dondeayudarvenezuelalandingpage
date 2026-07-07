@@ -540,7 +540,7 @@ export const otrasDonaciones = [
     tag: 'Iglesia Católica',
     title: 'Catholic Relief Services',
     description:
-      'Agencia oficial de ayuda humanitaria de los obispos católicos de EE. UU. (USCCB) y miembro de Caritas Internationalis. Responde al terremoto con ayuda de emergencia para las familias afectadas al oeste de Caracas.',
+      'Una de las mayores agencias humanitarias católicas del mundo: es el brazo oficial de ayuda de los obispos de EE. UU. (USCCB) y miembro de Caritas Internationalis. Ya responde al terremoto con ayuda de emergencia para las familias afectadas al oeste de Caracas.',
     href: 'https://www.crs.org/donate/venezuela-earthquake',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/catholicreliefservices/',
