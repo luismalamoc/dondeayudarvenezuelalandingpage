@@ -435,7 +435,7 @@ export const otrasDonaciones = [
     tag: 'Bitcoin',
     title: 'VZLA 2026 Earthquake Emergency Fund',
     description:
-      "Bitcoin fund from UCAB's BTC Academy (Universidad Católica Andrés Bello) to channel aid to those affected by the earthquake, using a fast donation route with no banking intermediaries.",
+      "Donate in Bitcoin, with no banks or intermediaries and from any country: UCAB's BTC Academy (Universidad Católica Andrés Bello) opened this fund to get aid to those affected by the earthquake quickly and traceably.",
     href: 'https://btc.academiasucab.com/fondo-emergencia-sismo-vzla-2026/',
     grupo: 'vias',
     instagram: 'https://www.instagram.com/academiabtcucab/',
@@ -445,7 +445,7 @@ export const otrasDonaciones = [
     tag: 'Jesuits',
     title: 'Fundación Loyola — Emergency response',
     description:
-      "Campaign by Fundación Loyola, a work of the Jesuits of Mexico, to support families affected by the earthquakes in Venezuela. Donations are channeled through the Unidos en la Misión office with the reference 'Emergencia 2026 MX'.",
+      "The Jesuits of Mexico open their doors to Venezuela: Fundación Loyola supports families affected by the earthquakes. Donations are channeled through the Unidos en la Misión office with the reference 'Emergencia 2026 MX'.",
     href: 'https://www.fundacionloyola.mx/atenci%C3%B3n-a-emergencias',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/fundacionloyola/',
@@ -465,7 +465,7 @@ export const otrasDonaciones = [
     tag: 'Direct aid',
     title: 'HEVENF — Help for Venezuela Foundation',
     description:
-      'Help for Venezuela Foundation brings urgent aid to displaced families in Venezuela —food, medical supplies, essential items and mattresses— delivered in Caracas. It fundraises via GoFundMe.',
+      'Aid that arrives and shows: Help for Venezuela Foundation delivers food, medical supplies, essential items and mattresses in Caracas to families hit by the earthquake. It fundraises via GoFundMe.',
     href: 'https://www.gofundme.com/f/donahevenf',
     grupo: 'vias',
     instagram: 'https://www.instagram.com/helpforvenezuelafoundation',
@@ -567,7 +567,7 @@ export const otrasDonaciones = [
     tag: 'GoFundMe',
     title: 'I Love Venezuela Foundation — Emergency relief',
     description:
-      'Campaign by the I Love Venezuela Foundation (We Love Foundation Inc.) together with Global Empowerment Mission: food, clean water, medical care, hygiene kits, temporary shelter and support for vulnerable families.',
+      'I Love Venezuela Foundation (We Love Foundation Inc.) teamed up with Global Empowerment Mission to bring a large-scale response after the earthquake: food, clean water, medical care, hygiene kits, temporary shelter and support for the most vulnerable families.',
     href: 'https://www.gofundme.com/f/emergency-relief-for-venezuela-earthquake-victims',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/welove_foundation/',
@@ -577,7 +577,7 @@ export const otrasDonaciones = [
     tag: 'Healing Venezuela',
     title: 'Emergency Appeal — Earthquake in Venezuela',
     description:
-      'JustGiving campaign by Healing Venezuela, a UK charity, to support hospitals, resident doctors and rescue services, and to buy medical supplies.',
+      "From the UK, the charity Healing Venezuela turns its work for Venezuela's health system toward the emergency: it supports hospitals, resident doctors and rescue services, and buys medical supplies. Donate in pounds via JustGiving.",
     href: 'https://www.justgiving.com/campaign/venezuelaearthquake2026',
     grupo: 'salud',
     instagram: 'https://www.instagram.com/healingvenezuela/',
@@ -849,7 +849,7 @@ export const otrasDonaciones = [
     tag: 'TECHO',
     title: 'Venezuela Emergency — TECHO Chile',
     description:
-      'TECHO Chile’s “Contigo donde más se necesite” campaign to help families affected by the earthquake in Venezuela. Donate in Chilean pesos by credit/debit card or Banco Estado.',
+      'TECHO, the well-known Latin American NGO that builds homes alongside communities, launched its “Contigo donde más se necesite” campaign from Chile for the earthquake in Venezuela. Donate in Chilean pesos by credit/debit card or Banco Estado.',
     href: 'https://dona.techochile.org/alcancia/contigo-donde-mas-se-necesite-terremoto-venezuela',
     grupo: 'fondos',
     keywords: ['techo', 'chile', 'housing'],

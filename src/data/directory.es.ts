@@ -435,7 +435,7 @@ export const otrasDonaciones = [
     tag: 'Bitcoin',
     title: 'Fondo de Emergencia Sismo VZLA 2026',
     description:
-      'Fondo en Bitcoin de la Academia BTC de la UCAB (Universidad Católica Andrés Bello) para canalizar ayuda a los afectados por el terremoto, aprovechando una vía de donación rápida y sin intermediarios bancarios.',
+      'Dona en Bitcoin, sin bancos ni intermediarios y desde cualquier país: la Academia BTC de la UCAB (Universidad Católica Andrés Bello) abrió este fondo para hacer llegar la ayuda a los afectados por el terremoto de forma rápida y trazable.',
     href: 'https://btc.academiasucab.com/fondo-emergencia-sismo-vzla-2026/',
     grupo: 'vias',
     instagram: 'https://www.instagram.com/academiabtcucab/',
@@ -445,7 +445,7 @@ export const otrasDonaciones = [
     tag: 'Jesuitas',
     title: 'Fundación Loyola — Atención a emergencias',
     description:
-      'Campaña de la Fundación Loyola, obra de los Jesuitas de México, para apoyar a las familias afectadas por los sismos en Venezuela. Las donaciones se canalizan a través de la oficina Unidos en la Misión con el concepto "Emergencia 2026 MX".',
+      'Los Jesuitas de México abren sus puertas a Venezuela: la Fundación Loyola apoya a las familias afectadas por los sismos. Las donaciones se canalizan a través de la oficina Unidos en la Misión con el concepto "Emergencia 2026 MX".',
     href: 'https://www.fundacionloyola.mx/atenci%C3%B3n-a-emergencias',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/fundacionloyola/',
@@ -465,7 +465,7 @@ export const otrasDonaciones = [
     tag: 'Ayuda directa',
     title: 'HEVENF — Help for Venezuela Foundation',
     description:
-      'Help for Venezuela Foundation lleva ayuda urgente a las familias damnificadas en Venezuela —alimentos, insumos médicos, artículos de primera necesidad y colchones—, con entrega en Caracas. Recauda por GoFundMe.',
+      'Ayuda que llega y se ve: Help for Venezuela Foundation entrega en Caracas alimentos, insumos médicos, artículos de primera necesidad y colchones a las familias damnificadas por el terremoto. Recauda por GoFundMe.',
     href: 'https://www.gofundme.com/f/donahevenf',
     grupo: 'vias',
     instagram: 'https://www.instagram.com/helpforvenezuelafoundation',
@@ -570,7 +570,7 @@ export const otrasDonaciones = [
     tag: 'GoFundMe',
     title: 'I Love Venezuela Foundation — Ayuda de emergencia',
     description:
-      'Campaña de I Love Venezuela Foundation (We Love Foundation Inc.) junto a Global Empowerment Mission: alimentos, agua potable, atención médica, kits de higiene, refugio temporal y apoyo a familias vulnerables.',
+      'I Love Venezuela Foundation (We Love Foundation Inc.) se unió a Global Empowerment Mission para llevar una respuesta a gran escala tras el terremoto: alimentos, agua potable, atención médica, kits de higiene, refugio temporal y apoyo a las familias más vulnerables.',
     href: 'https://www.gofundme.com/f/emergency-relief-for-venezuela-earthquake-victims',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/welove_foundation/',
@@ -580,7 +580,7 @@ export const otrasDonaciones = [
     tag: 'Healing Venezuela',
     title: 'Emergency Appeal — Earthquake in Venezuela',
     description:
-      'Campaña en JustGiving de Healing Venezuela, organización benéfica del Reino Unido, para apoyar hospitales, médicos residentes y servicios de rescate, y comprar insumos médicos.',
+      'Desde el Reino Unido, la organización benéfica Healing Venezuela vuelca su trabajo por la salud venezolana en la emergencia: apoya a hospitales, médicos residentes y servicios de rescate, y compra insumos médicos. Dona en libras por JustGiving.',
     href: 'https://www.justgiving.com/campaign/venezuelaearthquake2026',
     grupo: 'salud',
     instagram: 'https://www.instagram.com/healingvenezuela/',
@@ -852,7 +852,7 @@ export const otrasDonaciones = [
     tag: 'TECHO',
     title: 'Emergencia Venezuela — TECHO Chile',
     description:
-      'Campaña "Contigo donde más se necesite" de TECHO Chile para ir en ayuda de las familias afectadas por el terremoto en Venezuela. Dona en pesos chilenos con tarjeta de crédito/débito o Banco Estado.',
+      'TECHO, la reconocida ONG latinoamericana que construye viviendas junto a las comunidades, activó desde Chile su campaña "Contigo donde más se necesite" por el terremoto en Venezuela. Dona en pesos chilenos con tarjeta de crédito/débito o Banco Estado.',
     href: 'https://dona.techochile.org/alcancia/contigo-donde-mas-se-necesite-terremoto-venezuela',
     grupo: 'fondos',
     keywords: ['techo', 'chile', 'vivienda'],
