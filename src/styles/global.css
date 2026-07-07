@@ -79,6 +79,18 @@ body.fondo-listo::before {
   display: none;
 }
 
+.menu-secciones > summary .menu-icon-cerrar {
+  display: none;
+}
+
+.menu-secciones[open] > summary .menu-icon-abrir {
+  display: none;
+}
+
+.menu-secciones[open] > summary .menu-icon-cerrar {
+  display: block;
+}
+
 .menu-secciones[open] .menu-panel {
   animation: directory-in 160ms ease-out;
 }

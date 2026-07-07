@@ -212,66 +212,6 @@ const jsonLd = {
     </a>
     <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div class="mx-auto flex max-w-5xl items-center gap-3 px-4 py-4 sm:px-6">
-        <details id="menu-secciones" class="menu-secciones relative shrink-0">
-          <summary
-            class="grid size-10 cursor-pointer place-items-center rounded-md text-slate-500 transition hover:bg-slate-100 hover:text-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
-            aria-label={ui.menuLabel}
-            title={ui.menuLabel}
-          >
-            <svg
-              class="size-5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M4 6h16M4 12h16M4 18h16"></path>
-            </svg>
-          </summary>
-          <nav
-            aria-label={ui.menuNavLabel}
-            class="menu-panel absolute top-full left-0 z-50 mt-2 w-60 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg"
-          >
-            <a
-              href="#inicio"
-              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.menuHome}</a
-            >
-            <a
-              href="#plataformas"
-              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.helpHeading}</a
-            >
-            <a
-              href="#donar"
-              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.donateHeading}</a
-            >
-            <a
-              href="#no-donar"
-              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.avoidHeading}</a
-            >
-            <a
-              href="#verificacion"
-              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.infoHeading}</a
-            >
-            <a
-              href="#prensa"
-              class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.pressHeading}</a
-            >
-            <a
-              href={aboutPath(locale)}
-              class="block border-t border-slate-100 px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-              >{ui.menuAbout}</a
-            >
-          </nav>
-        </details>
         <span class="grid size-10 shrink-0 place-items-center rounded-md bg-amarillo text-navy">
           <svg
             class="size-6"
@@ -353,7 +293,7 @@ const jsonLd = {
                 <span class="mt-2 flex-1 text-sm leading-6 text-slate-200">
                   {accion.description}
                 </span>
-                {accionSocials(accion).length > 0 && (
+                {(accionSocials(accion).length > 0 || i === 0) && (
                   <div class="relative z-10 mt-3 flex flex-wrap gap-2">
                     {accionSocials(accion).map((s) => (
                       <a
@@ -415,6 +355,28 @@ const jsonLd = {
                         )}
                       </a>
                     ))}
+                    {i === 0 && (
+                      <a
+                        href={donaPrintHref}
+                        aria-label={`${ui.printButton}: ${accion.title}`}
+                        title={ui.printButton}
+                        class="inline-flex size-8 items-center justify-center rounded-lg border border-white/20 text-amarillo transition hover:border-amarillo hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
+                      >
+                        <svg
+                          class="size-4"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                          <rect x="6" y="14" width="12" height="8" />
+                        </svg>
+                      </a>
+                    )}
                   </div>
                 )}
                 <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-slate-300">
@@ -433,28 +395,6 @@ const jsonLd = {
                   </svg>
                   {new URL(accion.href).hostname.replace(/^www\./, '')}
                 </span>
-                {i === 0 && (
-                  <a
-                    href={donaPrintHref}
-                    class="relative z-10 mt-4 inline-flex w-fit items-center gap-1.5 rounded-full border border-white/20 px-3 py-1.5 text-xs font-bold text-amarillo transition hover:border-amarillo hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
-                    aria-label={`${ui.printButton}: ${accion.title}`}
-                  >
-                    <svg
-                      class="size-3.5"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
-                      <rect x="6" y="14" width="12" height="8" />
-                    </svg>
-                    {ui.printButton}
-                  </a>
-                )}
               </div>
             ))
           }
@@ -621,6 +561,82 @@ const jsonLd = {
         </p>
       </div>
     </footer>
+
+    <details
+      id="menu-secciones"
+      class="menu-secciones fixed bottom-4 left-4 z-40 sm:bottom-6 sm:left-6"
+    >
+      <summary
+        class="grid size-11 cursor-pointer place-items-center rounded-full bg-navy text-amarillo shadow-lg transition hover:bg-navy-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
+        aria-label={ui.menuLabel}
+        title={ui.menuLabel}
+      >
+        <svg
+          class="menu-icon-abrir size-5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+        <svg
+          class="menu-icon-cerrar size-5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </summary>
+      <nav
+        aria-label={ui.menuNavLabel}
+        class="menu-panel absolute bottom-full left-0 mb-2 w-60 overflow-hidden rounded-xl border border-slate-200 bg-white py-1 shadow-lg"
+      >
+        <a
+          href="#inicio"
+          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.menuHome}</a
+        >
+        <a
+          href="#plataformas"
+          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.helpHeading}</a
+        >
+        <a
+          href="#donar"
+          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.donateHeading}</a
+        >
+        <a
+          href="#no-donar"
+          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.avoidHeading}</a
+        >
+        <a
+          href="#verificacion"
+          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.infoHeading}</a
+        >
+        <a
+          href="#prensa"
+          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.pressHeading}</a
+        >
+        <a
+          href={aboutPath(locale)}
+          class="block border-t border-slate-100 px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
+          >{ui.menuAbout}</a
+        >
+      </nav>
+    </details>
 
     <button
       type="button"
