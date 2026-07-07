@@ -1,7 +1,13 @@
 ---
 import PortalCard from '../components/PortalCard.astro'
 import Directory from '../components/Directory.tsx'
-import { getContent, buildDirectory, type Locale, type AccionRaw } from '../data/directory'
+import {
+  getContent,
+  buildDirectory,
+  getDonationPosterItems,
+  type Locale,
+  type AccionRaw,
+} from '../data/directory'
 import { getUi, getMeta, localizedPath, aboutPath } from '../i18n/ui'
 import { withUtm, posterSlugs, posterPath } from '../lib/links'
 import '../styles/global.css'
@@ -20,8 +26,11 @@ const { acciones, portales, otrasDonaciones, advertencias, investigacion, medios
 
 // Slugs de afiche por referencia de ítem, derivados del mismo orden que usa
 // getStaticPaths de las páginas póster, para que los enlaces coincidan.
-const donacionSlugs = posterSlugs(otrasDonaciones.map((item) => item.title))
-const posterSlugByItem = new Map(otrasDonaciones.map((item, i) => [item, donacionSlugs[i]]))
+// La lista incluye la acción "Dona ahora" (Yummy) seguida de otrasDonaciones.
+const donationPosters = getDonationPosterItems(locale)
+const donationSlugs = posterSlugs(donationPosters.map((item) => item.title))
+const posterSlugByItem = new Map(donationPosters.map((item, i) => [item, donationSlugs[i]]))
+const donaPrintHref = posterPath(locale, donationSlugs[0])
 
 type SocialType = 'instagram' | 'x' | 'youtube' | 'website'
 
@@ -266,7 +275,7 @@ const jsonLd = {
 
         <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" role="list">
           {
-            acciones.map((accion) => (
+            acciones.map((accion, i) => (
               <div
                 role="listitem"
                 class="group relative flex flex-col rounded-xl bg-navy p-6 text-white transition hover:bg-navy-700"
@@ -364,6 +373,28 @@ const jsonLd = {
                   </svg>
                   {new URL(accion.href).hostname.replace(/^www\./, '')}
                 </span>
+                {i === 0 && (
+                  <a
+                    href={donaPrintHref}
+                    class="relative z-10 mt-4 inline-flex w-fit items-center gap-1.5 rounded-full border border-white/20 px-3 py-1.5 text-xs font-bold text-amarillo transition hover:border-amarillo hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
+                    aria-label={`${ui.printButton}: ${accion.title}`}
+                  >
+                    <svg
+                      class="size-3.5"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                      <rect x="6" y="14" width="12" height="8" />
+                    </svg>
+                    {ui.printButton}
+                  </a>
+                )}
               </div>
             ))
           }

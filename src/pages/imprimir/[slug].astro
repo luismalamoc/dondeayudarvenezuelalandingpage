@@ -1,12 +1,12 @@
 ---
 import PosterSheet from '../../components/PosterSheet.astro'
-import { getContent } from '../../data/directory'
+import { getDonationPosterItems } from '../../data/directory'
 import { posterSlugs } from '../../lib/links'
 
 export function getStaticPaths() {
-  const { otrasDonaciones } = getContent('es')
-  const slugs = posterSlugs(otrasDonaciones.map((item) => item.title))
-  return otrasDonaciones.map((item, i) => ({ params: { slug: slugs[i] }, props: { item } }))
+  const items = getDonationPosterItems('es')
+  const slugs = posterSlugs(items.map((item) => item.title))
+  return items.map((item, i) => ({ params: { slug: slugs[i] }, props: { item } }))
 }
 
 const { item } = Astro.props

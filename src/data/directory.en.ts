@@ -377,13 +377,13 @@ export const otrasDonaciones = [
   },
   {
     tag: 'Hogar Bambi',
-    title: 'Comprehensive care for 120 children',
+    title: 'Home and care for orphaned children',
     description:
       'Hogar Bambi Venezuela (Caracas) provides a home, education, medical care and food to 120 orphaned or abandoned children and youth. With the earthquake worsening the crisis, its work protecting vulnerable children is even more urgent. A verified project featured on GlobalGiving.',
     href: 'https://www.globalgiving.org/projects/integral-support-program-for-children/',
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/hogarbambi/',
-    keywords: ['children', 'orphans', 'caracas'],
+    keywords: ['caracas', 'orphanage', 'kids'],
   },
   {
     tag: 'UNICEF',

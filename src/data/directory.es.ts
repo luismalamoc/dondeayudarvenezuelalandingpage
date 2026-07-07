@@ -377,13 +377,13 @@ export const otrasDonaciones = [
   },
   {
     tag: 'Hogar Bambi',
-    title: 'Cuidado integral para 120 niños',
+    title: 'Hogar y cuidado para la niñez huérfana',
     description:
       'Hogar Bambi Venezuela (Caracas) da hogar, educación, atención médica y alimentación a 120 niños y jóvenes huérfanos o en abandono. Con el terremoto agravando la crisis, su labor de protección a la niñez vulnerable es aún más urgente. Proyecto verificado y destacado en GlobalGiving.',
     href: 'https://www.globalgiving.org/projects/integral-support-program-for-children/',
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/hogarbambi/',
-    keywords: ['ninez', 'huerfanos', 'caracas'],
+    keywords: ['caracas', 'orfanato', 'infancia'],
   },
   {
     tag: 'UNICEF',

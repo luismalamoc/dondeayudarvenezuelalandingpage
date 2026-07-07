@@ -93,6 +93,23 @@ export function getContent(locale: Locale): LocaleContent {
   return CONTENT[locale]
 }
 
+/**
+ * Campañas de donación con afiche imprimible, en orden estable: la acción
+ * principal "Dona ahora" (Yummy) seguida de "Otras formas de donar".
+ * Fuente única para las páginas póster y sus enlaces desde las tarjetas.
+ */
+export function getDonationPosterItems(locale: Locale): PortalRaw[] {
+  const { acciones, otrasDonaciones } = CONTENT[locale]
+  const dona = acciones[0]
+  const donaPoster: PortalRaw = {
+    tag: 'Yummy',
+    title: dona.title,
+    description: dona.description,
+    href: dona.href,
+  }
+  return [donaPoster, ...otrasDonaciones]
+}
+
 function domainFromHref(href: string): string {
   try {
     return new URL(href).hostname.replace(/^www\./, '')
