@@ -128,7 +128,7 @@ const UI: Record<Locale, UiStrings> = {
     showMoreLabel: 'Ver más',
     hide: 'Ocultar',
     helpHeading: 'Plataformas de ayuda',
-    donateHeading: 'Otras formas de donar',
+    donateHeading: 'Elige una causa y dona',
     donateSubheading:
       'Organizaciones y campañas que también reciben donaciones para la emergencia.',
     avoidHeading: 'Dónde NO donar',
@@ -215,7 +215,7 @@ const UI: Record<Locale, UiStrings> = {
     showMoreLabel: 'Show more',
     hide: 'Hide',
     helpHeading: 'Help platforms',
-    donateHeading: 'Other ways to donate',
+    donateHeading: 'Choose a cause and donate',
     donateSubheading:
       'Organizations and campaigns that are also receiving donations for the emergency.',
     avoidHeading: 'Where NOT to donate',
