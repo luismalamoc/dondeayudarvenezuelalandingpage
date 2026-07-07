@@ -178,6 +178,22 @@ contenido se actualizan solos en el build. No dupliques datos en ellos manualmen
 - Corre `pnpm format` antes de commitear si tocaste muchos archivos.
 - TypeScript en modo estricto; mantén los `satisfies XxxRaw[]` en los arreglos de datos.
 
+## Principios de código limpio (referencia)
+
+Guía rápida y **agnóstica del lenguaje** para futuras iteraciones (basada en "10 Timeless
+Clean Code Rules" de Kristijan Kralj). Aplica a cualquier función, módulo o componente:
+
+1. **Nombra las cosas por lo que hacen** — `calcularTotal()` en vez de `procesarDatos()`.
+2. **Una función, una tarea** — separa `crearUsuario()` y `enviarBienvenida()`; no las mezcles.
+3. **Funciones cortas** — divide una función que valida, guarda y notifica en partes claras.
+4. **No sobre-abstraigas** — prefiere piezas simples y específicas a jerarquías o genéricos forzados.
+5. **Escribe para el próximo dev** — nombres y pasos claros por encima de one-liners densos.
+6. **Maneja los errores donde ocurren** — no los silencies devolviendo `null` sin contexto.
+7. **Evita el anidamiento profundo** — usa retornos tempranos y encadenamiento opcional (`?.`).
+8. **Las dependencias fluyen en un sentido** — no mezcles IO/datos externos dentro de la lógica de dominio.
+9. **Prueba el comportamiento, no la implementación** — asevera resultados, no llamadas internas.
+10. **Borra el código que no necesitas** — el historial de Git lo recuerda; no dejes `TODO` muertos.
+
 ## Dependencias y seguridad
 
 - Versiones **fijas, sin caret** en `package.json`. No introduzcas rangos `^`/`~`.
