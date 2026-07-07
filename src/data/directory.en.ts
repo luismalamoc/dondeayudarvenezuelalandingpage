@@ -4,10 +4,11 @@ export const acciones = [
   {
     title: 'Donate now',
     description:
-      'The fastest way to help: Pago Móvil, international card or crypto. Yummy and its partners match 25% of every donation to multiply your impact.',
+      "Yummy is Venezuela's super-app for rides and delivery; in the emergency it became the easiest, most reliable way to donate from anywhere in the world with an international card, crypto or Pago Móvil. Yummy and its partners match 25% of every donation and turn it into direct action on the ground, from connectivity for rescuers and survivors to aid in the hardest-hit areas. Led by its founder and CEO, Vicente Zavarce.",
     href: 'https://dona.yummyrides.com/',
     instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['crypto', 'card', 'yummy'],
+    x: 'https://x.com/metavarce',
+    keywords: ['crypto', 'card', 'yummy', 'zavarce'],
   },
   {
     title: 'Report damage',
@@ -495,7 +496,7 @@ export const otrasDonaciones = [
     tag: 'UCV Firefighters',
     title: 'Rescue equipment',
     description:
-      'Campaign by Give Pan de Vida and the UCV Firefighters Foundation to buy rescue equipment for immediate delivery in Caracas.',
+      'The UCV university firefighters are among the first into the rubble. This campaign by Give Pan de Vida and the UCV Firefighters Foundation buys the rescue equipment they need, delivered immediately in Caracas.',
     href: 'https://donorbox.org/emergency-relief-for-venezuela-s-earthquake-survivors',
     grupo: 'rescate',
     instagram: 'https://www.instagram.com/givepandevida/',
@@ -506,7 +507,7 @@ export const otrasDonaciones = [
     tag: 'Catholic Church',
     title: 'Cáritas de Venezuela',
     description:
-      'Humanitarian aid for the most vulnerable families: food, safe water, health and hygiene kits across the country.',
+      "The humanitarian arm of Venezuela's Catholic Church, present across the country. After the earthquake it brings food, safe water, health care and hygiene kits to the most vulnerable families, reaching even the most isolated areas.",
     href: 'https://caritasvenezuela.org/donaciones/',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/caritasdevzla/',
@@ -516,7 +517,7 @@ export const otrasDonaciones = [
     tag: 'Red Xavier',
     title: 'Emergencias SJ',
     description:
-      'Response from Entreculturas, Alboan, Fe y Alegría and JRS: shelter, essential items, protection and psychosocial support.',
+      'Four Jesuit organizations —Entreculturas, Alboan, Fe y Alegría and the Jesuit Refugee Service (JRS)— united in a single earthquake response: shelter, essential items, protection and psychosocial support for affected families.',
     href: 'https://emergencias-sj.org/emergencia-venezuela/',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/alboanong/',
@@ -546,7 +547,7 @@ export const otrasDonaciones = [
     tag: 'Pharmacies',
     title: 'Unidos por Venezuela — Farmatodo',
     description:
-      'Farmatodo campaign to channel medicines and essential supplies to those affected.',
+      "Venezuela's best-known pharmacy chain puts its store network and logistics to work for the emergency: it channels medicine and essential supplies straight to those affected by the earthquake.",
     href: 'https://www.farmatodo.com.ve/marcas/unidosporvenezuela',
     grupo: 'salud',
     instagram: 'https://www.instagram.com/farmatodovzla/',
@@ -556,7 +557,7 @@ export const otrasDonaciones = [
     tag: 'DVC',
     title: 'Dividendo Voluntario para la Comunidad',
     description:
-      'Contributions for education, health and livelihoods in vulnerable communities, directed to where they are needed most.',
+      "One of Venezuela's most established social organizations. It channels your contribution toward education, health and livelihoods in the communities hit hardest by the earthquake, where it's needed most.",
     href: 'https://www.dividendovoluntario.org/dona/',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/dvc_ve/',
@@ -617,7 +618,7 @@ export const otrasDonaciones = [
     tag: 'VACC Foundation',
     title: 'Venezuelan American Chamber of Commerce',
     description:
-      'Communities affected by the earthquake in Venezuela need urgent help. Your donation will support search-and-rescue operations, humanitarian assistance, clean water, medical supplies, temporary shelter and other essential resources.',
+      'The Venezuelan-American Chamber of Commerce mobilizes its business network to respond to the earthquake. Your donation funds search and rescue, humanitarian assistance, clean water, medical supplies and temporary shelter for affected communities.',
     href: 'https://donate.stripe.com/eVq14m62u9BRdpm4Xw2sM02',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/venamcham_oficial/',
@@ -677,7 +678,7 @@ export const otrasDonaciones = [
     tag: 'CAF',
     title: 'Venezuela Fund',
     description:
-      'Fund from CAF (Development Bank of Latin America and the Caribbean) to channel donations toward the earthquake emergency response and the recovery of affected communities in Venezuela.',
+      "Latin America and the Caribbean's development bank opened an official fund for the earthquake. It channels donations toward emergency response and the long-term recovery of affected communities in Venezuela.",
     href: 'https://www.caf.com/fondo-venezuela',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/agendacaf/',

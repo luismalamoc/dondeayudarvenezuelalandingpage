@@ -4,10 +4,11 @@ export const acciones = [
   {
     title: 'Dona ahora',
     description:
-      'La vía más rápida para aportar: Pago Móvil, tarjeta internacional o cripto. Yummy y sus aliados igualan el 25% de cada donación para multiplicar tu ayuda.',
+      'Yummy es la superapp venezolana de transporte y delivery; en la emergencia se volvió la forma más fácil y confiable de donar desde cualquier parte del mundo con tarjeta internacional, cripto o Pago Móvil. Yummy y sus aliados igualan el 25% de cada donación y la convierten en acción directa en el terreno, desde conectividad para rescatistas y damnificados hasta ayuda en las zonas más afectadas. Liderada por su fundador y CEO, Vicente Zavarce.',
     href: 'https://dona.yummyrides.com/',
     instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['cripto', 'tarjeta', 'yummy'],
+    x: 'https://x.com/metavarce',
+    keywords: ['cripto', 'tarjeta', 'yummy', 'zavarce'],
   },
   {
     title: 'Reportar daños',
@@ -495,7 +496,7 @@ export const otrasDonaciones = [
     tag: 'Bomberos UCV',
     title: 'Equipos de rescate',
     description:
-      'Campaña de Give Pan de Vida y la UCV Firefighters Foundation para comprar equipos de rescate de entrega inmediata en Caracas.',
+      'Los bomberos universitarios de la UCV están entre los primeros en entrar a los escombros. Esta campaña de Give Pan de Vida y la UCV Firefighters Foundation compra los equipos de rescate que necesitan, con entrega inmediata en Caracas.',
     href: 'https://donorbox.org/emergency-relief-for-venezuela-s-earthquake-survivors',
     grupo: 'rescate',
     instagram: 'https://www.instagram.com/givepandevida/',
@@ -509,7 +510,7 @@ export const otrasDonaciones = [
     tag: 'Iglesia Católica',
     title: 'Cáritas de Venezuela',
     description:
-      'Ayuda humanitaria a las familias más vulnerables: alimentos, agua segura, salud y kits de higiene en todo el país.',
+      'El brazo humanitario de la Iglesia Católica venezolana, con presencia en todo el país. Tras el terremoto lleva alimentos, agua segura, atención en salud y kits de higiene a las familias más vulnerables, llegando incluso a las zonas más aisladas.',
     href: 'https://caritasvenezuela.org/donaciones/',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/caritasdevzla/',
@@ -519,7 +520,7 @@ export const otrasDonaciones = [
     tag: 'Red Xavier',
     title: 'Emergencias SJ',
     description:
-      'Respuesta de Entreculturas, Alboan, Fe y Alegría y JRS: refugio, artículos esenciales, protección y apoyo psicosocial.',
+      'Cuatro obras jesuitas —Entreculturas, Alboan, Fe y Alegría y el Servicio Jesuita a Refugiados (JRS)— unidas en una sola respuesta al terremoto: refugio, artículos esenciales, protección y acompañamiento psicosocial para las familias afectadas.',
     href: 'https://emergencias-sj.org/emergencia-venezuela/',
     grupo: 'fe',
     instagram: 'https://www.instagram.com/alboanong/',
@@ -549,7 +550,7 @@ export const otrasDonaciones = [
     tag: 'Farmacias',
     title: 'Unidos por Venezuela — Farmatodo',
     description:
-      'Campaña de Farmatodo para canalizar medicinas e insumos de primera necesidad hacia las personas afectadas.',
+      'La cadena de farmacias más conocida de Venezuela pone su red de tiendas y logística al servicio de la emergencia: canaliza medicinas e insumos de primera necesidad directo a las personas afectadas por el terremoto.',
     href: 'https://www.farmatodo.com.ve/marcas/unidosporvenezuela',
     grupo: 'salud',
     instagram: 'https://www.instagram.com/farmatodovzla/',
@@ -559,7 +560,7 @@ export const otrasDonaciones = [
     tag: 'DVC',
     title: 'Dividendo Voluntario para la Comunidad',
     description:
-      'Aportes para educación, salud y medios de vida en comunidades vulnerables, destinados a donde más se necesitan.',
+      'Una de las organizaciones sociales con más trayectoria de Venezuela. Canaliza tu aporte hacia educación, salud y medios de vida en las comunidades más golpeadas por el terremoto, donde más se necesita.',
     href: 'https://www.dividendovoluntario.org/dona/',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/dvc_ve/',
@@ -620,7 +621,7 @@ export const otrasDonaciones = [
     tag: 'VACC Foundation',
     title: 'Venezuelan American Chamber of Commerce',
     description:
-      'Las comunidades afectadas por el terremoto en Venezuela necesitan ayuda urgente. Tu donación apoyará operaciones de búsqueda y rescate, asistencia humanitaria, agua potable, insumos médicos, refugio temporal y otros recursos esenciales.',
+      'La Cámara de Comercio Venezolano-Americana moviliza a su red de empresas para responder al terremoto. Tu donación financia búsqueda y rescate, asistencia humanitaria, agua potable, insumos médicos y refugio temporal para las comunidades afectadas.',
     href: 'https://donate.stripe.com/eVq14m62u9BRdpm4Xw2sM02',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/venamcham_oficial/',
@@ -680,7 +681,7 @@ export const otrasDonaciones = [
     tag: 'CAF',
     title: 'Fondo Venezuela',
     description:
-      'Fondo de la CAF (Banco de Desarrollo de América Latina y el Caribe) para canalizar donaciones hacia la atención de la emergencia por el terremoto y la recuperación de las comunidades afectadas en Venezuela.',
+      'El banco de desarrollo de América Latina y el Caribe abrió un fondo oficial para el terremoto. Canaliza donaciones hacia la atención de la emergencia y la recuperación a largo plazo de las comunidades afectadas en Venezuela.',
     href: 'https://www.caf.com/fondo-venezuela',
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/agendacaf/',
