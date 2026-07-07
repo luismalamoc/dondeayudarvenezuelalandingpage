@@ -298,7 +298,7 @@ export const portales = [
     tag: 'Connectivity',
     title: 'Reconecta Venezuela',
     description:
-      'Map of free satellite internet points and emergency phone numbers to coordinate aid.',
+      'When connectivity goes down, coordinating rescues becomes nearly impossible. Reconecta Venezuela maps free satellite-internet points and emergency phone numbers to keep affected communities connected.',
     href: 'https://www.reconectavenezuela.com/',
     grupo: 'servicios',
     instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
@@ -308,7 +308,7 @@ export const portales = [
     tag: 'Donate safely',
     title: 'Donar Seguro',
     description:
-      'Curated directory of verified organizations to donate to after the earthquake, with guides to avoid fraud.',
+      'Before you donate, verify. A curated directory of trustworthy organizations after the earthquake, with practical guides to avoid scams.',
     href: 'https://donarseguro.com/',
     grupo: 'directorios',
     instagram: 'https://www.instagram.com/ea_fuenmayor/',
@@ -1028,7 +1028,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Melanio Escobar',
     description:
-      "Journalist and communicator focused on freedom of expression; he covers the earthquake and Venezuela's situation on X and his YouTube channel.",
+      "Journalist and free-speech and human-rights activist, founder of the NGO RedesAyuda and director of the Humano Derecho radio station. Persecuted by the regime, he covers the earthquake and Venezuela's situation.",
     href: 'https://x.com/MelanioBar',
     x: 'https://x.com/MelanioBar',
     instagram: 'https://www.instagram.com/melaniobar',
@@ -1072,7 +1072,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Carla Angola',
     description:
-      "Journalist and host covering Venezuela's current affairs and the earthquake emergency; active on X, Instagram and her YouTube channel.",
+      "Venezuelan journalist and TV host, for years a face of Globovisión's ‘Buenas noches’ program and now based in Miami. The regime issued an arrest warrant over her critical work. She covers Venezuela's current affairs and the earthquake emergency.",
     href: 'https://x.com/carlaangola',
     x: 'https://x.com/carlaangola',
     instagram: 'https://www.instagram.com/carlaangola/',
@@ -1114,7 +1114,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'César Miguel Rondón',
     description:
-      "Journalist and broadcaster reporting on Venezuela's current affairs and the earthquake emergency; active on X and his YouTube channel.",
+      "One of Venezuela's best-known journalists, broadcasters and writers. He reports on the country's current affairs and the earthquake emergency on X and his YouTube channel.",
     href: 'https://x.com/cmrondon',
     x: 'https://x.com/cmrondon',
     youtube: 'https://www.youtube.com/cesarmiguelrondonhoy',
@@ -1134,7 +1134,7 @@ export const medios = [
     tag: 'Journalist',
     title: 'Mariana Atencio',
     description:
-      "Venezuelan journalist with an international profile covering Venezuela's current affairs and the earthquake emergency; she publishes on X, Instagram and her YouTube channel.",
+      "Venezuelan journalist, Peabody Award winner and former NBC News correspondent, now cofounder of the production company GoLike. She covers Venezuela's current affairs and the earthquake emergency for an international audience.",
     href: 'https://x.com/marianaatencio',
     x: 'https://x.com/marianaatencio',
     instagram: 'https://www.instagram.com/marianaatencio/',

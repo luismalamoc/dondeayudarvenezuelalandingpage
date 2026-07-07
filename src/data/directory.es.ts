@@ -298,7 +298,7 @@ export const portales = [
     tag: 'Conectividad',
     title: 'Reconecta Venezuela',
     description:
-      'Mapa de puntos de internet satelital gratuito y teléfonos de emergencia para coordinar la ayuda.',
+      'Cuando se cae la conexión, coordinar rescates se vuelve casi imposible. Reconecta Venezuela mapea puntos de internet satelital gratuito y teléfonos de emergencia para mantener comunicadas a las comunidades afectadas.',
     href: 'https://www.reconectavenezuela.com/',
     grupo: 'servicios',
     instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
@@ -308,7 +308,7 @@ export const portales = [
     tag: 'Donar seguro',
     title: 'Donar Seguro',
     description:
-      'Directorio curado de organizaciones verificadas para donar tras el terremoto, con guías para evitar fraudes.',
+      'Antes de donar, verifica. Directorio curado de organizaciones confiables tras el terremoto, con guías prácticas para no caer en fraudes.',
     href: 'https://donarseguro.com/',
     grupo: 'directorios',
     instagram: 'https://www.instagram.com/ea_fuenmayor/',
@@ -1031,7 +1031,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Melanio Escobar',
     description:
-      'Periodista y comunicador enfocado en libertad de expresión; cubre el terremoto y la situación de Venezuela en X y su canal de YouTube.',
+      'Periodista y activista por la libertad de expresión y los derechos humanos, fundador de la ONG RedesAyuda y director de la radio Humano Derecho. Perseguido por el régimen, cubre el terremoto y la situación de Venezuela.',
     href: 'https://x.com/MelanioBar',
     x: 'https://x.com/MelanioBar',
     instagram: 'https://www.instagram.com/melaniobar',
@@ -1075,7 +1075,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Carla Angola',
     description:
-      'Periodista y presentadora que cubre la actualidad de Venezuela y la emergencia del terremoto; activa en X, Instagram y su canal de YouTube.',
+      'Periodista y presentadora venezolana, durante años rostro del programa «Buenas noches» de Globovisión y hoy con base en Miami. El régimen ordenó su captura por su labor crítica. Cubre la actualidad de Venezuela y la emergencia del terremoto.',
     href: 'https://x.com/carlaangola',
     x: 'https://x.com/carlaangola',
     instagram: 'https://www.instagram.com/carlaangola/',
@@ -1117,7 +1117,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'César Miguel Rondón',
     description:
-      'Periodista y comunicador que informa sobre la actualidad de Venezuela y la emergencia del terremoto; activo en X y su canal de YouTube.',
+      'Uno de los periodistas, locutores y escritores más reconocidos de Venezuela. Informa sobre la actualidad del país y la emergencia del terremoto en X y su canal de YouTube.',
     href: 'https://x.com/cmrondon',
     x: 'https://x.com/cmrondon',
     youtube: 'https://www.youtube.com/cesarmiguelrondonhoy',
@@ -1137,7 +1137,7 @@ export const medios = [
     tag: 'Periodista',
     title: 'Mariana Atencio',
     description:
-      'Periodista venezolana de proyección internacional que cubre la actualidad de Venezuela y la emergencia del terremoto; publica en X, Instagram y su canal de YouTube.',
+      'Periodista venezolana ganadora del premio Peabody y excorresponsal de NBC News, hoy cofundadora de la productora GoLike. Cubre la actualidad de Venezuela y la emergencia del terremoto para una audiencia internacional.',
     href: 'https://x.com/marianaatencio',
     x: 'https://x.com/marianaatencio',
     instagram: 'https://www.instagram.com/marianaatencio/',
