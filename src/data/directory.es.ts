@@ -1202,4 +1202,15 @@ export const medios = [
     instagram: 'https://www.instagram.com/evtvmiami/',
     keywords: ['miami', 'canal'],
   },
+  {
+    tag: 'Periodista',
+    title: 'Seir Contreras',
+    description:
+      'Periodista y comunicador que cubre la actualidad de Venezuela y la emergencia del terremoto; publica en Instagram, YouTube y su sitio web.',
+    href: 'https://seircontreras.com/',
+    youtube: 'https://www.youtube.com/@seircontreras',
+    instagram: 'https://www.instagram.com/seircontreras',
+    socials: ['https://www.instagram.com/seirtv_/'],
+    keywords: ['periodista', 'comunicador'],
+  },
 ] satisfies PeriodistaRaw[]
