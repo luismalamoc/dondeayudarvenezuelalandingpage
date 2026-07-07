@@ -172,7 +172,7 @@ const UI: Record<Locale, UiStrings> = {
     posterUrlLabel: 'O visita',
     posterPrintAction: 'Imprimir / Guardar como PDF',
     posterAntifraud: 'Verifica siempre el canal oficial antes de donar.',
-    posterFooter: 'Directorio verificado de ayuda tras el terremoto de Venezuela (junio 2026)',
+    posterFooter: 'Directorio de ayuda tras el terremoto de Venezuela (junio 2026)',
     posterBack: 'Volver al directorio',
     categoryLabels: {
       Acción: 'Acción',
@@ -259,7 +259,7 @@ const UI: Record<Locale, UiStrings> = {
     posterUrlLabel: 'Or visit',
     posterPrintAction: 'Print / Save as PDF',
     posterAntifraud: 'Always verify the official channel before donating.',
-    posterFooter: 'Verified aid directory after the Venezuela earthquake (June 2026)',
+    posterFooter: 'Aid directory after the Venezuela earthquake (June 2026)',
     posterBack: 'Back to the directory',
     categoryLabels: {
       Acción: 'Action',
