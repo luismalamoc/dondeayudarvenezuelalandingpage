@@ -342,6 +342,26 @@ export const portales = [
     grupo: 'directorios',
     keywords: ['foundations', 'verified', 'collection'],
   },
+  {
+    tag: 'Telemedicine',
+    title: 'LUZ en Venezuela — Health',
+    description:
+      'Non-profit platform where Venezuelan doctors and psychiatrists abroad provide free video-call consultations to people in Venezuela after the earthquake. They verify each professional’s credentials; the service is confidential and does not replace life-threatening emergencies.',
+    href: 'https://salud.luzenvenezuela.org/',
+    grupo: 'salud',
+    keywords: ['psychiatrist', 'abroad'],
+  },
+  {
+    tag: 'Data map',
+    title: 'VE360 — Venezuela 360',
+    description:
+      'Geospatial data platform documenting the June 2026 earthquake damage with maps, StoryMaps and field records —for example the OPPPE housing developments in Caraballeda—, to make georeferenced information about the emergency publicly accessible.',
+    href: 'https://app.venezuela360.org/',
+    grupo: 'mapas',
+    instagram: 'https://www.instagram.com/ve360_/',
+    socials: ['https://x.com/VE360_', 'https://www.youtube.com/@ve3602'],
+    keywords: ['geospatial', 'storymap', 'caraballeda'],
+  },
 ] satisfies PortalRaw[]
 
 export const otrasDonaciones = [
@@ -804,6 +824,35 @@ export const otrasDonaciones = [
     grupo: 'comida',
     keywords: ['jose andres', 'chef', 'kitchen'],
   },
+  {
+    tag: 'Wayuu Taya',
+    title: 'Venezuela Earthquake Emergency Response',
+    description:
+      'GlobalGiving fund by the Wayuu Taya Foundation, with more than 20 years of humanitarian work in Venezuela, together with CORE, ACCESO, Direct Relief, Food For The Poor and Good Neighbors. It delivers food, clean water, medical supplies, shelter and hygiene kits to affected families. Project vetted by GlobalGiving since 2021.',
+    href: 'https://www.globalgiving.org/projects/venezuela-earthquake-emergency-response/',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/wayuutaya',
+    keywords: ['wayuu', 'water', 'shelter'],
+  },
+  {
+    tag: 'Luchemos por la Vida',
+    title: 'Juntos por Venezuela — Rebuilding',
+    description:
+      'Campaign by Fundación Luchemos por la Vida, a 501(c)(3) organization running a bilateral US–Venezuela network to protect, feed and provide medical care to children and vulnerable people living on the streets after the earthquake. Raised through Zeffy; tax-deductible in the US.',
+    href: 'https://www.zeffy.com/en-US/donation-form/donate-to-venezuela',
+    grupo: 'ninez',
+    instagram: 'https://www.instagram.com/acluchemosporlavida',
+    keywords: ['children', 'street', 'zeffy'],
+  },
+  {
+    tag: 'TECHO',
+    title: 'Venezuela Emergency — TECHO Chile',
+    description:
+      'TECHO Chile’s “Contigo donde más se necesite” campaign to help families affected by the earthquake in Venezuela. Donate in Chilean pesos by credit/debit card or Banco Estado.',
+    href: 'https://dona.techochile.org/alcancia/contigo-donde-mas-se-necesite-terremoto-venezuela',
+    grupo: 'fondos',
+    keywords: ['techo', 'chile', 'housing'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -929,6 +978,36 @@ export const organizaciones = [
     href: 'https://ecosistemag.com/',
     instagram: 'https://www.instagram.com/ecosistemag/',
     keywords: ['investigation', 'independent'],
+  },
+  {
+    tag: 'Journalism',
+    title: 'TalCual',
+    description:
+      'Venezuelan outlet founded by Teodoro Petkoff, with more than 26 years of independent journalism: news, reporting, investigation, analysis and opinion on the country and the earthquake emergency. Follow them on their site and networks.',
+    href: 'https://talcualdigital.com/',
+    instagram: 'https://www.instagram.com/talcualdigital',
+    x: 'https://x.com/DiarioTalCual',
+    youtube: 'https://www.youtube.com/channel/UCpdRlyxhhtoPim2VgcSpVNA',
+    keywords: ['petkoff', 'independent'],
+  },
+  {
+    tag: 'Human rights',
+    title: 'Provea',
+    description:
+      'Venezuelan Program of Education-Action on Human Rights (Provea), an organization that documents and denounces human rights violations. It provides context on repression and the situation of victims during the earthquake emergency. Follow them on X.',
+    href: 'https://x.com/_provea',
+    x: 'https://x.com/_provea',
+    keywords: ['repression', 'victims'],
+  },
+  {
+    tag: 'Investigation',
+    title: 'Runrun.es',
+    description:
+      'Venezuelan investigative journalism outlet founded by Nelson Bocaranda. It covers the country’s current affairs and the earthquake emergency with reporting and investigation. Follow them on their site, X and Instagram.',
+    href: 'https://runrun.es/',
+    instagram: 'https://www.instagram.com/runrunesweb/',
+    x: 'https://x.com/RunRunesWeb',
+    keywords: ['bocaranda', 'reporting'],
   },
 ] satisfies PeriodistaRaw[]
 
@@ -1072,5 +1151,55 @@ export const prensa = [
     instagram: 'https://www.instagram.com/aramos8/',
     youtube: 'https://www.youtube.com/@pontealdianews',
     keywords: ['journalist', 'ponte al dia'],
+  },
+  {
+    tag: 'Citizen journalism',
+    title: 'ReporteYa',
+    description:
+      'Citizen journalism and digital literacy network, a pioneer since 2010, that documents and shares reports of the earthquake emergency in Venezuela. Follow them on X and Instagram.',
+    href: 'https://x.com/ReporteYa',
+    x: 'https://x.com/ReporteYa',
+    instagram: 'https://www.instagram.com/reporteya/',
+    keywords: ['digital literacy', 'citizen voice'],
+  },
+  {
+    tag: 'Podcast',
+    title: 'Venezueling',
+    description:
+      'Independent podcast by Nicole Kolster and Adriana Núñez telling the story of Venezuela and the earthquake emergency from within the country, with on-the-ground reports. Listen on Spotify and YouTube and follow them on Instagram.',
+    href: 'https://www.instagram.com/estoesvenezueling/',
+    youtube: 'https://www.youtube.com/@estoesvenezueling',
+    instagram: 'https://www.instagram.com/estoesvenezueling/',
+    socials: ['https://open.spotify.com/show/7qIxrBc4gNjKwITKltsF6l'],
+    keywords: ['kolster', 'nunez'],
+  },
+  {
+    tag: 'Digital outlet',
+    title: 'Caraota Digital',
+    description:
+      'Venezuelan digital outlet reporting on the country’s current affairs and the earthquake emergency. Follow them on Instagram.',
+    href: 'https://www.instagram.com/caraotadigital',
+    instagram: 'https://www.instagram.com/caraotadigital',
+    keywords: ['breaking', 'current affairs'],
+  },
+  {
+    tag: 'News channel',
+    title: 'NTN24',
+    description:
+      'International news channel covering Venezuela’s current affairs and the earthquake emergency. The regime pulled it from cable TV in the country; follow it on its site, X and Instagram.',
+    href: 'https://www.ntn24.com/',
+    x: 'https://x.com/NTN24ve',
+    instagram: 'https://www.instagram.com/ntn24ve/',
+    keywords: ['channel', 'television'],
+  },
+  {
+    tag: 'Channel',
+    title: 'EVTV Miami',
+    description:
+      'Venezuelan TV channel based in Miami covering Venezuela’s current affairs and the earthquake emergency. Follow it on its site, X and Instagram.',
+    href: 'https://evtv.online/',
+    x: 'https://x.com/EVTVMiami',
+    instagram: 'https://www.instagram.com/evtvmiami/',
+    keywords: ['miami', 'channel'],
   },
 ] satisfies PeriodistaRaw[]
