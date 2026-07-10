@@ -858,6 +858,37 @@ export const campanasDeDonacion = [
     grupo: 'fondos',
     keywords: ['techo', 'chile', 'vivienda'],
   },
+  {
+    tag: 'Mercy Chefs',
+    title: 'Respuesta al terremoto en Venezuela',
+    description:
+      'Mercy Chefs, organización cristiana estadounidense de respuesta a desastres (501(c)(3) con calificación de cuatro estrellas en Charity Navigator), está en el terreno en Venezuela junto a aliados locales preparando comidas calientes hechas por chefs para las familias afectadas, rescatistas y voluntarios. Tu donación es deducible de impuestos en EE. UU.',
+    href: 'https://give.mercychefs.com/campaign/815706/donate',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/mercychefs/',
+    keywords: ['chefs', 'cristiana', 'primeros auxilios'],
+  },
+  {
+    tag: 'ShareTheMeal',
+    title: 'WFP — Comidas para las familias',
+    description:
+      'ShareTheMeal, la app del Programa Mundial de Alimentos de la ONU (WFP), abrió una campaña por el terremoto: con cada aporte el WFP amplía la entrega de raciones de alimentos, cestas con cereales, legumbres y aceite, y comidas calientes en refugios. Ya ha llegado a más de 25.000 personas en el país e instaló el primer centro de alimentación. Dona en la divisa que prefieras.',
+    href: 'https://sharethemeal.org/es/campaigns/venezuela1',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/wfp_venezuela/',
+    keywords: ['pma', 'raciones', 'onu'],
+  },
+  {
+    tag: 'Más que un Aporte',
+    title: 'Más que un Aporte en Acción',
+    description:
+      'La Fundación Más que un Aporte, organización sin fines de lucro 501(c)(3) con sede en Florida y presencia en más de 60 comunidades venezolanas, moviliza recursos para las familias afectadas por el terremoto. Trabaja junto a aliados y voluntarios para brindar respuesta humanitaria inmediata y acompañar la reconstrucción con esperanza y oportunidades. Recauda por GoFundMe.',
+    href: 'https://www.gofundme.com/f/mas-que-un-aporte-en-accion',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/fundacionmasqueunaporte/',
+    socials: ['https://www.fundacionmasqueunaporte.org/'],
+    keywords: ['florida', 'reconstruccion', 'comunidades'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -1014,6 +1045,84 @@ export const periodismoYVerificacion = [
     x: 'https://x.com/RunRunesWeb',
     keywords: ['bocaranda', 'reportajes'],
   },
+  {
+    tag: 'Periodismo',
+    title: 'Monitoreamos',
+    description:
+      'Medio digital venezolano que reporta en tiempo real las noticias de Venezuela y la región, incluida la emergencia del terremoto. Síguelos en su sitio y en X.',
+    href: 'https://monitoreamos.com/',
+    x: 'https://x.com/monitoreamos',
+    keywords: ['noticias', 'actualidad'],
+  },
+  {
+    tag: 'Periodismo',
+    title: 'Araguaney News',
+    description:
+      'Medio digital venezolano de actualidad, análisis y opinión, con noticias por región del país. Cubre la emergencia del terremoto y el contexto nacional. Síguelos en su sitio e Instagram.',
+    href: 'https://araguaneynews.com/',
+    instagram: 'https://www.instagram.com/araguaneynews/',
+    keywords: ['noticias', 'regiones', 'diaspora'],
+  },
+  {
+    tag: 'Cobertura en vivo',
+    title: 'VPItv',
+    description:
+      'Canal de televisión digital independiente venezolano que transmite en vivo la cobertura del terremoto y la actualidad del país en YouTube, con presencia también en Instagram.',
+    href: 'https://vpitv.com/destacados/vpitv-en-vivo/',
+    youtube: 'https://www.youtube.com/@VPITVENVIVO',
+    instagram: 'https://www.instagram.com/vpitv',
+    keywords: ['television', 'en vivo', 'canal'],
+  },
+  {
+    tag: 'Periodismo ciudadano',
+    title: 'ReporteYa',
+    description:
+      'Red de periodismo ciudadano y alfabetización digital, pionera desde 2010, que documenta y difunde reportes de la emergencia del terremoto en Venezuela. Síguelos en X e Instagram.',
+    href: 'https://x.com/ReporteYa',
+    x: 'https://x.com/ReporteYa',
+    instagram: 'https://www.instagram.com/reporteya/',
+    keywords: ['alfabetizacion digital', 'voz ciudadana'],
+  },
+  {
+    tag: 'Podcast',
+    title: 'Venezueling',
+    description:
+      'Podcast independiente de Nicole Kolster y Adriana Núñez que relata desde Venezuela el panorama del país y la emergencia del terremoto, con reportes en el terreno. Escúchalos en Spotify y YouTube y síguelos en Instagram.',
+    href: 'https://www.instagram.com/estoesvenezueling/',
+    youtube: 'https://www.youtube.com/@estoesvenezueling',
+    instagram: 'https://www.instagram.com/estoesvenezueling/',
+    socials: ['https://open.spotify.com/show/7qIxrBc4gNjKwITKltsF6l'],
+    keywords: ['kolster', 'nunez'],
+  },
+  {
+    tag: 'Medio digital',
+    title: 'Caraota Digital',
+    description:
+      'Medio digital venezolano que informa sobre la actualidad del país y la emergencia del terremoto. Síguelos en Instagram.',
+    href: 'https://www.instagram.com/caraotadigital',
+    instagram: 'https://www.instagram.com/caraotadigital',
+    keywords: ['sucesos', 'actualidad'],
+  },
+  {
+    tag: 'Canal de noticias',
+    title: 'NTN24',
+    description:
+      'Canal internacional de noticias que cubre la actualidad de Venezuela y la emergencia del terremoto. El régimen lo sacó de la televisión por cable en el país; síguelo en su sitio, X e Instagram.',
+    href: 'https://www.ntn24.com/',
+    x: 'https://x.com/NTN24ve',
+    instagram: 'https://www.instagram.com/ntn24ve/',
+    keywords: ['canal', 'television'],
+  },
+  {
+    tag: 'Canal',
+    title: 'EVTV Miami',
+    description:
+      'Canal de televisión venezolano con sede en Miami que cubre la actualidad de Venezuela y la emergencia del terremoto. Síguelo en su sitio, X e Instagram.',
+    href: 'https://evtv.online/',
+    x: 'https://x.com/EVTVMiami',
+    instagram: 'https://www.instagram.com/evtvmiami/',
+    keywords: ['miami', 'canal'],
+  },
 ] satisfies PeriodistaRaw[]
 
 export const comunicadores = [
@@ -1105,16 +1214,6 @@ export const comunicadores = [
     keywords: ['periodista', 'reportera'],
   },
   {
-    tag: 'Cobertura en vivo',
-    title: 'VPItv',
-    description:
-      'Canal de televisión digital independiente venezolano que transmite en vivo la cobertura del terremoto y la actualidad del país en YouTube, con presencia también en Instagram.',
-    href: 'https://vpitv.com/destacados/vpitv-en-vivo/',
-    youtube: 'https://www.youtube.com/@VPITVENVIVO',
-    instagram: 'https://www.instagram.com/vpitv',
-    keywords: ['television', 'en vivo', 'canal'],
-  },
-  {
     tag: 'Periodista',
     title: 'César Miguel Rondón',
     description:
@@ -1158,56 +1257,6 @@ export const comunicadores = [
     keywords: ['periodista', 'ponte al dia'],
   },
   {
-    tag: 'Periodismo ciudadano',
-    title: 'ReporteYa',
-    description:
-      'Red de periodismo ciudadano y alfabetización digital, pionera desde 2010, que documenta y difunde reportes de la emergencia del terremoto en Venezuela. Síguelos en X e Instagram.',
-    href: 'https://x.com/ReporteYa',
-    x: 'https://x.com/ReporteYa',
-    instagram: 'https://www.instagram.com/reporteya/',
-    keywords: ['alfabetizacion digital', 'voz ciudadana'],
-  },
-  {
-    tag: 'Podcast',
-    title: 'Venezueling',
-    description:
-      'Podcast independiente de Nicole Kolster y Adriana Núñez que relata desde Venezuela el panorama del país y la emergencia del terremoto, con reportes en el terreno. Escúchalos en Spotify y YouTube y síguelos en Instagram.',
-    href: 'https://www.instagram.com/estoesvenezueling/',
-    youtube: 'https://www.youtube.com/@estoesvenezueling',
-    instagram: 'https://www.instagram.com/estoesvenezueling/',
-    socials: ['https://open.spotify.com/show/7qIxrBc4gNjKwITKltsF6l'],
-    keywords: ['kolster', 'nunez'],
-  },
-  {
-    tag: 'Medio digital',
-    title: 'Caraota Digital',
-    description:
-      'Medio digital venezolano que informa sobre la actualidad del país y la emergencia del terremoto. Síguelos en Instagram.',
-    href: 'https://www.instagram.com/caraotadigital',
-    instagram: 'https://www.instagram.com/caraotadigital',
-    keywords: ['sucesos', 'actualidad'],
-  },
-  {
-    tag: 'Canal de noticias',
-    title: 'NTN24',
-    description:
-      'Canal internacional de noticias que cubre la actualidad de Venezuela y la emergencia del terremoto. El régimen lo sacó de la televisión por cable en el país; síguelo en su sitio, X e Instagram.',
-    href: 'https://www.ntn24.com/',
-    x: 'https://x.com/NTN24ve',
-    instagram: 'https://www.instagram.com/ntn24ve/',
-    keywords: ['canal', 'television'],
-  },
-  {
-    tag: 'Canal',
-    title: 'EVTV Miami',
-    description:
-      'Canal de televisión venezolano con sede en Miami que cubre la actualidad de Venezuela y la emergencia del terremoto. Síguelo en su sitio, X e Instagram.',
-    href: 'https://evtv.online/',
-    x: 'https://x.com/EVTVMiami',
-    instagram: 'https://www.instagram.com/evtvmiami/',
-    keywords: ['miami', 'canal'],
-  },
-  {
     tag: 'Periodista',
     title: 'Seir Contreras',
     description:
@@ -1217,5 +1266,25 @@ export const comunicadores = [
     instagram: 'https://www.instagram.com/seircontreras',
     socials: ['https://www.instagram.com/seirtv_/'],
     keywords: ['periodista', 'comunicador'],
+  },
+  {
+    tag: 'Periodista',
+    title: 'Miguel Contigo',
+    description:
+      'Periodista y comunicador venezolano que cubre la actualidad del país y la emergencia del terremoto en X y su canal de YouTube.',
+    href: 'https://x.com/MiguelContigo',
+    x: 'https://x.com/MiguelContigo',
+    youtube: 'https://www.youtube.com/@MiguelContigo',
+    keywords: ['periodista', 'comunicador'],
+  },
+  {
+    tag: 'Fundador de Yummy',
+    title: 'Vicente Zavarce',
+    description:
+      'Fundador y CEO de Yummy, la superapp venezolana. Desde el primer día lidera la respuesta de Yummy en el terremoto —donaciones, conectividad y traslados para rescatistas— y comparte en tiempo real la ayuda en el terreno en X e Instagram.',
+    href: 'https://x.com/metavarce',
+    x: 'https://x.com/metavarce',
+    instagram: 'https://www.instagram.com/vicentezavarce/',
+    keywords: ['yummy', 'ceo'],
   },
 ] satisfies PeriodistaRaw[]

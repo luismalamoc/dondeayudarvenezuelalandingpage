@@ -116,7 +116,7 @@ Los enlaces viven en arreglos tipados exportados:
 - `campanasDeDonacion` (`PortalRaw`): "Elige una causa y dona". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
 - `periodismoYVerificacion` (`PeriodistaRaw`): "Periodismo y verificación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
-- `comunicadores` (`PeriodistaRaw`): "Quién lo está contando". Agrega `x?`, `youtube?`, `website?`.
+- `comunicadores` (`PeriodistaRaw`): "Quién lo está contando". **Solo personas reales** (periodistas, comunicadores, voces individuales). Agrega `x?`, `youtube?`, `website?`.
 - `buildDirectory()` normaliza y ordena todo para el buscador; no la edites para agregar contenido.
 
 Notas:
@@ -147,14 +147,16 @@ recargar el filtrado en el navegador del cliente).
 
 Distingue el tipo de enlace antes de agregarlo:
 
-- `comunicadores` ("Quién lo está contando"): **personas o canales** que transmiten/reportan de
-  forma continua. `href` apunta a su **perfil o canal** (X, YouTube, Instagram, sitio).
-- `periodismoYVerificacion` ("Periodismo y verificación"): **medios de investigación y verificación**
-  (Armando.info, Cazadores de Fake News, Guacamaya, etc.). `href` va a su **perfil o sitio**,
-  no a un artículo puntual. Sin medios comerciales arbitrarios.
+- `comunicadores` ("Quién lo está contando"): **solo personas reales** (periodistas, comunicadores,
+  voces individuales) que informan sobre la emergencia. `href` apunta a su **perfil** (X, YouTube,
+  Instagram, sitio). **No** van medios, portales, canales, podcasts, redes ni organizaciones.
+- `periodismoYVerificacion` ("Periodismo y verificación"): **todo lo que no sea una persona**: medios,
+  portales, canales de TV/noticias, podcasts, redes y organizaciones de periodismo y verificación
+  (Armando.info, Cazadores de Fake News, Guacamaya, NTN24, EVTV, VPItv, etc.). `href` va a su
+  **perfil o sitio**, no a un artículo puntual. Sin medios comerciales arbitrarios.
 
-Regla práctica: si es una **persona/canal** que cubre la emergencia, va en `comunicadores`; si es una
-**organización de investigación/verificación**, va en `periodismoYVerificacion`. No se enlazan notas sueltas.
+Regla práctica: ¿es una **persona con nombre y apellido** (o un individuo)? → `comunicadores`.
+¿Es una **marca/medio/canal/organización**? → `periodismoYVerificacion`. No se enlazan notas sueltas.
 
 ## Endpoints generados (mantener sincronizados con los datos)
 

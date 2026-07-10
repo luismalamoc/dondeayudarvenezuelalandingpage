@@ -855,6 +855,37 @@ export const campanasDeDonacion = [
     grupo: 'fondos',
     keywords: ['techo', 'chile', 'housing'],
   },
+  {
+    tag: 'Mercy Chefs',
+    title: 'Venezuela Earthquake Response',
+    description:
+      'Mercy Chefs, a US faith-based disaster-relief nonprofit (501(c)(3) with a four-star Charity Navigator rating), is on the ground in Venezuela with local partners preparing hot, chef-cooked meals for affected families, first responders and volunteers. Your donation is tax-deductible in the US.',
+    href: 'https://give.mercychefs.com/campaign/815706/donate',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/mercychefs/',
+    keywords: ['chefs', 'christian', 'first responders'],
+  },
+  {
+    tag: 'ShareTheMeal',
+    title: 'WFP — Meals for families',
+    description:
+      'ShareTheMeal, the UN World Food Programme (WFP) app, opened an earthquake appeal: every contribution helps WFP scale up food rations, baskets with cereals, pulses and oil, and hot meals in shelters. It has already reached more than 25,000 people across the country and set up the first food hub. Donate in the currency you prefer.',
+    href: 'https://sharethemeal.org/es/campaigns/venezuela1',
+    grupo: 'comida',
+    instagram: 'https://www.instagram.com/wfp_venezuela/',
+    keywords: ['rations', 'un', 'hunger'],
+  },
+  {
+    tag: 'Más que un Aporte',
+    title: 'Más que un Aporte in Action',
+    description:
+      'The Más que un Aporte Foundation, a Florida-based 501(c)(3) nonprofit present in more than 60 Venezuelan communities, is mobilizing resources for families affected by the earthquake. It works with partners and volunteers to deliver immediate humanitarian response and support the recovery with hope and opportunity. Raising funds through GoFundMe.',
+    href: 'https://www.gofundme.com/f/mas-que-un-aporte-en-accion',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/fundacionmasqueunaporte/',
+    socials: ['https://www.fundacionmasqueunaporte.org/'],
+    keywords: ['florida', 'recovery', 'communities'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
@@ -1011,6 +1042,84 @@ export const periodismoYVerificacion = [
     x: 'https://x.com/RunRunesWeb',
     keywords: ['bocaranda', 'reporting'],
   },
+  {
+    tag: 'Journalism',
+    title: 'Monitoreamos',
+    description:
+      'Venezuelan digital outlet reporting in real time on news from Venezuela and the region, including the earthquake emergency. Follow it on its site and on X.',
+    href: 'https://monitoreamos.com/',
+    x: 'https://x.com/monitoreamos',
+    keywords: ['news', 'current affairs'],
+  },
+  {
+    tag: 'Journalism',
+    title: 'Araguaney News',
+    description:
+      'Venezuelan digital outlet covering current affairs, analysis and opinion, with news by region of the country. It covers the earthquake emergency and the national context. Follow it on its site and Instagram.',
+    href: 'https://araguaneynews.com/',
+    instagram: 'https://www.instagram.com/araguaneynews/',
+    keywords: ['news', 'regions', 'diaspora'],
+  },
+  {
+    tag: 'Live coverage',
+    title: 'VPItv',
+    description:
+      "Independent Venezuelan digital TV channel broadcasting live coverage of the earthquake and the country's news on YouTube, also present on Instagram.",
+    href: 'https://vpitv.com/destacados/vpitv-en-vivo/',
+    youtube: 'https://www.youtube.com/@VPITVENVIVO',
+    instagram: 'https://www.instagram.com/vpitv',
+    keywords: ['television', 'live', 'channel'],
+  },
+  {
+    tag: 'Citizen journalism',
+    title: 'ReporteYa',
+    description:
+      'Citizen journalism and digital literacy network, a pioneer since 2010, that documents and shares reports of the earthquake emergency in Venezuela. Follow them on X and Instagram.',
+    href: 'https://x.com/ReporteYa',
+    x: 'https://x.com/ReporteYa',
+    instagram: 'https://www.instagram.com/reporteya/',
+    keywords: ['digital literacy', 'citizen voice'],
+  },
+  {
+    tag: 'Podcast',
+    title: 'Venezueling',
+    description:
+      'Independent podcast by Nicole Kolster and Adriana Núñez telling the story of Venezuela and the earthquake emergency from within the country, with on-the-ground reports. Listen on Spotify and YouTube and follow them on Instagram.',
+    href: 'https://www.instagram.com/estoesvenezueling/',
+    youtube: 'https://www.youtube.com/@estoesvenezueling',
+    instagram: 'https://www.instagram.com/estoesvenezueling/',
+    socials: ['https://open.spotify.com/show/7qIxrBc4gNjKwITKltsF6l'],
+    keywords: ['kolster', 'nunez'],
+  },
+  {
+    tag: 'Digital outlet',
+    title: 'Caraota Digital',
+    description:
+      'Venezuelan digital outlet reporting on the country’s current affairs and the earthquake emergency. Follow them on Instagram.',
+    href: 'https://www.instagram.com/caraotadigital',
+    instagram: 'https://www.instagram.com/caraotadigital',
+    keywords: ['breaking', 'current affairs'],
+  },
+  {
+    tag: 'News channel',
+    title: 'NTN24',
+    description:
+      'International news channel covering Venezuela’s current affairs and the earthquake emergency. The regime pulled it from cable TV in the country; follow it on its site, X and Instagram.',
+    href: 'https://www.ntn24.com/',
+    x: 'https://x.com/NTN24ve',
+    instagram: 'https://www.instagram.com/ntn24ve/',
+    keywords: ['channel', 'television'],
+  },
+  {
+    tag: 'Channel',
+    title: 'EVTV Miami',
+    description:
+      'Venezuelan TV channel based in Miami covering Venezuela’s current affairs and the earthquake emergency. Follow it on its site, X and Instagram.',
+    href: 'https://evtv.online/',
+    x: 'https://x.com/EVTVMiami',
+    instagram: 'https://www.instagram.com/evtvmiami/',
+    keywords: ['miami', 'channel'],
+  },
 ] satisfies PeriodistaRaw[]
 
 export const comunicadores = [
@@ -1102,16 +1211,6 @@ export const comunicadores = [
     keywords: ['journalist', 'reporter'],
   },
   {
-    tag: 'Live coverage',
-    title: 'VPItv',
-    description:
-      "Independent Venezuelan digital TV channel broadcasting live coverage of the earthquake and the country's news on YouTube, also present on Instagram.",
-    href: 'https://vpitv.com/destacados/vpitv-en-vivo/',
-    youtube: 'https://www.youtube.com/@VPITVENVIVO',
-    instagram: 'https://www.instagram.com/vpitv',
-    keywords: ['television', 'live', 'channel'],
-  },
-  {
     tag: 'Journalist',
     title: 'César Miguel Rondón',
     description:
@@ -1155,56 +1254,6 @@ export const comunicadores = [
     keywords: ['journalist', 'ponte al dia'],
   },
   {
-    tag: 'Citizen journalism',
-    title: 'ReporteYa',
-    description:
-      'Citizen journalism and digital literacy network, a pioneer since 2010, that documents and shares reports of the earthquake emergency in Venezuela. Follow them on X and Instagram.',
-    href: 'https://x.com/ReporteYa',
-    x: 'https://x.com/ReporteYa',
-    instagram: 'https://www.instagram.com/reporteya/',
-    keywords: ['digital literacy', 'citizen voice'],
-  },
-  {
-    tag: 'Podcast',
-    title: 'Venezueling',
-    description:
-      'Independent podcast by Nicole Kolster and Adriana Núñez telling the story of Venezuela and the earthquake emergency from within the country, with on-the-ground reports. Listen on Spotify and YouTube and follow them on Instagram.',
-    href: 'https://www.instagram.com/estoesvenezueling/',
-    youtube: 'https://www.youtube.com/@estoesvenezueling',
-    instagram: 'https://www.instagram.com/estoesvenezueling/',
-    socials: ['https://open.spotify.com/show/7qIxrBc4gNjKwITKltsF6l'],
-    keywords: ['kolster', 'nunez'],
-  },
-  {
-    tag: 'Digital outlet',
-    title: 'Caraota Digital',
-    description:
-      'Venezuelan digital outlet reporting on the country’s current affairs and the earthquake emergency. Follow them on Instagram.',
-    href: 'https://www.instagram.com/caraotadigital',
-    instagram: 'https://www.instagram.com/caraotadigital',
-    keywords: ['breaking', 'current affairs'],
-  },
-  {
-    tag: 'News channel',
-    title: 'NTN24',
-    description:
-      'International news channel covering Venezuela’s current affairs and the earthquake emergency. The regime pulled it from cable TV in the country; follow it on its site, X and Instagram.',
-    href: 'https://www.ntn24.com/',
-    x: 'https://x.com/NTN24ve',
-    instagram: 'https://www.instagram.com/ntn24ve/',
-    keywords: ['channel', 'television'],
-  },
-  {
-    tag: 'Channel',
-    title: 'EVTV Miami',
-    description:
-      'Venezuelan TV channel based in Miami covering Venezuela’s current affairs and the earthquake emergency. Follow it on its site, X and Instagram.',
-    href: 'https://evtv.online/',
-    x: 'https://x.com/EVTVMiami',
-    instagram: 'https://www.instagram.com/evtvmiami/',
-    keywords: ['miami', 'channel'],
-  },
-  {
     tag: 'Journalist',
     title: 'Seir Contreras',
     description:
@@ -1214,5 +1263,25 @@ export const comunicadores = [
     instagram: 'https://www.instagram.com/seircontreras',
     socials: ['https://www.instagram.com/seirtv_/'],
     keywords: ['journalist', 'communicator'],
+  },
+  {
+    tag: 'Journalist',
+    title: 'Miguel Contigo',
+    description:
+      "Venezuelan journalist and communicator covering the country's current affairs and the earthquake emergency on X and his YouTube channel.",
+    href: 'https://x.com/MiguelContigo',
+    x: 'https://x.com/MiguelContigo',
+    youtube: 'https://www.youtube.com/@MiguelContigo',
+    keywords: ['journalist', 'communicator'],
+  },
+  {
+    tag: 'Yummy founder',
+    title: 'Vicente Zavarce',
+    description:
+      "Founder and CEO of Yummy, the Venezuelan superapp. From day one he has led Yummy's earthquake response —donations, connectivity and rides for rescuers— and shares the on-the-ground relief in real time on X and Instagram.",
+    href: 'https://x.com/metavarce',
+    x: 'https://x.com/metavarce',
+    instagram: 'https://www.instagram.com/vicentezavarce/',
+    keywords: ['yummy', 'ceo'],
   },
 ] satisfies PeriodistaRaw[]
