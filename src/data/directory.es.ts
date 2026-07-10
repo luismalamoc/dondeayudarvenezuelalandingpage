@@ -889,6 +889,17 @@ export const campanasDeDonacion = [
     socials: ['https://www.fundacionmasqueunaporte.org/'],
     keywords: ['florida', 'reconstruccion', 'comunidades'],
   },
+  {
+    tag: 'Impaktemos',
+    title: 'Respuesta Humanitaria · Terremoto Venezuela',
+    description:
+      'Impaktemos, asociación civil venezolana que impulsa proyectos educativos, activó una respuesta humanitaria al terremoto. Ya atendió las necesidades más urgentes en Caracas, La Guaira y otras comunidades afectadas, con entrega de insumos y acompañamiento a las familias. Recauda por GoFundMe.',
+    href: 'https://www.gofundme.com/f/impaktemos-respuesta-humanitaria-terremoto-venezuela-2026',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/impaktemos/',
+    socials: ['https://impaktemos.org/'],
+    keywords: ['educacion', 'caracas', 'la guaira'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
