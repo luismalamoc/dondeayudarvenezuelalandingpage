@@ -76,9 +76,6 @@ export interface AboutStrings {
   eyebrow: string
   heading: string
   intro: string
-  altBefore: string
-  altLink: string
-  altAfter: string
   openHeading: string
   openBefore: string
   openLink: string
@@ -309,9 +306,6 @@ const ABOUT: Record<Locale, AboutStrings> = {
     heading: 'Por qué existe este sitio',
     intro:
       'Me di la tarea de reunir en un solo lugar todas las campañas, organizaciones e iniciativas ciudadanas —y las personas— que están ayudando tras el terremoto del 24 de junio de 2026 en mi país, Venezuela. La idea es simple: que quien quiera ayudar encuentre rápido un canal verificado y que su aporte llegue directo, sin intermediarios y sin caer en fraudes. Este sitio no recibe ni gestiona donaciones; solo enlaza a los canales oficiales de cada organización.',
-    altBefore: 'Este sitio también está disponible en su dominio alterno ',
-    altLink: 'https://www.wheretohelpvenezuela.com/',
-    altAfter: '.',
     openHeading: 'Código abierto y auditable',
     openBefore:
       'Hasta donde he visto, es la única iniciativa de este tipo con el código completamente abierto. Está publicado bajo licencia MIT en ',
@@ -341,9 +335,6 @@ const ABOUT: Record<Locale, AboutStrings> = {
     heading: 'Why this site exists',
     intro:
       'I took on the task of gathering in one place all the campaigns, organizations and citizen initiatives —and the people— helping after the June 24, 2026 earthquake in my country, Venezuela. The idea is simple: that anyone who wants to help quickly finds a verified channel and that their contribution reaches it directly, without middlemen and without falling for fraud. This site does not receive or manage donations; it only links to each organization’s official channels.',
-    altBefore: 'This site is also available at its alternate domain ',
-    altLink: 'https://www.wheretohelpvenezuela.com/',
-    altAfter: '.',
     openHeading: 'Open source and auditable',
     openBefore:
       'As far as I have seen, it is the only initiative of its kind with fully open code. It is published under the MIT license on ',
