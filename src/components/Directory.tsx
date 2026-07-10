@@ -19,6 +19,7 @@ export interface DirectoryUi {
   emptyState: string
   showMoreLabel: string
   hide: string
+  printLabel: string
   categoryLabels: Record<Categoria, string>
 }
 
@@ -78,6 +79,7 @@ function LetterGroup({
           return (
             <li
               key={item.href}
+              title={item.description}
               className={
                 isEvitar
                   ? 'flex flex-col gap-1 rounded-lg bg-red-50/60 px-3 py-3 sm:flex-row sm:items-center sm:gap-4'
@@ -143,6 +145,32 @@ function LetterGroup({
               <span className="shrink-0 text-xs text-slate-400 sm:w-44 sm:text-right">
                 {item.domain}
               </span>
+              {item.posterPath ? (
+                <a
+                  href={item.posterPath}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${ui.printLabel}: ${item.title}`}
+                  title={ui.printLabel}
+                  className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-navy transition hover:border-navy hover:bg-navy hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+                >
+                  <svg
+                    className="size-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                    <rect x="6" y="14" width="12" height="8" />
+                  </svg>
+                </a>
+              ) : (
+                <span className="hidden sm:block sm:size-8" aria-hidden="true" />
+              )}
             </li>
           )
         })}

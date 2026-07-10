@@ -1,6 +1,7 @@
 import * as esData from './directory.es'
 import * as enData from './directory.en'
 import { getUi } from '../i18n/ui'
+import { posterSlugs, posterPath as toPosterPath } from '../lib/links'
 
 export type Locale = 'es' | 'en'
 
@@ -45,6 +46,7 @@ export interface DirectoryItem {
   domain: string
   letter: string
   search: string
+  posterPath?: string
 }
 
 export interface LocaleContent {
@@ -159,6 +161,14 @@ function letterFor(title: string): string {
 export function buildDirectory(locale: Locale): DirectoryItem[] {
   const content = CONTENT[locale]
   const categoryLabels = getUi(locale).categoryLabels
+
+  // Mapa href -> ruta del afiche imprimible, desde la fuente única de campañas.
+  const posterItems = getDonationPosterItems(locale)
+  const posterSlugList = posterSlugs(posterItems.map((item) => item.title))
+  const posterByHref = new Map(
+    posterItems.map((item, index) => [item.href, toPosterPath(locale, posterSlugList[index])]),
+  )
+
   const groups: Array<{ categoria: Categoria; items: readonly (AccionRaw | PortalRaw)[] }> = [
     { categoria: 'Acción', items: content.acciones },
     { categoria: 'Ayuda', items: content.portales },
@@ -183,6 +193,7 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
           categoria,
           domain: domainFromHref(item.href),
           letter: letterFor(item.title),
+          posterPath: posterByHref.get(item.href),
           search: normalizeText(
             `${item.title} ${tag ?? ''} ${categoryLabels[categoria]} ${keywords.join(' ')} ${socials.map(handleFor).join(' ')}`,
           ),

@@ -120,6 +120,7 @@ const directoryUi = {
   showMoreLabel: ui.showMoreLabel,
   hide: ui.hide,
   categoryLabels: ui.categoryLabels,
+  printLabel: ui.printButton,
 }
 
 const jsonLd = {
@@ -359,6 +360,8 @@ const jsonLd = {
                     {i === 0 && (
                       <a
                         href={donaPrintHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         aria-label={`${ui.printButton}: ${accion.title}`}
                         title={ui.printButton}
                         class="inline-flex size-8 items-center justify-center rounded-lg border border-white/20 text-amarillo transition hover:border-amarillo hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
