@@ -900,6 +900,16 @@ export const campanasDeDonacion = [
     socials: ['https://impaktemos.org/'],
     keywords: ['educacion', 'caracas', 'la guaira'],
   },
+  {
+    tag: 'Calles de Oro',
+    title: 'Sembradores de Esperanza',
+    description:
+      'Con su campaña Sembradores de Esperanza, la fundación venezolana Calles de Oro y Mar de Cristal lleva ayuda a los niños afectados por el terremoto: alimentación, cuidado, formación y atención médica para la niñez en situación de calle, hoy aún más vulnerable. Dona una vez o con una siembra mensual por Stripe (tarjeta, Apple Pay, Google Pay) o Zelle.',
+    href: 'https://callesdeoro.org/donacion.php#hacer-donacion',
+    grupo: 'ninez',
+    instagram: 'https://www.instagram.com/accallesdeoro/',
+    keywords: ['calle', 'zelle', 'medica'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
