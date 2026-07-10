@@ -171,11 +171,15 @@ const primarySocial = primarySocialUrl
           </div>
         </div>
 
-        <h1 class="mt-6 text-3xl leading-tight font-black text-navy sm:text-4xl">{item.tag}</h1>
-        <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
-          <p class="text-lg leading-snug font-bold text-navy/70">{item.title}</p>
-          {
-            primarySocial && (
+        <span
+          class="mt-6 inline-flex w-fit items-center rounded-full bg-amarillo/30 px-3 py-1 text-xs font-bold tracking-wide text-navy uppercase"
+        >
+          {item.tag}
+        </span>
+        <h1 class="mt-3 text-3xl leading-tight font-black text-navy sm:text-4xl">{item.title}</h1>
+        {
+          primarySocial && (
+            <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1">
               <a
                 href={primarySocial.url}
                 target="_blank"
@@ -224,9 +228,9 @@ const primarySocial = primarySocialUrl
                 )}
                 <span class="break-all">{primarySocial.handle}</span>
               </a>
-            )
-          }
-        </div>
+            </div>
+          )
+        }
         <p class="mt-3 text-base leading-6 text-slate-600">{item.description}</p>
 
         <div class="mt-6 flex flex-col items-center gap-3 rounded-xl bg-lienzo p-5">
