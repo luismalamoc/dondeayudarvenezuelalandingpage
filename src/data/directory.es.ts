@@ -352,6 +352,17 @@ export const campanasDeDonacion = [
     keywords: ['internacional', 'rescate', 'agua'],
   },
   {
+    tag: 'Engagement Foundation',
+    title: 'Emergencia Venezuela: Red de Apoyo',
+    description:
+      'La American Venezuelan Engagement Foundation activó una red de apoyo para las familias afectadas por los sismos y coordina con aliados en el terreno para llevar ayuda directa en tres pilares: suministros médicos, asistencia familiar y seguridad alimentaria. Dona por Donorbox.',
+    href: 'https://donorbox.org/emergencia-terremoto-venezuela-red-de-apoyo',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/engagementfound/',
+    socials: ['https://www.engagementfound.org/'],
+    keywords: ['comida', 'medicinas', 'familias'],
+  },
+  {
     tag: 'Desde Argentina',
     title: 'Red de Ayuda a Venezuela',
     description:

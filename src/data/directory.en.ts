@@ -349,6 +349,17 @@ export const campanasDeDonacion = [
     keywords: ['international', 'rescue', 'water'],
   },
   {
+    tag: 'Engagement Foundation',
+    title: 'Venezuela Emergency: Support Network',
+    description:
+      'The American Venezuelan Engagement Foundation activated a support network for families affected by the earthquakes and coordinates with on-the-ground partners to deliver direct relief across three pillars: medical supplies, family assistance and food security. Donate via Donorbox.',
+    href: 'https://donorbox.org/emergencia-terremoto-venezuela-red-de-apoyo',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/engagementfound/',
+    socials: ['https://www.engagementfound.org/'],
+    keywords: ['food', 'medicine', 'families'],
+  },
+  {
     tag: 'From Argentina',
     title: 'Red de Ayuda a Venezuela',
     description:
