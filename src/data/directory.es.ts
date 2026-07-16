@@ -606,6 +606,17 @@ export const campanasDeDonacion = [
     ],
     keywords: ['duchas', 'refugios', 'higiene'],
   },
+  {
+    tag: 'Mascotas',
+    title: 'GRAD — Grupo de Resposta a Animais em Desastres',
+    description:
+      'ONG brasileña referencia mundial en rescate de animales en desastres (+100 operaciones, +50.000 animales atendidos, con actuación en las inundaciones de Rio Grande do Sul en 2024). Activó una misión en Venezuela tras el terremoto para rescatar y atender a los animales y a las familias multiespecie afectadas. Dona en reales por doare.org (Pix, tarjeta, PayPal).',
+    href: 'https://paybox.doare.org/paybox?payboxId=84c1b6da-7536-4d94-acbe-407be24f422f',
+    grupo: 'mascotas',
+    instagram: 'https://www.instagram.com/gradbrasil/',
+    socials: ['https://gradbrasil.org.br/'],
+    keywords: ['brasil', 'rescate animal', 'veterinaria'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [

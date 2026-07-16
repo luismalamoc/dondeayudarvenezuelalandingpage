@@ -603,6 +603,17 @@ export const campanasDeDonacion = [
     ],
     keywords: ['showers', 'shelters', 'hygiene'],
   },
+  {
+    tag: 'Pets',
+    title: 'GRAD — Animal Disaster Response Group',
+    description:
+      'Brazilian NGO and world reference in animal rescue during disasters (100+ operations, 50,000+ animals assisted, active in the 2024 Rio Grande do Sul floods). It launched a mission in Venezuela after the earthquake to rescue and care for animals and the multispecies families affected. Donate in reais via doare.org (Pix, card, PayPal).',
+    href: 'https://paybox.doare.org/paybox?payboxId=84c1b6da-7536-4d94-acbe-407be24f422f',
+    grupo: 'mascotas',
+    instagram: 'https://www.instagram.com/gradbrasil/',
+    socials: ['https://gradbrasil.org.br/'],
+    keywords: ['brazil', 'animal rescue', 'veterinary'],
+  },
 ] satisfies PortalRaw[]
 
 export const advertencias = [
