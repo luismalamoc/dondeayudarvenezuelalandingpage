@@ -1,371 +1,95 @@
-import type { AccionRaw, PortalRaw, PeriodistaRaw } from './directory'
+import type { PortalRaw, PeriodistaRaw } from './directory'
 
-export const acciones = [
+export const voluntariado = [
   {
-    title: 'Dona ahora',
-    description:
-      'Yummy es la superapp venezolana de transporte y delivery; en la emergencia se volvió la forma más fácil y confiable de donar desde cualquier parte del mundo con tarjeta internacional, cripto o Pago Móvil. Yummy y sus aliados igualan el 25% de cada donación y la convierten en acción directa en el terreno, desde conectividad para rescatistas y damnificados hasta ayuda en las zonas más afectadas. Liderada por su fundador y CEO, Vicente Zavarce.',
-    href: 'https://dona.yummyrides.com/',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    x: 'https://x.com/metavarce',
-    keywords: ['cripto', 'tarjeta', 'yummy', 'zavarce'],
-  },
-  {
-    title: 'Reportar daños',
-    description:
-      'Reporta tu edificación con dirección y fotos, y un ingeniero civil o arquitecto voluntario evalúa su habitabilidad (ATC-20 y EMS-98) y te envía un informe. Gratis y sin registro. Iniciativa de Hacha y Machete.',
-    href: 'https://www.sismoayudave.com/',
-    socials: [
-      'https://www.instagram.com/hacha.machete/',
-      'https://www.instagram.com/adrireyes.bim/',
-    ],
-    keywords: ['edificios', 'estructuras', 'ingeniero', 'habitabilidad'],
-  },
-  {
+    tag: 'Profesionales',
     title: 'Efecto Red',
     description:
-      'Conéctate gratis por WhatsApp con profesionales voluntarios: salud mental, médicos, ingenieros, alojamiento temporal y apoyo a niños, dentro y fuera de Venezuela.',
+      'Súmate como profesional voluntario —salud mental, medicina, ingeniería, derecho, educación, alojamiento y más— y atiende por WhatsApp a las familias afectadas por el terremoto, dentro y fuera de Venezuela. Más de 1.200 profesionales ya están registrados.',
     href: 'https://efecto-red.com/',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['voluntarios', 'medicos', 'psicologo'],
-  },
-] satisfies AccionRaw[]
-
-export const portales = [
-  {
-    tag: 'Personas',
-    title: 'Red de Emergencia',
-    description:
-      'Busca personas desaparecidas, niños encontrados, hospitales y voluntarios. Incluye una guía rápida para la comunidad.',
-    href: 'https://redayudavenezuela.com/',
-    grupo: 'personas',
-    keywords: ['hospitales', 'voluntarios', 'sismo'],
+    keywords: ['medicos', 'psicologo', 'ingenieros'],
   },
   {
-    tag: 'Desaparecidos',
-    title: 'Desaparecidos Terremoto Venezuela',
-    description:
-      'Plataforma ciudadana para buscar personas desaparecidas tras el terremoto. Reporta a alguien con su nombre y última ubicación, o usa el reconocimiento facial para confirmar que una persona está a salvo. No gestiona dinero ni donaciones.',
-    href: 'https://desaparecidosterremotovenezuela.com/',
-    grupo: 'personas',
-    instagram: 'https://www.instagram.com/terremotovenezuelaredes/',
-    keywords: ['personas', 'reconocimiento facial', 'sismo'],
-  },
-  {
-    tag: 'Desaparecidos',
-    title: 'Venezuela Te Busca',
-    description:
-      'Registro ciudadano, voluntario y sin fines de lucro para localizar a personas desaparecidas tras el terremoto. Reúne miles de reportes de personas por localizar y ya localizadas, cruzando información de decenas de fuentes y hospitales. No vende ni comparte tus datos.',
-    href: 'https://venezuelatebusca.com/',
-    grupo: 'personas',
-    keywords: ['personas', 'localizar', 'hospitales'],
-  },
-  {
-    tag: 'Mapa ciudadano',
-    title: 'terremotoVE',
-    description:
-      'Mapa colaborativo de Acceso Libre que documenta edificios colapsados y personas desaparecidas tras el terremoto para coordinar a familias, rescatistas y organismos de respuesta. Cualquiera puede reportar en minutos y sin crear cuenta; incluye números de emergencia y un directorio de recursos. Publica nombres y cédulas solo cuando es indispensable y explica en su política de datos cómo protege esa información.',
-    href: 'https://terremotove.com/',
-    grupo: 'mapas',
-    instagram: 'https://x.com/AccesoLibreRed',
-    keywords: ['mapa', 'edificios', 'acceso libre'],
-  },
-  {
-    tag: 'Mapa de emergencia',
-    title: 'Unidos Venezuela',
-    description:
-      'Mapa en vivo que reúne reportes de la emergencia tras el terremoto a partir de múltiples fuentes: filtra por tipo y estado, aporta datos y consulta el directorio de recursos. Ofrece una API pública y explica cómo funciona.',
-    href: 'https://unidosvenezuela.io/',
-    grupo: 'mapas',
-    keywords: ['mapa', 'reportes', 'api'],
-  },
-  {
-    tag: 'Mapa de ayuda',
-    title: 'Hazlo Hoy — Venezuela Ayuda',
-    description:
-      'Plataforma comunitaria con un mapa en vivo de la emergencia: busca o reporta desaparecidos, avisa que estás a salvo, reporta edificios dañados, pide ayuda u ofrece tu apoyo y encuentra centros de acopio. Iniciativa ciudadana independiente.',
-    href: 'https://terremoto.hazlohoy.org/',
-    grupo: 'mapas',
-    instagram: 'https://www.instagram.com/terremoto.hazlohoy/',
-    keywords: ['mapa', 'edificios', 'desaparecidos'],
-  },
-  {
-    tag: 'Búsqueda unificada',
-    title: 'Data Proven — Deep Search',
-    description:
-      'Búsqueda unificada que consulta a la vez varias apps ciudadanas de desaparecidos y personas encontradas tras el terremoto, estandarizando reportes duplicados o contradictorios. También reúne edificaciones y casos. Esfuerzo ciudadano que conecta iniciativas sin reemplazarlas; cada caso debe confirmarse en campo.',
-    href: 'https://venezuela.dataproven.org/',
-    grupo: 'personas',
-    keywords: ['desaparecidos', 'deep search', 'apps'],
-  },
-  {
-    tag: 'Personas',
-    title: 'Venezuela Reporta',
-    description:
-      'Registro comunitario, gratuito y sin fines de lucro que consolida decenas de miles de reportes de personas desaparecidas, encontradas y hospitalizadas tras el terremoto, cruzando múltiples fuentes y depurando duplicados. Busca por nombre, cédula o zona en un solo buscador. Iniciativa civil independiente, sin afiliación ni financiación política; la información la envía la comunidad y no está verificada.',
-    href: 'https://venezuelareporta.org/',
-    grupo: 'personas',
-    keywords: ['desaparecidos', 'hospitales', 'sismo'],
-  },
-  {
-    tag: 'Centros de acopio',
-    title: 'Te Ayudo Venezuela',
-    description:
-      'App social que reúne cientos de centros de acopio dentro y fuera de Venezuela y muestra en tiempo real qué insumos necesita cada uno. Busca por zona, mira el mapa, contáctalos directamente y accede a recursos de desaparecidos y emergencias. Iniciativa humanitaria que no administra los insumos.',
-    href: 'https://teayudovenezuela.org/',
-    grupo: 'acopio',
-    instagram: 'https://www.instagram.com/sisnova.io/',
-    keywords: ['insumos', 'mapa'],
-  },
-  {
-    tag: 'Centros de acopio',
-    title: 'Ayuda por Venezuela',
-    description:
-      'Plataforma ciudadana e informativa, sin fines de lucro, que centraliza cientos de centros de acopio activos tras el terremoto —dentro y fuera de Venezuela— y comunidades que necesitan ayuda. Filtra por estado, país e insumo, ubica el punto más cercano para dejar donaciones o ser voluntario, y registra nuevos puntos. La información la aporta la comunidad y la verifica el equipo voluntario.',
-    href: 'https://ayudaparavenezuela.com/',
-    grupo: 'acopio',
-    keywords: ['insumos', 'voluntarios', 'mapa'],
-  },
-  {
-    tag: 'Donación física',
-    title: 'Donamos Venezuela',
-    description:
-      'Conecta productos donados, personas que pueden trasladarlos y centros que los reciben. Publica lo que tienes o una necesidad, ofrece una ruta de transporte y coordina la entrega; cada donación se revisa y valida. No maneja dinero ni procesa pagos.',
-    href: 'https://www.donamosvenezuela.com/',
-    grupo: 'acopio',
-    instagram: 'https://www.instagram.com/donamosvenezuela/',
-    keywords: ['transporte', 'insumos', 'logistica'],
-  },
-  {
-    tag: 'Mano a mano',
-    title: 'Da una Mano',
-    description:
-      'Plataforma que coordina ayuda humanitaria en Venezuela tras el terremoto: conecta a quien necesita con quien puede dar y evita el desperdicio. Publica una solicitud o explora las existentes filtrando por municipio, categoría y estado; ofrece tu ayuda y coordinen la entrega por WhatsApp. No administra dinero ni insumos.',
-    href: 'https://daunamano.com/',
-    grupo: 'acopio',
-    instagram: 'https://www.instagram.com/daunamano.ve/',
-    keywords: ['solicitudes', 'insumos', 'whatsapp'],
-  },
-  {
-    tag: 'Coordinación',
-    title: 'Ayuda en Camino',
-    description:
-      'Plataforma donde centros de acopio, refugios y ONG publican sus necesidades en tiempo real. Filtra por zona o tipo de suministro, comprométete a llevar lo que puedas y entrégalo en la dirección exacta.',
-    href: 'https://ayudaencamino.com/',
-    grupo: 'acopio',
-    keywords: ['acopio', 'refugios', 'insumos'],
-  },
-  {
-    tag: 'Insumos',
-    title: 'De Mano en Mano',
-    description:
-      'Herramienta humanitaria sin fines de lucro que muestra en tiempo real los insumos que necesitan hospitales, refugios y comunidades verificados tras el terremoto. Es de solo lectura: revisa qué hace falta en cada punto y, si puedes, llévalo directamente.',
-    href: 'https://www.demanoenmanove.org/',
-    grupo: 'acopio',
-    keywords: ['hospitales', 'refugios', 'suministros'],
-  },
-  {
-    tag: 'Acopios y refugios',
-    title: 'AcopioVE',
-    description:
-      'Mapa colaborativo con más de 600 centros de acopio y refugios temporales tras el terremoto. Ubica el punto más cercano, registra un nuevo centro u ofrece "techo solidario" para hospedar a familias damnificadas. Muestra además la intensidad sísmica sentida por zona.',
-    href: 'https://acopiove.org/',
-    grupo: 'acopio',
-    keywords: ['refugios', 'techo solidario', 'mapa'],
-  },
-  {
-    tag: 'Refugios',
-    title: 'Refugios Venezuela',
-    description:
-      'Directorio de refugios y albergues temporales tras el terremoto: ubica el más cercano, consulta sus necesidades y registra nuevos espacios para acoger a las familias que perdieron su vivienda.',
-    href: 'https://refugiosvenezuela.com/',
-    grupo: 'acopio',
-    keywords: ['albergues', 'damnificados', 'techo'],
-  },
-  {
-    tag: 'Salud mental',
-    title: 'Psicólogos Sin Fronteras Venezuela',
-    description:
-      'PSF Venezuela ofrece asistencia psicosocial gratuita a personas y comunidades afectadas por el terremoto: intervención en crisis, duelo y primeros auxilios psicológicos, también para venezolanos en el exterior.',
-    href: 'https://psfvenezuela.wordpress.com/',
-    grupo: 'salud',
-    instagram: 'https://www.instagram.com/psfvenezuela/',
-    keywords: ['duelo', 'terapia', 'psicosocial'],
-  },
-  {
-    tag: 'Telemedicina',
-    title: 'SOS UCV — Facultad de Medicina',
-    description:
-      'Iniciativa de la Facultad de Medicina de la Universidad Central de Venezuela (UCV) con cientos de médicos voluntarios que atienden en línea a ciudadanos en toda Venezuela tras el terremoto. Consultas de atención primaria y orientación médica (síntomas leves, dosis de medicamentos, heridas menores); no atiende emergencias de riesgo vital. Impulsada con la plataforma UMIA.',
-    href: 'https://sosucv.umiasalud.com/',
-    grupo: 'salud',
-    keywords: ['medicos', 'consultas', 'ucv'],
-  },
-  {
-    tag: 'Telemedicina',
+    tag: 'Médicos',
     title: 'Reservadoc',
     description:
-      'Respuesta médica de emergencia con miles de profesionales voluntarios —médicos, psicólogos, terapeutas y trabajadores sociales, dentro y fuera de Venezuela— que atienden gratis por videollamada tras el terremoto. Conéctate con el primero disponible sin instalar nada y recibe récipe digital si lo necesitas. Para consultas no urgentes; no reemplaza al 171 ni a las emergencias vitales.',
+      'Si eres médico, psicólogo o profesional de la salud, súmate como voluntario y atiende consultas gratis por videollamada. Miles de profesionales ya se registraron para orientar a quienes lo necesitan tras el terremoto.',
     href: 'https://sos.reservadoc.com/',
-    grupo: 'salud',
-    keywords: ['medicos', 'psicologo', 'videollamada'],
+    keywords: ['telemedicina', 'videollamada'],
   },
   {
-    tag: 'Hospitales',
-    title: 'S.O.S. Hospitales Venezuela',
+    tag: 'Médicos',
+    title: 'SOS UCV — Facultad de Medicina',
     description:
-      'Red de información hospitalaria de emergencia tras el terremoto. Muestra un ranking, actualizado cada hora, de los insumos más necesitados por los hospitales y conecta con organizaciones que apoyan la respuesta humanitaria. La información pública es de solo lectura; los datos los actualizan colaboradores con código.',
-    href: 'https://soshospitalesvzla.org/venezuela-solidaria',
-    grupo: 'salud',
-    keywords: ['insumos', 'ranking', 'medicinas'],
+      'Iniciativa de la Facultad de Medicina de la UCV: regístrate como médico voluntario y atiende en línea consultas de atención primaria y orientación médica a personas en toda Venezuela tras el terremoto.',
+    href: 'https://sosucv.umiasalud.com/',
+    keywords: ['ucv', 'medicos'],
   },
   {
-    tag: 'Hospitales',
-    title: 'Hospitales en Venezuela',
+    tag: 'Médicos',
+    title: 'LUZ en Venezuela — Salud',
     description:
-      'Plataforma que centraliza el estado y las necesidades de los hospitales tras el terremoto: qué insumos y medicinas requiere cada centro, para orientar la ayuda directa a donde más hace falta.',
-    href: 'https://hospitalesenvenezuela.com/',
-    grupo: 'salud',
-    keywords: ['insumos', 'medicinas', 'centros de salud'],
+      'Plataforma de Asomevenar para médicos y psiquiatras venezolanos en el exterior: regístrate y atiende gratis, por videollamada, a personas en Venezuela tras el terremoto. Verifican las credenciales de cada profesional.',
+    href: 'https://salud.luzenvenezuela.org/',
+    keywords: ['psiquiatra', 'exterior'],
   },
   {
-    tag: 'Rescate',
-    title: 'Venezuela Rescate',
+    tag: 'Psicólogos',
+    title: 'Psicólogos Sin Fronteras Venezuela',
     description:
-      'Red ciudadana de los Bomberos USB para reportar, coordinar y asistir en emergencias tras el terremoto: reporta zonas de emergencia (derrumbes, heridos o atrapados), registra o busca personas desaparecidas y encontradas, y consulta el listado consolidado de pacientes hospitalizados por hospital, estado o necesidad de ayuda.',
-    href: 'https://venezuelarescate.com/',
-    grupo: 'rescate',
-    instagram: 'https://www.instagram.com/bomberosusb/',
-    keywords: ['bomberos', 'atrapados', 'hospitales'],
+      'PSF Venezuela suma psicólogos voluntarios para dar apoyo psicosocial gratuito a las personas afectadas por el terremoto: intervención en crisis, duelo y primeros auxilios psicológicos. Inscríbete para acompañar.',
+    href: 'https://psfvenezuela.wordpress.com/',
+    instagram: 'https://www.instagram.com/psfvenezuela/',
+    keywords: ['duelo', 'psicosocial'],
   },
   {
-    tag: 'Primera línea',
-    title: 'Yummy Héroes',
+    tag: 'Ayuda física',
+    title: 'Da una Mano',
     description:
-      'Traslados gratis para quienes están en primera línea: médicos, bomberos, policías, rescatistas, Protección Civil, periodistas y más, con descuento automático de hasta $10.',
-    href: 'https://heroes.yummyrides.com/',
-    grupo: 'rescate',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['traslados', 'rescatistas', 'bomberos'],
+      'Ofrece tu ayuda a quien la necesita: publica lo que puedes aportar o revisa las solicitudes por municipio, categoría y estado, y coordinen la entrega por WhatsApp. No administra dinero ni insumos.',
+    href: 'https://daunamano.com/',
+    instagram: 'https://www.instagram.com/daunamano.ve/',
+    keywords: ['solicitudes', 'whatsapp'],
   },
   {
-    tag: 'SOS',
-    title: 'Yummy SOS',
+    tag: 'Acopio',
+    title: 'Ayuda por Venezuela',
     description:
-      'Plataforma de Yummy para reportar estructuras dañadas y emergencias tras el terremoto: sube fotos y la ubicación para acelerar los rescates y coordinar la respuesta.',
-    href: 'https://sos.yummyrides.com/',
-    grupo: 'rescate',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['edificios', 'estructuras', 'rescate'],
+      'Súmate como voluntario o lleva insumos: plataforma ciudadana sin fines de lucro que centraliza cientos de centros de acopio activos, dentro y fuera de Venezuela. Filtra por estado, país e insumo y ubica el punto más cercano.',
+    href: 'https://ayudaparavenezuela.com/',
+    keywords: ['insumos', 'voluntarios'],
   },
   {
-    tag: 'Mascotas',
-    title: 'HuellaScan — S.O.S. Terremoto',
+    tag: 'Ayuda física',
+    title: 'Donamos Venezuela',
     description:
-      'Red de emergencia para reportar y buscar mascotas perdidas o en refugio tras el terremoto. Publica foto, zona y contacto, consulta la galería de casos y el mapa "Se busca". Del servicio de perfiles digitales QR HuellaScan.',
-    href: 'https://www.huellascan.com/terremoto',
-    grupo: 'mascotas',
-    instagram: 'https://instagram.com/huella_scan',
-    keywords: ['perros', 'gatos', 'veterinaria'],
-  },
-  {
-    tag: 'Mascotas',
-    title: 'Mi Gente Ve — Patitas a Salvo',
-    description:
-      'Red comunitaria para reencontrar mascotas perdidas, encontradas o con necesidad médica tras el terremoto. Busca por zona en el mapa, reporta casos y accede a un directorio de clínicas veterinarias 24 h y fundaciones de rescate animal.',
-    href: 'https://migenteve.com/',
-    grupo: 'mascotas',
-    keywords: ['perros', 'gatos', 'veterinaria'],
-  },
-  {
-    tag: 'Denuncias',
-    title: 'Denuncia Venezuela',
-    description:
-      'Plataforma ciudadana, independiente y sin fines de lucro para documentar y difundir denuncias durante la emergencia: robos a víctimas, desvío y bloqueo de ayuda humanitaria y abusos de poder. Modera los testimonios y los hace públicos para su revisión.',
-    href: 'https://denunciavenezuela.com/',
-    grupo: 'servicios',
-    keywords: ['ayuda humanitaria', 'abusos', 'corrupcion'],
+      'Dona ayuda física, sin dinero: publica los productos que puedes aportar, ofrece una ruta de transporte y coordina la entrega con los centros que los reciben. Cada donación se revisa y valida; no procesa pagos.',
+    href: 'https://www.donamosvenezuela.com/',
+    instagram: 'https://www.instagram.com/donamosvenezuela/',
+    keywords: ['transporte', 'logistica'],
   },
   {
     tag: 'Cerca de ti',
     title: 'VZLA Ayuda',
-    description: 'Pide o brinda ayuda cerca de ti, sin cuentas y al instante.',
+    description:
+      'Ofrece o encuentra ayuda cerca de ti, sin cuentas y al instante. Publica lo que puedes aportar y conéctate con quien lo necesita en tu zona.',
     href: 'https://vzlayuda.com/',
-    grupo: 'servicios',
-    keywords: ['pedir ayuda', 'ofrecer ayuda', 'local'],
-  },
-  {
-    tag: 'Conectividad',
-    title: 'Reconecta Venezuela',
-    description:
-      'Cuando se cae la conexión, coordinar rescates se vuelve casi imposible. Reconecta Venezuela mapea puntos de internet satelital gratuito y teléfonos de emergencia para mantener comunicadas a las comunidades afectadas.',
-    href: 'https://www.reconectavenezuela.com/',
-    grupo: 'servicios',
-    instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
-    keywords: ['internet', 'wifi', 'satelital'],
-  },
-  {
-    tag: 'Donar seguro',
-    title: 'Donar Seguro',
-    description:
-      'Antes de donar, verifica. Directorio curado de organizaciones confiables tras el terremoto, con guías prácticas para no caer en fraudes.',
-    href: 'https://donarseguro.com/',
-    grupo: 'directorios',
-    instagram: 'https://www.instagram.com/ea_fuenmayor/',
-    keywords: ['verificadas', 'fraude', 'directorio'],
-  },
-  {
-    tag: 'Guía completa',
-    title: 'Apoya Venezuela',
-    description:
-      'Directorio que recopila recursos verificados tras el terremoto: dónde donar, salud y telemedicina, apoyo psicológico, inspección de estructuras, búsqueda de personas, coordinación de ayuda, mascotas, envío de remesas y voluntariado. Incluye una guía para donar desde España con deducción fiscal.',
-    href: 'https://apoyavenezuela.org/',
-    grupo: 'directorios',
-    instagram: 'https://www.instagram.com/apoyavenezuela.app/',
-    keywords: ['directorio', 'remesas', 'voluntariado'],
-  },
-  {
-    tag: 'Directorio de enlaces',
-    title: 'SOS Guía',
-    description:
-      'Directorio que reúne cientos de enlaces tras el terremoto: búsqueda y reporte de personas, hospitales y redes de socorro, donaciones verificadas, sismos y réplicas en vivo, líneas de emergencia y ayuda desde España, Estados Unidos y Colombia. Incluye una guía de supervivencia ante sismos. SOSguia.com redirige a este portal.',
-    href: 'https://vzla.invertronico.com/',
-    grupo: 'directorios',
-    instagram: 'https://www.instagram.com/lnvertronico',
-    keywords: ['directorio', 'replicas', 'hospitales'],
-  },
-  {
-    tag: 'Centro de información',
-    title: 'VeneConnect',
-    description:
-      'Espacio creado por venezolanos para mostrar lo bueno del país —empresas, talento, recursos y oportunidades—. Tras el terremoto habilitó un centro de información verificada: las fundaciones que están respondiendo (con su proceso de verificación), los puntos de recolección dentro y fuera del país y una guía de prevención, todo en un solo lugar.',
-    href: 'https://www.veneconnect.com/',
-    grupo: 'directorios',
-    keywords: ['fundaciones', 'verificado', 'recoleccion'],
-  },
-  {
-    tag: 'Telemedicina',
-    title: 'LUZ en Venezuela — Salud',
-    description:
-      'Plataforma sin fines de lucro donde médicos y psiquiatras venezolanos en el exterior atienden gratis y por videollamada a personas en Venezuela tras el terremoto. Verifican las credenciales de cada profesional; el servicio es confidencial y no reemplaza las emergencias vitales.',
-    href: 'https://salud.luzenvenezuela.org/',
-    grupo: 'salud',
-    keywords: ['psiquiatra', 'exterior'],
-  },
-  {
-    tag: 'Mapa de datos',
-    title: 'VE360 — Venezuela 360',
-    description:
-      'Plataforma de datos geoespaciales que documenta las afectaciones del terremoto de junio de 2026 con mapas, StoryMaps y registros de campo —por ejemplo, los urbanismos de la OPPPE en Caraballeda—, para facilitar el acceso público a información georreferenciada de la emergencia.',
-    href: 'https://app.venezuela360.org/',
-    grupo: 'mapas',
-    instagram: 'https://www.instagram.com/ve360_/',
-    socials: ['https://x.com/VE360_', 'https://www.youtube.com/@ve3602'],
-    keywords: ['geoespacial', 'storymap', 'caraballeda'],
+    keywords: ['local', 'ofrecer ayuda'],
   },
 ] satisfies PortalRaw[]
 
 export const campanasDeDonacion = [
+  {
+    tag: 'Yummy',
+    title: 'Dona ahora',
+    description:
+      'Yummy es la superapp venezolana de transporte y delivery; en la emergencia se volvió la forma más fácil y confiable de donar desde cualquier parte del mundo con tarjeta internacional, cripto o Pago Móvil. Yummy y sus aliados igualan el 25% de cada donación y la convierten en acción directa en el terreno, desde conectividad para rescatistas y damnificados hasta ayuda en las zonas más afectadas. Liderada por su fundador y CEO, Vicente Zavarce.',
+    href: 'https://dona.yummyrides.com/',
+    grupo: 'destacado',
+    instagram: 'https://www.instagram.com/yummyridesvzla/',
+    socials: ['https://x.com/metavarce'],
+    keywords: ['cripto', 'tarjeta', 'yummy', 'zavarce'],
+  },
   {
     tag: 'GlobalGiving',
     title: 'Venezuela Earthquake Relief Fund',
@@ -572,7 +296,7 @@ export const campanasDeDonacion = [
     description:
       'I Love Venezuela Foundation (We Love Foundation Inc.) se unió a Global Empowerment Mission para llevar una respuesta a gran escala tras el terremoto: alimentos, agua potable, atención médica, kits de higiene, refugio temporal y apoyo a las familias más vulnerables.',
     href: 'https://www.gofundme.com/f/emergency-relief-for-venezuela-earthquake-victims',
-    grupo: 'fondos',
+    grupo: 'destacado',
     instagram: 'https://www.instagram.com/welove_foundation/',
     keywords: ['agua', 'higiene', 'refugio'],
   },
@@ -606,16 +330,6 @@ export const campanasDeDonacion = [
     instagram: 'https://www.instagram.com/sun.risas/',
     socials: ['https://www.sunrisas.org/'],
     keywords: ['florida', 'recursos', 'comunidades'],
-  },
-  {
-    tag: 'Fondo funerario',
-    title: 'PANA Fondo Funerario',
-    description:
-      'Iniciativa del sector asegurador venezolano para acompañar a las familias en el proceso fúnebre, para que ningún venezolano se quede sin una despedida digna. Aporta en bolívares o dólares vía PagoDirecto.',
-    href: 'https://dona.pagodirecto.com/en/donate/panafondofunerario',
-    grupo: 'vias',
-    instagram: 'https://www.instagram.com/panatech/',
-    keywords: ['funerario', 'aseguradoras', 'pagodirecto'],
   },
   {
     tag: 'VACC Foundation',
@@ -688,16 +402,6 @@ export const campanasDeDonacion = [
     keywords: ['banco', 'recuperacion', 'comunidades'],
   },
   {
-    tag: 'Gotas de Esperanza',
-    title: 'Llamado urgente por el terremoto',
-    description:
-      'Campaña de la fundación Gotas de Esperanza Venezuela, con un centro de acopio en Guanare, para llevar ayuda directa a las familias afectadas por el terremoto: agua potable, alimentos, kits de higiene, medicinas y primeros auxilios, y alojamiento temporal para quienes lo perdieron todo.',
-    href: 'https://www.gofundme.com/f/llamado-urgente-por-terremoto-para-familias-en-venezuela',
-    grupo: 'fondos',
-    instagram: 'https://www.instagram.com/gotasevzla',
-    keywords: ['agua', 'medicinas', 'guanare'],
-  },
-  {
     tag: 'Médicos Sin Fronteras',
     title: 'MSF — Dona para Venezuela',
     description:
@@ -713,7 +417,7 @@ export const campanasDeDonacion = [
     description:
       'La Venezuelan American Medical Association (VAMA), organización sin fines de lucro 501(c)(3) con sede en Florida, trabaja directamente con médicos y personal de ayuda en el terreno para atender a las víctimas del terremoto. Afirma destinar el 100% de las donaciones a labores de socorro y atención sanitaria; recauda por GoFundMe.',
     href: 'https://www.gofundme.com/f/help-vama',
-    grupo: 'salud',
+    grupo: 'destacado',
     instagram: 'https://www.instagram.com/vamainfo/',
     socials: ['https://vamainfo.com/'],
     keywords: ['medicos', 'florida', 'sanitaria'],
@@ -749,17 +453,6 @@ export const campanasDeDonacion = [
     keywords: ['ninez', 'texas', 'reunificacion'],
   },
   {
-    tag: 'Comida',
-    title: 'Cocinando por Venezuela',
-    description:
-      'Fundación solidaria nacida tras el terremoto que, desde su cocina en Cumbres de Curumo (Caracas), prepara más de 3.000 comidas diarias para las familias afectadas en La Guaira, San Bernardino, El Junquito y otras zonas. También entrega insumos de primera necesidad y material médico. Recauda por GoFundMe, con un muro de donantes público y transparente.',
-    href: 'https://www.gofundme.com/f/ayudanos-a-alimentar-a-mas-de-2000-personas-diarias',
-    grupo: 'comida',
-    instagram: 'https://www.instagram.com/cocinandoxvzla/',
-    socials: ['https://cocinandoporvenezuela.org/'],
-    keywords: ['comida', 'caracas', 'insumos'],
-  },
-  {
     tag: 'Mascotas',
     title: 'Mi Primer Rescate',
     description:
@@ -768,17 +461,6 @@ export const campanasDeDonacion = [
     grupo: 'mascotas',
     instagram: 'https://www.instagram.com/miprimerrescate/',
     keywords: ['perros', 'gatos', 'rescate animal'],
-  },
-  {
-    tag: 'Prótesis',
-    title: 'Fundación Juan Pablo Santos',
-    description:
-      'Fundación de Juan Pablo Santos que, junto a Ortoprotecnica, fabrica y entrega prótesis a personas —incluidos niños— que perdieron sus piernas en el terremoto, para devolverles la movilidad. Dona por PayPal.',
-    href: 'https://www.paypal.com/paypalme/fundacionjp2santos',
-    grupo: 'salud',
-    instagram: 'https://www.instagram.com/fundacionjuanpablo2santos/',
-    socials: ['https://www.instagram.com/juanpablo2santos/'],
-    keywords: ['protesis', 'movilidad', 'paypal'],
   },
   {
     tag: 'Comida',
@@ -827,6 +509,7 @@ export const campanasDeDonacion = [
       'World Central Kitchen (WCK), la organización del chef José Andrés, activó a su equipo de respuesta tras el terremoto y, junto a aliados de larga data en Venezuela, prepara y entrega comidas recién hechas a las familias afectadas. Organización 501(c)(3) con calificación de cuatro estrellas en Charity Navigator y sello Platinum de transparencia de Candid. Tu donación es deducible en EE. UU.',
     href: 'https://donate.wck.org/campaign/815521/donate',
     grupo: 'comida',
+    instagram: 'https://www.instagram.com/wckitchen/',
     keywords: ['jose andres', 'chef', 'cocina'],
   },
   {
@@ -909,6 +592,19 @@ export const campanasDeDonacion = [
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/accallesdeoro/',
     keywords: ['calle', 'zelle', 'medica'],
+  },
+  {
+    tag: 'Refugios',
+    title: 'Duchas para refugios de damnificados',
+    description:
+      'Iniciativa ciudadana e independiente de María José Barrios (@maribarriosb) en Caracas: junto a un pequeño equipo de voluntarios lleva insumos, higiene y sistemas de duchas y vestidores portátiles a los refugios de damnificados del terremoto. Documenta cada compra y entrega con transparencia total, con un reporte público en Google Sheet. Dona por GoFundMe desde el exterior o por Pago Móvil dentro de Venezuela.',
+    href: 'https://www.gofundme.com/f/duchas-para-refugios-de-damnificados-caracas-venezuela',
+    grupo: 'vias',
+    instagram: 'https://www.instagram.com/maribarriosb/',
+    socials: [
+      'https://maribarriosb.notion.site/Ayuda-Caracas-Venezuela-Terremoto-24J-Mar-a-Jos-Barrios-38e2f784bd7b815d821cff677c39b530',
+    ],
+    keywords: ['duchas', 'refugios', 'higiene'],
   },
 ] satisfies PortalRaw[]
 

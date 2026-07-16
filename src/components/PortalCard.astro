@@ -6,7 +6,7 @@ interface Props {
   description: string
   href: string
   tag: string
-  variant?: 'default' | 'alerta'
+  variant?: 'default' | 'alerta' | 'destacado'
   cta?: string
   ctaVisit?: string
   ctaAvoid?: string
@@ -41,7 +41,48 @@ const {
 const outboundHref = withUtm(href)
 const domain = new URL(href).hostname.replace(/^www\./, '')
 const isAlerta = variant === 'alerta'
+const isDestacado = variant === 'destacado'
 const ctaLabel = cta ?? (isAlerta ? ctaAvoid : ctaVisit)
+
+const styles = isAlerta
+  ? {
+      card: 'border-red-300 bg-red-50 hover:border-red-500 hover:shadow-lg',
+      tag: 'bg-red-600/15 text-red-700',
+      title: 'text-red-700',
+      titleOutline: 'focus-visible:outline-red-600',
+      desc: 'text-red-900/80',
+      cta: 'text-red-700',
+      socialBtn: 'border-slate-200 text-navy hover:border-navy hover:bg-navy hover:text-white',
+      primary: 'text-red-600 hover:text-red-700',
+      domain: 'text-red-500',
+      printBtn: 'border-slate-200 text-navy hover:border-navy hover:bg-navy hover:text-white',
+    }
+  : isDestacado
+    ? {
+        card: 'border-navy bg-navy hover:border-navy-700 hover:shadow-lg',
+        tag: 'bg-amarillo text-navy',
+        title: 'text-white',
+        titleOutline: 'focus-visible:outline-amarillo',
+        desc: 'text-slate-200',
+        cta: 'text-amarillo',
+        socialBtn: 'border-white/20 text-amarillo hover:border-amarillo hover:bg-white/10',
+        primary: 'text-amarillo hover:text-amarillo',
+        domain: 'text-slate-300',
+        printBtn: 'border-white/20 text-amarillo hover:border-amarillo hover:bg-white/10',
+      }
+    : {
+        card: 'border-slate-200 bg-white hover:border-navy hover:shadow-lg',
+        tag: 'bg-amarillo/30 text-navy',
+        title: 'text-navy',
+        titleOutline: 'focus-visible:outline-navy',
+        desc: 'text-slate-600',
+        cta: 'text-navy',
+        socialBtn: 'border-slate-200 text-navy hover:border-navy hover:bg-navy hover:text-white',
+        primary: 'text-navy hover:text-navy-700',
+        domain: 'text-slate-500',
+        printBtn:
+          'border-slate-200 text-navy hover:border-navy hover:bg-navy hover:text-white focus-visible:outline-navy',
+      }
 
 type SocialType = 'instagram' | 'x' | 'youtube' | 'website'
 const SOCIAL_LABEL: Record<SocialType, string> = {
@@ -83,38 +124,28 @@ const primarySocial = socials[0]
 
 <div
   role="listitem"
-  class={`group relative flex flex-col rounded-xl border p-6 transition focus-within:shadow-lg ${
-    isAlerta
-      ? 'border-red-300 bg-red-50 hover:border-red-500 hover:shadow-lg'
-      : 'border-slate-200 bg-white hover:border-navy hover:shadow-lg'
-  }`}
+  class={`group relative flex flex-col rounded-xl border p-6 transition focus-within:shadow-lg ${styles.card}`}
 >
   <span
-    class={`mb-3 inline-flex w-fit items-center rounded-full px-3 py-1 text-xs font-bold tracking-wide uppercase ${
-      isAlerta ? 'bg-red-600/15 text-red-700' : 'bg-amarillo/30 text-navy'
-    }`}
+    class={`mb-3 inline-flex w-fit items-center rounded-full px-3 py-1 text-xs font-bold tracking-wide uppercase ${styles.tag}`}
   >
     {tag}
   </span>
-  <h3 class={`text-lg font-black ${isAlerta ? 'text-red-700' : 'text-navy'}`}>
+  <h3 class={`text-lg font-black ${styles.title}`}>
     <a
       href={outboundHref}
       target="_blank"
       rel="noopener noreferrer"
-      class={`after:absolute after:inset-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${
-        isAlerta ? 'focus-visible:outline-red-600' : 'focus-visible:outline-navy'
-      }`}
+      class={`after:absolute after:inset-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${styles.titleOutline}`}
     >
       {title}
     </a>
   </h3>
-  <p class={`mt-2 flex-1 text-sm leading-6 ${isAlerta ? 'text-red-900/80' : 'text-slate-600'}`}>
+  <p class={`mt-2 flex-1 text-sm leading-6 ${styles.desc}`}>
     {description}
   </p>
   <span
-    class={`mt-4 inline-flex items-center gap-1 text-sm font-bold ${
-      isAlerta ? 'text-red-700' : 'text-navy'
-    }`}
+    class={`mt-4 inline-flex items-center gap-1 text-sm font-bold ${styles.cta}`}
   >
     {ctaLabel}
     <svg
@@ -140,7 +171,7 @@ const primarySocial = socials[0]
             rel="noopener noreferrer"
             aria-label={`${s.label}: ${s.handle}`}
             title={`${s.label} · ${s.handle}`}
-            class="inline-flex size-8 items-center justify-center rounded-lg border border-slate-200 text-navy transition hover:border-navy hover:bg-navy hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            class={`inline-flex size-8 items-center justify-center rounded-lg border transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${styles.socialBtn}`}
           >
             {s.type === 'x' ? (
               <svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -189,9 +220,7 @@ const primarySocial = socials[0]
         href={primarySocial.url}
         target="_blank"
         rel="noopener noreferrer"
-        class={`relative z-10 mt-3 inline-flex w-fit items-center gap-1.5 text-xs font-semibold transition hover:underline ${
-          isAlerta ? 'text-red-600 hover:text-red-700' : 'text-navy hover:text-navy-700'
-        }`}
+        class={`relative z-10 mt-3 inline-flex w-fit items-center gap-1.5 text-xs font-semibold transition hover:underline ${styles.primary}`}
       >
         {primarySocial.type === 'x' ? (
           <svg class="size-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -219,9 +248,7 @@ const primarySocial = socials[0]
   }
   <div class="mt-2 flex items-center justify-between gap-2">
     <span
-      class={`inline-flex min-w-0 items-center gap-1.5 text-xs font-medium ${
-        isAlerta ? 'text-red-500' : 'text-slate-500'
-      }`}
+      class={`inline-flex min-w-0 items-center gap-1.5 text-xs font-medium ${styles.domain}`}
     >
       <svg
         class="size-3.5 shrink-0"
@@ -246,7 +273,7 @@ const primarySocial = socials[0]
           rel="noopener noreferrer"
           aria-label={`${printLabel}: ${title}`}
           title={printLabel}
-          class="relative z-10 inline-flex size-8 shrink-0 items-center justify-center rounded-lg border border-slate-200 text-navy transition hover:border-navy hover:bg-navy hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+          class={`relative z-10 inline-flex size-8 shrink-0 items-center justify-center rounded-lg border transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ${styles.printBtn}`}
         >
           <svg
             class="size-4"

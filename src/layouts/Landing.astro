@@ -6,10 +6,9 @@ import {
   buildDirectory,
   getDonationPosterItems,
   type Locale,
-  type AccionRaw,
 } from '../data/directory'
 import { getUi, getMeta, localizedPath, aboutPath } from '../i18n/ui'
-import { withUtm, posterSlugs, posterPath } from '../lib/links'
+import { posterSlugs, posterPath } from '../lib/links'
 import '../styles/global.css'
 
 interface Props {
@@ -22,7 +21,7 @@ const meta = getMeta(locale)
 const content = getContent(locale)
 const directory = buildDirectory(locale)
 
-const { acciones, portales, campanasDeDonacion, advertencias, periodismoYVerificacion, comunicadores } =
+const { voluntariado, campanasDeDonacion, advertencias, periodismoYVerificacion, comunicadores } =
   content
 
 // Slugs de afiche por referencia de ítem, derivados del mismo orden que usa
@@ -31,58 +30,18 @@ const { acciones, portales, campanasDeDonacion, advertencias, periodismoYVerific
 const donationPosters = getDonationPosterItems(locale)
 const donationSlugs = posterSlugs(donationPosters.map((item) => item.title))
 const posterSlugByItem = new Map(donationPosters.map((item, i) => [item, donationSlugs[i]]))
-const donaPrintHref = posterPath(locale, donationSlugs[0])
 
-type SocialType = 'instagram' | 'x' | 'youtube' | 'website'
-
-function classifySocial(url: string): SocialType {
-  try {
-    const host = new URL(url).hostname.replace(/^www\./, '')
-    if (host === 'x.com' || host === 'twitter.com') return 'x'
-    if (host === 'instagram.com') return 'instagram'
-    if (host === 'youtube.com' || host === 'youtu.be') return 'youtube'
-  } catch {}
-  return 'website'
-}
-
-function socialHandle(url: string, type: SocialType): string {
-  try {
-    if (type === 'website') return new URL(url).hostname.replace(/^www\./, '')
-    const path = new URL(url).pathname.replace(/^\/+|\/+$/g, '')
-    return path.startsWith('@') ? path : `@${path}`
-  } catch {
-    return url
-  }
-}
-
-function accionSocials(accion: AccionRaw) {
-  return [accion.instagram, accion.x, accion.youtube, accion.website, ...(accion.socials ?? [])]
-    .filter((url): url is string => Boolean(url))
-    .map((url) => {
-      const type = classifySocial(url)
-      return { url, type, handle: socialHandle(url, type) }
-    })
-}
-
-const helpGroupOrder = [
-  'personas',
-  'mapas',
-  'acopio',
+const donateGroupOrder = [
+  'destacado',
+  'ninez',
+  'comida',
   'salud',
   'rescate',
+  'fe',
+  'fondos',
   'mascotas',
-  'servicios',
-  'directorios',
+  'vias',
 ]
-const portalesPorGrupo = helpGroupOrder
-  .map((grupo) => ({
-    grupo,
-    label: ui.helpGroups[grupo] ?? grupo,
-    items: portales.filter((p) => p.grupo === grupo),
-  }))
-  .filter((g) => g.items.length > 0)
-
-const donateGroupOrder = ['ninez', 'comida', 'salud', 'rescate', 'fe', 'fondos', 'mascotas', 'vias']
 const donacionesPorGrupo = donateGroupOrder
   .map((grupo) => ({
     grupo,
@@ -144,7 +103,7 @@ const jsonLd = {
   dateModified: new Date().toISOString().slice(0, 10),
   mainEntity: {
     '@type': 'ItemList',
-    itemListElement: [...acciones, ...portales, ...campanasDeDonacion, ...periodismoYVerificacion].map(
+    itemListElement: [...voluntariado, ...campanasDeDonacion, ...periodismoYVerificacion].map(
       (item, index) => ({
         '@type': 'ListItem',
         position: index + 1,
@@ -275,173 +234,7 @@ const jsonLd = {
           {ui.intro}
         </p>
 
-        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3" role="list">
-          {
-            acciones.map((accion, i) => (
-              <div
-                role="listitem"
-                class="group relative flex flex-col rounded-xl bg-navy p-6 text-white transition hover:bg-navy-700"
-              >
-                <span class="text-xl font-black">
-                  <a
-                    href={withUtm(accion.href)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="after:absolute after:inset-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
-                  >
-                    {accion.title}
-                  </a>
-                </span>
-                <span class="mt-2 flex-1 text-sm leading-6 text-slate-200">
-                  {accion.description}
-                </span>
-                {(accionSocials(accion).length > 0 || i === 0) && (
-                  <div class="relative z-10 mt-3 flex flex-wrap gap-2">
-                    {accionSocials(accion).map((s) => (
-                      <a
-                        href={s.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={s.handle}
-                        title={s.handle}
-                        class="inline-flex size-8 items-center justify-center rounded-lg border border-white/20 text-amarillo transition hover:border-amarillo hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
-                      >
-                        {s.type === 'x' ? (
-                          <svg
-                            class="size-4"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                            aria-hidden="true"
-                          >
-                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                          </svg>
-                        ) : s.type === 'youtube' ? (
-                          <svg
-                            class="size-4"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                            aria-hidden="true"
-                          >
-                            <path d="M23.5 6.2a3 3 0 0 0-2.11-2.13C19.53 3.55 12 3.55 12 3.55s-7.53 0-9.39.52A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.11 2.13c1.86.52 9.39.52 9.39.52s7.53 0 9.39-.52A3 3 0 0 0 23.5 17.8 31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.25 3.6z" />
-                          </svg>
-                        ) : s.type === 'website' ? (
-                          <svg
-                            class="size-4"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                          >
-                            <circle cx="12" cy="12" r="10" />
-                            <path d="M2 12h20" />
-                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                          </svg>
-                        ) : (
-                          <svg
-                            class="size-4"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="2"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                          >
-                            <rect x="2" y="2" width="20" height="20" rx="5" />
-                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                          </svg>
-                        )}
-                      </a>
-                    ))}
-                    {i === 0 && (
-                      <a
-                        href={donaPrintHref}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={`${ui.printButton}: ${accion.title}`}
-                        title={ui.printButton}
-                        class="inline-flex size-8 items-center justify-center rounded-lg border border-white/20 text-amarillo transition hover:border-amarillo hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amarillo"
-                      >
-                        <svg
-                          class="size-4"
-                          viewBox="0 0 24 24"
-                          fill="none"
-                          stroke="currentColor"
-                          stroke-width="2"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          aria-hidden="true"
-                        >
-                          <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
-                          <rect x="6" y="14" width="12" height="8" />
-                        </svg>
-                      </a>
-                    )}
-                  </div>
-                )}
-                <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-slate-300">
-                  <svg
-                    class="size-3.5"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    aria-hidden="true"
-                  >
-                    <rect x="3" y="11" width="18" height="11" rx="2" />
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                  </svg>
-                  {new URL(accion.href).hostname.replace(/^www\./, '')}
-                </span>
-              </div>
-            ))
-          }
-        </div>
-      </section>
-
-      <section id="plataformas" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
-        <h2 class="text-2xl font-black text-navy">{ui.helpHeading}</h2>
-        {
-          portalesPorGrupo.map((grupo) => (
-            <div class="mt-8 first:mt-6" data-group>
-              <h3 class="text-lg font-black text-navy/80">{grupo.label}</h3>
-              <div
-                class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
-                role="list"
-                data-collapsible
-                data-collapsed="true"
-              >
-                {grupo.items.map((portal) => (
-                  <PortalCard {...portal} {...cardLabels} />
-                ))}
-              </div>
-              {grupo.items.length > 3 && (
-                <button
-                  type="button"
-                  class="ver-mas mt-4 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
-                  aria-expanded="false"
-                  data-ver-mas={`${ui.showMoreLabel} (${grupo.items.length - 3})`}
-                  data-ocultar={ui.hide}
-                >
-                  {`${ui.showMoreLabel} (${grupo.items.length - 3})`}
-                </button>
-              )}
-            </div>
-          ))
-        }
-      </section>
-
-      <section id="donar" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
-        <h2 class="text-2xl font-black text-navy">{ui.donateHeading}</h2>
-        <p class="mt-2 text-sm leading-6 text-slate-600">
-          {ui.donateSubheading}
-        </p>
+        <h2 class="mt-10 text-2xl font-black text-navy">{ui.donateHeading}</h2>
         {
           donacionesPorGrupo.map((grupo) => (
             <div class="mt-8 first:mt-6" data-group>
@@ -456,6 +249,7 @@ const jsonLd = {
                   <PortalCard
                     {...portal}
                     {...cardLabels}
+                    variant={grupo.grupo === 'destacado' ? 'destacado' : 'default'}
                     printHref={posterPath(locale, posterSlugByItem.get(portal) ?? '')}
                     printLabel={ui.printButton}
                   />
@@ -474,6 +268,36 @@ const jsonLd = {
               )}
             </div>
           ))
+        }
+      </section>
+
+      <section id="voluntariado" class="mx-auto w-full max-w-5xl scroll-mt-24 px-4 py-8 sm:px-6">
+        <h2 class="text-2xl font-black text-navy">{ui.volunteerHeading}</h2>
+        <p class="mt-2 text-sm leading-6 text-slate-600">
+          {ui.volunteerSubheading}
+        </p>
+        <div
+          class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+          role="list"
+          data-collapsible
+          data-collapsed="true"
+        >
+          {voluntariado.map((item) => (
+            <PortalCard {...item} {...cardLabels} />
+          ))}
+        </div>
+        {
+          voluntariado.length > 3 && (
+            <button
+              type="button"
+              class="ver-mas mt-6 inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-navy transition hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy"
+              aria-expanded="false"
+              data-ver-mas={`${ui.showMoreLabel} (${voluntariado.length - 3})`}
+              data-ocultar={ui.hide}
+            >
+              {`${ui.showMoreLabel} (${voluntariado.length - 3})`}
+            </button>
+          )
         }
       </section>
 
@@ -612,14 +436,9 @@ const jsonLd = {
           >{ui.menuHome}</a
         >
         <a
-          href="#plataformas"
+          href="#voluntariado"
           class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-          >{ui.helpHeading}</a
-        >
-        <a
-          href="#donar"
-          class="block px-4 py-2.5 text-sm font-medium text-slate-600 transition hover:bg-slate-50 hover:text-navy focus-visible:bg-slate-50 focus-visible:text-navy focus-visible:outline-none"
-          >{ui.donateHeading}</a
+          >{ui.volunteerHeading}</a
         >
         <a
           href="#no-donar"

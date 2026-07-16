@@ -32,16 +32,15 @@ export interface UiStrings {
   emptyState: string
   showMoreLabel: string
   hide: string
-  helpHeading: string
+  volunteerHeading: string
+  volunteerSubheading: string
   donateHeading: string
-  donateSubheading: string
   avoidHeading: string
   avoidSubheading: string
   infoHeading: string
   infoSubheading: string
   pressHeading: string
   pressSubheading: string
-  helpGroups: Record<string, string>
   donateGroups: Record<string, string>
   ctaVisit: string
   ctaAvoid: string
@@ -125,10 +124,10 @@ const UI: Record<Locale, UiStrings> = {
     emptyState: 'No encontramos resultados. Prueba con otro término.',
     showMoreLabel: 'Ver más',
     hide: 'Ocultar',
-    helpHeading: 'Plataformas de ayuda',
+    volunteerHeading: 'Ayuda sin donar',
+    volunteerSubheading:
+      'No todo es dinero. Estés dentro o fuera de Venezuela, puedes ofrecer tu tiempo y tus conocimientos: regístrate como profesional voluntario o ayuda con la logística.',
     donateHeading: 'Elige una causa y dona',
-    donateSubheading:
-      'Organizaciones y campañas que también reciben donaciones para la emergencia.',
     avoidHeading: 'Dónde NO donar',
     avoidSubheading:
       'Organizaciones que perdieron su independencia. Te recomendamos evitarlas como canal de donación.',
@@ -138,17 +137,8 @@ const UI: Record<Locale, UiStrings> = {
     pressHeading: 'Quién lo está contando',
     pressSubheading:
       'Periodistas y comunicadores que informan sobre el terremoto y su contexto, muchas veces frente a la censura. Síguelos en sus redes y canales.',
-    helpGroups: {
-      personas: 'Buscar personas',
-      mapas: 'Mapas y reportes',
-      acopio: 'Acopio y logística',
-      salud: 'Salud y hospitales',
-      rescate: 'Rescate',
-      mascotas: 'Mascotas',
-      servicios: 'Denuncias y ayuda cercana',
-      directorios: 'Directorios verificados',
-    },
     donateGroups: {
+      destacado: 'Destacado',
       ninez: 'Niñez',
       comida: 'Comida',
       salud: 'Salud y medicinas',
@@ -175,8 +165,7 @@ const UI: Record<Locale, UiStrings> = {
     posterContext:
       'El terremoto del 24 de junio golpeó fuerte a Venezuela. Son muchas las familias afectadas y muchas las personas que quieren hacer algo para ayudar.',
     categoryLabels: {
-      Acción: 'Acción',
-      Ayuda: 'Ayuda',
+      Ayuda: 'Voluntariado',
       Donar: 'Donar',
       Info: 'Investigación',
       Evitar: 'Evitar',
@@ -214,10 +203,10 @@ const UI: Record<Locale, UiStrings> = {
     emptyState: 'No results found. Try another term.',
     showMoreLabel: 'Show more',
     hide: 'Hide',
-    helpHeading: 'Help platforms',
+    volunteerHeading: 'Help without donating',
+    volunteerSubheading:
+      'It is not all about money. Whether you are inside or outside Venezuela, you can offer your time and skills: sign up as a volunteer professional or help with logistics.',
     donateHeading: 'Choose a cause and donate',
-    donateSubheading:
-      'Organizations and campaigns that are also receiving donations for the emergency.',
     avoidHeading: 'Where NOT to donate',
     avoidSubheading:
       'Organizations that lost their independence. We recommend avoiding them as a donation channel.',
@@ -227,17 +216,8 @@ const UI: Record<Locale, UiStrings> = {
     pressHeading: 'Who is reporting it',
     pressSubheading:
       'Journalists and communicators reporting on the earthquake and its context, often in the face of censorship. Follow them on their networks and channels.',
-    helpGroups: {
-      personas: 'Find people',
-      mapas: 'Maps & reports',
-      acopio: 'Aid & logistics',
-      salud: 'Health & hospitals',
-      rescate: 'Rescue',
-      mascotas: 'Pets',
-      servicios: 'Reports & local help',
-      directorios: 'Verified directories',
-    },
     donateGroups: {
+      destacado: 'Featured',
       ninez: 'Children',
       comida: 'Food',
       salud: 'Health & medicine',
@@ -264,8 +244,7 @@ const UI: Record<Locale, UiStrings> = {
     posterContext:
       'The June 24 earthquake hit Venezuela hard. Many families were affected, and many people want to do something to help.',
     categoryLabels: {
-      Acción: 'Action',
-      Ayuda: 'Help',
+      Ayuda: 'Volunteer',
       Donar: 'Donate',
       Info: 'Research',
       Evitar: 'Avoid',
@@ -276,9 +255,9 @@ const UI: Record<Locale, UiStrings> = {
 
 const META: Record<Locale, MetaStrings> = {
   es: {
-    title: '¿Dónde ayudar a Venezuela? — Terremoto 2026: dónde donar, reportar y denunciar',
+    title: '¿Dónde ayudar a Venezuela? — Terremoto 2026: dónde donar y ser voluntario',
     description:
-      'Directorio que reúne las plataformas activas tras el terremoto de Venezuela (junio 2026): dónde donar, reportar daños, denunciar irregularidades, buscar personas y encontrar ayuda profesional.',
+      'Directorio para quien quiere ayudar tras el terremoto de Venezuela (junio 2026), desde dentro o fuera del país: dónde donar y cómo ofrecer tu tiempo como voluntario, con canales verificados.',
     siteName: '¿Dónde ayudar a Venezuela?',
     ogImageAlt: '¿Dónde ayudar a Venezuela? Directorio de ayuda tras el terremoto de 2026',
     aboutName: 'Terremoto de Venezuela 2026',
@@ -286,9 +265,9 @@ const META: Record<Locale, MetaStrings> = {
       'Terremoto ocurrido el 24 de junio de 2026 en Venezuela y la respuesta ciudadana para ayudar a las personas afectadas.',
   },
   en: {
-    title: 'Where to help Venezuela? — 2026 Earthquake: where to donate, report and denounce',
+    title: 'Where to help Venezuela? — 2026 Earthquake: where to donate and volunteer',
     description:
-      'A directory that gathers the active platforms after the Venezuela earthquake (June 2026): where to donate, report damage, denounce irregularities, search for people and find professional help.',
+      'A directory for anyone who wants to help after the Venezuela earthquake (June 2026), from inside or outside the country: where to donate and how to volunteer your time, with verified channels.',
     siteName: 'Where to help Venezuela?',
     ogImageAlt: 'Where to help Venezuela? Aid directory after the 2026 earthquake',
     aboutName: '2026 Venezuela earthquake',

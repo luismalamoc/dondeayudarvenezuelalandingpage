@@ -15,15 +15,14 @@ interface FeedStrings {
 const FEED: Record<Locale, FeedStrings> = {
   es: {
     categorias: [
-      { id: 'acciones', label: 'Acciones rápidas', avoid: false },
-      { id: 'ayuda', label: 'Plataformas de ayuda', avoid: false },
-      { id: 'donaciones', label: 'Otras formas de donar', avoid: false },
+      { id: 'voluntariado', label: 'Voluntariado', avoid: false },
+      { id: 'donaciones', label: 'Dónde donar', avoid: false },
       { id: 'evitar', label: 'Dónde NO donar', avoid: true },
       { id: 'investigacion', label: 'Periodismo de investigación', avoid: false },
       { id: 'prensa', label: 'Quién lo está contando', avoid: false },
     ],
     llmsIntro:
-      'Directorio de iniciativas verificadas tras el terremoto de Venezuela del 24 de junio de 2026: dónde donar, reportar daños, denunciar irregularidades, buscar personas y encontrar ayuda profesional. No recibimos ni gestionamos donaciones; cada enlace lleva al canal oficial de la organización.',
+      'Directorio de iniciativas verificadas tras el terremoto de Venezuela del 24 de junio de 2026, pensado para quien quiere ayudar desde dentro o fuera del país: dónde donar y cómo ofrecer tu tiempo como voluntario. No recibimos ni gestionamos donaciones; cada enlace lleva al canal oficial de la organización.',
     avoidNote: 'Organizaciones que recomendamos EVITAR como canal de donación.',
     siteLine: 'Sitio',
     jsonLine: 'Datos en JSON',
@@ -31,15 +30,14 @@ const FEED: Record<Locale, FeedStrings> = {
   },
   en: {
     categorias: [
-      { id: 'acciones', label: 'Quick actions', avoid: false },
-      { id: 'ayuda', label: 'Help platforms', avoid: false },
-      { id: 'donaciones', label: 'Other ways to donate', avoid: false },
+      { id: 'voluntariado', label: 'Volunteer', avoid: false },
+      { id: 'donaciones', label: 'Where to donate', avoid: false },
       { id: 'evitar', label: 'Where NOT to donate', avoid: true },
       { id: 'investigacion', label: 'Investigative journalism', avoid: false },
       { id: 'prensa', label: 'Who is reporting it', avoid: false },
     ],
     llmsIntro:
-      'Directory of verified initiatives after the Venezuela earthquake of June 24, 2026: where to donate, report damage, denounce irregularities, search for people and find professional help. We do not receive or manage donations; each link leads to the organization\u2019s official channel.',
+      'Directory of verified initiatives after the Venezuela earthquake of June 24, 2026, made for anyone who wants to help from inside or outside the country: where to donate and how to offer your time as a volunteer. We do not receive or manage donations; each link leads to the organization\u2019s official channel.',
     avoidNote: 'Organizations we recommend AVOIDING as a donation channel.',
     siteLine: 'Site',
     jsonLine: 'JSON data',
@@ -58,8 +56,7 @@ function domainFromHref(href: string): string {
 function categoryGroups(locale: Locale) {
   const content = getContent(locale)
   const items = [
-    content.acciones,
-    content.portales,
+    content.voluntariado,
     content.campanasDeDonacion,
     content.advertencias,
     content.periodismoYVerificacion,

@@ -34,7 +34,7 @@ export interface PeriodistaRaw extends PortalRaw {
   website?: string
 }
 
-export type Categoria = 'Acción' | 'Ayuda' | 'Donar' | 'Info' | 'Evitar' | 'Prensa'
+export type Categoria = 'Ayuda' | 'Donar' | 'Info' | 'Evitar' | 'Prensa'
 
 export interface DirectoryItem {
   title: string
@@ -50,8 +50,7 @@ export interface DirectoryItem {
 }
 
 export interface LocaleContent {
-  acciones: readonly AccionRaw[]
-  portales: readonly PortalRaw[]
+  voluntariado: readonly PortalRaw[]
   campanasDeDonacion: readonly PortalRaw[]
   advertencias: readonly PortalRaw[]
   periodismoYVerificacion: readonly PeriodistaRaw[]
@@ -66,8 +65,7 @@ const CONTENT: Record<Locale, LocaleContent> = {
 // Garantiza que ambos idiomas describan las mismas organizaciones en el mismo orden.
 // Los href y handles son datos anti-fraude compartidos: si se desincronizan, el build falla.
 const ARRAY_KEYS = [
-  'acciones',
-  'portales',
+  'voluntariado',
   'campanasDeDonacion',
   'advertencias',
   'periodismoYVerificacion',
@@ -97,24 +95,11 @@ export function getContent(locale: Locale): LocaleContent {
 }
 
 /**
- * Campañas de donación con afiche imprimible, en orden estable: la acción
- * principal "Dona ahora" (Yummy) seguida de "Otras formas de donar".
+ * Campañas de donación con afiche imprimible, en orden estable (Yummy primero).
  * Fuente única para las páginas póster y sus enlaces desde las tarjetas.
  */
 export function getDonationPosterItems(locale: Locale): PortalRaw[] {
-  const { acciones, campanasDeDonacion } = CONTENT[locale]
-  const dona = acciones[0]
-  const donaPoster: PortalRaw = {
-    tag: 'Yummy',
-    title: dona.title,
-    description: dona.description,
-    href: dona.href,
-    instagram: dona.instagram,
-    socials: [dona.x, dona.youtube, dona.website, ...(dona.socials ?? [])].filter(
-      (url): url is string => Boolean(url),
-    ),
-  }
-  return [donaPoster, ...campanasDeDonacion]
+  return [...CONTENT[locale].campanasDeDonacion]
 }
 
 function domainFromHref(href: string): string {
@@ -170,8 +155,7 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
   )
 
   const groups: Array<{ categoria: Categoria; items: readonly (AccionRaw | PortalRaw)[] }> = [
-    { categoria: 'Acción', items: content.acciones },
-    { categoria: 'Ayuda', items: content.portales },
+    { categoria: 'Ayuda', items: content.voluntariado },
     { categoria: 'Donar', items: content.campanasDeDonacion },
     { categoria: 'Evitar', items: content.advertencias },
     { categoria: 'Info', items: content.periodismoYVerificacion },

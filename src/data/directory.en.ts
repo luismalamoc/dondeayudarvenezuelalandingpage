@@ -1,371 +1,95 @@
-import type { AccionRaw, PortalRaw, PeriodistaRaw } from './directory'
+import type { PortalRaw, PeriodistaRaw } from './directory'
 
-export const acciones = [
+export const voluntariado = [
   {
-    title: 'Donate now',
-    description:
-      "Yummy is Venezuela's super-app for rides and delivery; in the emergency it became the easiest, most reliable way to donate from anywhere in the world with an international card, crypto or Pago Móvil. Yummy and its partners match 25% of every donation and turn it into direct action on the ground, from connectivity for rescuers and survivors to aid in the hardest-hit areas. Led by its founder and CEO, Vicente Zavarce.",
-    href: 'https://dona.yummyrides.com/',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    x: 'https://x.com/metavarce',
-    keywords: ['crypto', 'card', 'yummy', 'zavarce'],
-  },
-  {
-    title: 'Report damage',
-    description:
-      'Report your building with its address and photos, and a volunteer civil engineer or architect assesses its habitability (ATC-20 and EMS-98) and emails you a report. Free and no registration. An initiative by Hacha y Machete.',
-    href: 'https://www.sismoayudave.com/',
-    socials: [
-      'https://www.instagram.com/hacha.machete/',
-      'https://www.instagram.com/adrireyes.bim/',
-    ],
-    keywords: ['buildings', 'structures', 'engineer', 'habitability'],
-  },
-  {
+    tag: 'Professionals',
     title: 'Efecto Red',
     description:
-      'Connect for free via WhatsApp with volunteer professionals: mental health, doctors, engineers, temporary housing and support for children, inside and outside Venezuela.',
+      'Join as a volunteer professional —mental health, medicine, engineering, law, education, housing and more— and help families affected by the earthquake via WhatsApp, inside and outside Venezuela. More than 1,200 professionals are already registered.',
     href: 'https://efecto-red.com/',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['volunteers', 'doctors', 'psychologist'],
-  },
-] satisfies AccionRaw[]
-
-export const portales = [
-  {
-    tag: 'People',
-    title: 'Red de Emergencia',
-    description:
-      'Search for missing people, found children, hospitals and volunteers. Includes a quick guide for the community.',
-    href: 'https://redayudavenezuela.com/',
-    grupo: 'personas',
-    keywords: ['hospitals', 'volunteers', 'quake'],
+    keywords: ['doctors', 'psychologist', 'engineers'],
   },
   {
-    tag: 'Missing',
-    title: 'Desaparecidos Terremoto Venezuela',
-    description:
-      'Citizen platform to search for people missing after the earthquake. Report someone with their name and last location, or use facial recognition to confirm a person is safe. It does not handle money or donations.',
-    href: 'https://desaparecidosterremotovenezuela.com/',
-    grupo: 'personas',
-    instagram: 'https://www.instagram.com/terremotovenezuelaredes/',
-    keywords: ['people', 'facial recognition', 'quake'],
-  },
-  {
-    tag: 'Missing',
-    title: 'Venezuela Te Busca',
-    description:
-      'Citizen-run, volunteer, nonprofit registry to locate people missing after the earthquake. It gathers thousands of reports of people to locate and already located, cross-checking information from dozens of sources and hospitals. It does not sell or share your data.',
-    href: 'https://venezuelatebusca.com/',
-    grupo: 'personas',
-    keywords: ['people', 'locate', 'hospitals'],
-  },
-  {
-    tag: 'Citizen map',
-    title: 'terremotoVE',
-    description:
-      'Acceso Libre collaborative map documenting collapsed buildings and missing people after the earthquake to coordinate families, rescuers and response agencies. Anyone can report in minutes without creating an account; it includes emergency numbers and a resource directory. It publishes names and ID numbers only when indispensable and explains in its data policy how it protects that information.',
-    href: 'https://terremotove.com/',
-    grupo: 'mapas',
-    instagram: 'https://x.com/AccesoLibreRed',
-    keywords: ['map', 'buildings', 'acceso libre'],
-  },
-  {
-    tag: 'Emergency map',
-    title: 'Unidos Venezuela',
-    description:
-      'Live map gathering emergency reports after the earthquake from multiple sources: filter by type and state, contribute data and browse the resource directory. It offers a public API and explains how it works.',
-    href: 'https://unidosvenezuela.io/',
-    grupo: 'mapas',
-    keywords: ['map', 'reports', 'api'],
-  },
-  {
-    tag: 'Aid map',
-    title: 'Hazlo Hoy — Venezuela Ayuda',
-    description:
-      'Community platform with a live emergency map: search for or report missing people, let others know you are safe, report damaged buildings, ask for help or offer your support, and find collection centers. An independent citizen initiative.',
-    href: 'https://terremoto.hazlohoy.org/',
-    grupo: 'mapas',
-    instagram: 'https://www.instagram.com/terremoto.hazlohoy/',
-    keywords: ['map', 'buildings', 'missing'],
-  },
-  {
-    tag: 'Unified search',
-    title: 'Data Proven — Deep Search',
-    description:
-      'Unified search that queries several citizen apps for missing and found people after the earthquake at once, standardizing duplicate or contradictory reports. It also gathers buildings and cases. A citizen effort that connects initiatives without replacing them; every case must be confirmed in the field.',
-    href: 'https://venezuela.dataproven.org/',
-    grupo: 'personas',
-    keywords: ['missing', 'deep search', 'apps'],
-  },
-  {
-    tag: 'People',
-    title: 'Venezuela Reporta',
-    description:
-      'Community-run, free and non-profit registry that consolidates tens of thousands of reports of missing, found and hospitalized people after the earthquake, cross-checking multiple sources and removing duplicates. Search by name, ID or area in a single search box. An independent civic initiative with no political affiliation or funding; entries are submitted by the community and unverified.',
-    href: 'https://venezuelareporta.org/',
-    grupo: 'personas',
-    keywords: ['missing', 'hospitals', 'quake'],
-  },
-  {
-    tag: 'Collection centers',
-    title: 'Te Ayudo Venezuela',
-    description:
-      'Social app that gathers hundreds of collection centers inside and outside Venezuela and shows in real time what supplies each one needs. Search by area, view the map, contact them directly and access resources for missing persons and emergencies. A humanitarian initiative that does not manage the supplies.',
-    href: 'https://teayudovenezuela.org/',
-    grupo: 'acopio',
-    instagram: 'https://www.instagram.com/sisnova.io/',
-    keywords: ['supplies', 'map'],
-  },
-  {
-    tag: 'Collection centers',
-    title: 'Ayuda por Venezuela',
-    description:
-      'Citizen-run, non-profit information platform that centralizes hundreds of active collection centers after the earthquake —inside and outside Venezuela— and communities that need help. Filter by state, country and supply, find the nearest point to drop off donations or volunteer, and register new points. Information is contributed by the community and verified by the volunteer team.',
-    href: 'https://ayudaparavenezuela.com/',
-    grupo: 'acopio',
-    keywords: ['supplies', 'volunteers', 'map'],
-  },
-  {
-    tag: 'In-kind donation',
-    title: 'Donamos Venezuela',
-    description:
-      'Connects donated goods, people who can transport them and centers that receive them. Post what you have or a need, offer a transport route and coordinate delivery; every donation is reviewed and validated. It does not handle money or process payments.',
-    href: 'https://www.donamosvenezuela.com/',
-    grupo: 'acopio',
-    instagram: 'https://www.instagram.com/donamosvenezuela/',
-    keywords: ['transport', 'supplies', 'logistics'],
-  },
-  {
-    tag: 'Hand to hand',
-    title: 'Da una Mano',
-    description:
-      'Platform that coordinates humanitarian aid in Venezuela after the earthquake: it connects those in need with those who can give and avoids waste. Post a request or browse existing ones filtering by municipality, category and status; offer your help and coordinate delivery via WhatsApp. It does not handle money or supplies.',
-    href: 'https://daunamano.com/',
-    grupo: 'acopio',
-    instagram: 'https://www.instagram.com/daunamano.ve/',
-    keywords: ['requests', 'supplies', 'whatsapp'],
-  },
-  {
-    tag: 'Coordination',
-    title: 'Ayuda en Camino',
-    description:
-      'Platform where collection centers, shelters and NGOs post their needs in real time. Filter by area or supply type, commit to delivering what you can, and drop it off at the exact address.',
-    href: 'https://ayudaencamino.com/',
-    grupo: 'acopio',
-    keywords: ['collection', 'shelters', 'supplies'],
-  },
-  {
-    tag: 'Supplies',
-    title: 'De Mano en Mano',
-    description:
-      'Nonprofit humanitarian tool that shows in real time the supplies needed by verified hospitals, shelters and communities after the earthquake. It is read-only: check what is needed at each point and, if you can, take it there directly.',
-    href: 'https://www.demanoenmanove.org/',
-    grupo: 'acopio',
-    keywords: ['hospitals', 'shelters', 'supplies'],
-  },
-  {
-    tag: 'Centers & shelters',
-    title: 'AcopioVE',
-    description:
-      'Collaborative map with more than 600 collection centers and temporary shelters after the earthquake. Find the nearest point, register a new center or offer "solidarity shelter" to host displaced families. It also shows the seismic intensity felt by area.',
-    href: 'https://acopiove.org/',
-    grupo: 'acopio',
-    keywords: ['shelters', 'housing', 'map'],
-  },
-  {
-    tag: 'Shelters',
-    title: 'Refugios Venezuela',
-    description:
-      'Directory of temporary shelters after the earthquake: find the nearest one, check its needs and register new spaces to host families who lost their homes.',
-    href: 'https://refugiosvenezuela.com/',
-    grupo: 'acopio',
-    keywords: ['shelters', 'displaced', 'housing'],
-  },
-  {
-    tag: 'Mental health',
-    title: 'Psicólogos Sin Fronteras Venezuela',
-    description:
-      'PSF Venezuela offers free psychosocial support to people and communities affected by the earthquake: crisis intervention, grief support and psychological first aid, also for Venezuelans abroad.',
-    href: 'https://psfvenezuela.wordpress.com/',
-    grupo: 'salud',
-    instagram: 'https://www.instagram.com/psfvenezuela/',
-    keywords: ['grief', 'therapy', 'counseling'],
-  },
-  {
-    tag: 'Telemedicine',
-    title: 'SOS UCV — Faculty of Medicine',
-    description:
-      'Initiative by the Faculty of Medicine of the Central University of Venezuela (UCV) with hundreds of volunteer doctors providing online care to citizens across Venezuela after the earthquake. Primary-care consultations and medical guidance (mild symptoms, medication doses, minor injuries); it does not handle life-threatening emergencies. Powered by the UMIA platform.',
-    href: 'https://sosucv.umiasalud.com/',
-    grupo: 'salud',
-    keywords: ['doctors', 'consultations', 'ucv'],
-  },
-  {
-    tag: 'Telemedicine',
+    tag: 'Doctors',
     title: 'Reservadoc',
     description:
-      'Emergency medical response with thousands of volunteer professionals —doctors, psychologists, therapists and social workers, inside and outside Venezuela— who provide free video-call care after the earthquake. Connect with the first available professional without installing anything and get a digital prescription if you need one. For non-urgent consultations; it does not replace 171 or life-threatening emergencies.',
+      'If you are a doctor, psychologist or health professional, join as a volunteer and see patients for free by video call. Thousands of professionals have already signed up to guide those in need after the earthquake.',
     href: 'https://sos.reservadoc.com/',
-    grupo: 'salud',
-    keywords: ['doctors', 'psychologist', 'video call'],
+    keywords: ['telemedicine', 'video call'],
   },
   {
-    tag: 'Hospitals',
-    title: 'S.O.S. Hospitales Venezuela',
+    tag: 'Doctors',
+    title: 'SOS UCV — Faculty of Medicine',
     description:
-      'Emergency hospital information network after the earthquake. It shows a ranking, updated every hour, of the supplies most needed by hospitals and connects with organizations supporting the humanitarian response. Public information is read-only; the data is updated by collaborators with a code.',
-    href: 'https://soshospitalesvzla.org/venezuela-solidaria',
-    grupo: 'salud',
-    keywords: ['supplies', 'ranking', 'medicine'],
+      'Initiative by the UCV Faculty of Medicine: register as a volunteer doctor and provide online primary-care consultations and medical guidance to people across Venezuela after the earthquake.',
+    href: 'https://sosucv.umiasalud.com/',
+    keywords: ['ucv', 'doctors'],
   },
   {
-    tag: 'Hospitals',
-    title: 'Hospitales en Venezuela',
+    tag: 'Doctors',
+    title: 'LUZ en Venezuela — Health',
     description:
-      'Platform centralizing the status and needs of hospitals after the earthquake: which supplies and medicine each center requires, to direct aid where it is most needed.',
-    href: 'https://hospitalesenvenezuela.com/',
-    grupo: 'salud',
-    keywords: ['supplies', 'medicine', 'health centers'],
+      'Asomevenar platform for Venezuelan doctors and psychiatrists abroad: sign up and treat people in Venezuela for free by video call after the earthquake. Each professional’s credentials are verified.',
+    href: 'https://salud.luzenvenezuela.org/',
+    keywords: ['psychiatrist', 'abroad'],
   },
   {
-    tag: 'Rescue',
-    title: 'Venezuela Rescate',
+    tag: 'Psychologists',
+    title: 'Psicólogos Sin Fronteras Venezuela',
     description:
-      'A citizen network by Bomberos USB to report, coordinate and assist in emergencies after the earthquake: report emergency zones (collapses, injured or trapped people), register or search for missing and found people, and check the consolidated list of hospitalized patients by hospital, status or need for help.',
-    href: 'https://venezuelarescate.com/',
-    grupo: 'rescate',
-    instagram: 'https://www.instagram.com/bomberosusb/',
-    keywords: ['firefighters', 'trapped', 'hospitals'],
+      'PSF Venezuela brings on volunteer psychologists to provide free psychosocial support to people affected by the earthquake: crisis intervention, grief support and psychological first aid. Sign up to help.',
+    href: 'https://psfvenezuela.wordpress.com/',
+    instagram: 'https://www.instagram.com/psfvenezuela/',
+    keywords: ['grief', 'psychosocial'],
   },
   {
-    tag: 'Front line',
-    title: 'Yummy Héroes',
+    tag: 'Offer help',
+    title: 'Da una Mano',
     description:
-      'Free rides for those on the front line: doctors, firefighters, police, rescuers, Civil Protection, journalists and more, with an automatic discount of up to $10.',
-    href: 'https://heroes.yummyrides.com/',
-    grupo: 'rescate',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['rides', 'rescuers', 'firefighters'],
+      'Offer your help to those who need it: post what you can contribute or browse requests by municipality, category and status, and coordinate delivery via WhatsApp. It does not handle money or supplies.',
+    href: 'https://daunamano.com/',
+    instagram: 'https://www.instagram.com/daunamano.ve/',
+    keywords: ['requests', 'whatsapp'],
   },
   {
-    tag: 'SOS',
-    title: 'Yummy SOS',
+    tag: 'Collection',
+    title: 'Ayuda por Venezuela',
     description:
-      'Yummy platform to report damaged structures and emergencies after the earthquake: upload photos and location to speed up rescues and coordinate the response.',
-    href: 'https://sos.yummyrides.com/',
-    grupo: 'rescate',
-    instagram: 'https://www.instagram.com/yummyridesvzla/',
-    keywords: ['buildings', 'structures', 'rescue'],
+      'Sign up as a volunteer or drop off supplies: a nonprofit citizen platform that centralizes hundreds of active collection centers, inside and outside Venezuela. Filter by state, country and item and find the nearest point.',
+    href: 'https://ayudaparavenezuela.com/',
+    keywords: ['supplies', 'volunteers'],
   },
   {
-    tag: 'Pets',
-    title: 'HuellaScan — S.O.S. Terremoto',
+    tag: 'Offer help',
+    title: 'Donamos Venezuela',
     description:
-      'Emergency network to report and search for pets lost or in shelters after the earthquake. Post a photo, area and contact, browse the case gallery and the "missing" map. From the HuellaScan QR digital-profile service.',
-    href: 'https://www.huellascan.com/terremoto',
-    grupo: 'mascotas',
-    instagram: 'https://instagram.com/huella_scan',
-    keywords: ['dogs', 'cats', 'vets'],
-  },
-  {
-    tag: 'Pets',
-    title: 'Mi Gente Ve — Patitas a Salvo',
-    description:
-      'Community network to reunite pets that are lost, found or in need of medical care after the earthquake. Search by area on the map, report cases and access a directory of 24-hour veterinary clinics and animal rescue foundations.',
-    href: 'https://migenteve.com/',
-    grupo: 'mascotas',
-    keywords: ['dogs', 'cats', 'vets'],
-  },
-  {
-    tag: 'Reports',
-    title: 'Denuncia Venezuela',
-    description:
-      'Independent, nonprofit citizen platform to document and share reports during the emergency: robbery of victims, diversion and blocking of humanitarian aid, and abuses of power. It moderates testimonies and makes them public for review.',
-    href: 'https://denunciavenezuela.com/',
-    grupo: 'servicios',
-    keywords: ['humanitarian aid', 'abuse', 'corruption'],
+      'Donate physical aid, no money: post the goods you can contribute, offer a transport route and coordinate delivery with the centers that receive them. Every donation is reviewed and validated; it does not process payments.',
+    href: 'https://www.donamosvenezuela.com/',
+    instagram: 'https://www.instagram.com/donamosvenezuela/',
+    keywords: ['transport', 'logistics'],
   },
   {
     tag: 'Near you',
     title: 'VZLA Ayuda',
-    description: 'Request or offer help near you, with no accounts and instantly.',
+    description:
+      'Offer or find help near you, with no accounts and instantly. Post what you can contribute and connect with those who need it in your area.',
     href: 'https://vzlayuda.com/',
-    grupo: 'servicios',
-    keywords: ['request help', 'offer help', 'local'],
-  },
-  {
-    tag: 'Connectivity',
-    title: 'Reconecta Venezuela',
-    description:
-      'When connectivity goes down, coordinating rescues becomes nearly impossible. Reconecta Venezuela maps free satellite-internet points and emergency phone numbers to keep affected communities connected.',
-    href: 'https://www.reconectavenezuela.com/',
-    grupo: 'servicios',
-    instagram: 'https://www.instagram.com/reconectavenezuela.wifi/',
-    keywords: ['internet', 'wifi', 'satellite'],
-  },
-  {
-    tag: 'Donate safely',
-    title: 'Donar Seguro',
-    description:
-      'Before you donate, verify. A curated directory of trustworthy organizations after the earthquake, with practical guides to avoid scams.',
-    href: 'https://donarseguro.com/',
-    grupo: 'directorios',
-    instagram: 'https://www.instagram.com/ea_fuenmayor/',
-    keywords: ['verified', 'fraud', 'directory'],
-  },
-  {
-    tag: 'Full guide',
-    title: 'Apoya Venezuela',
-    description:
-      'Directory compiling verified resources after the earthquake: where to donate, health and telemedicine, psychological support, structural inspection, search for people, aid coordination, pets, remittances and volunteering. Includes a guide to donate from Spain with tax deduction.',
-    href: 'https://apoyavenezuela.org/',
-    grupo: 'directorios',
-    instagram: 'https://www.instagram.com/apoyavenezuela.app/',
-    keywords: ['directory', 'remittances', 'volunteering'],
-  },
-  {
-    tag: 'Link directory',
-    title: 'SOS Guía',
-    description:
-      'Directory gathering hundreds of links after the earthquake: search and reporting of people, hospitals and relief networks, verified donations, live earthquakes and aftershocks, emergency lines and aid from Spain, the United States and Colombia. It includes an earthquake survival guide. SOSguia.com redirects to this portal.',
-    href: 'https://vzla.invertronico.com/',
-    grupo: 'directorios',
-    instagram: 'https://www.instagram.com/lnvertronico',
-    keywords: ['directory', 'aftershocks', 'hospitals'],
-  },
-  {
-    tag: 'Information hub',
-    title: 'VeneConnect',
-    description:
-      'A space created by Venezuelans to showcase the good of the country —companies, talent, resources and opportunities—. After the earthquake it opened a verified information hub: the foundations that are responding (with their verification process), collection points inside and outside the country and a prevention guide, all in one place.',
-    href: 'https://www.veneconnect.com/',
-    grupo: 'directorios',
-    keywords: ['foundations', 'verified', 'collection'],
-  },
-  {
-    tag: 'Telemedicine',
-    title: 'LUZ en Venezuela — Health',
-    description:
-      'Non-profit platform where Venezuelan doctors and psychiatrists abroad provide free video-call consultations to people in Venezuela after the earthquake. They verify each professional’s credentials; the service is confidential and does not replace life-threatening emergencies.',
-    href: 'https://salud.luzenvenezuela.org/',
-    grupo: 'salud',
-    keywords: ['psychiatrist', 'abroad'],
-  },
-  {
-    tag: 'Data map',
-    title: 'VE360 — Venezuela 360',
-    description:
-      'Geospatial data platform documenting the June 2026 earthquake damage with maps, StoryMaps and field records —for example the OPPPE housing developments in Caraballeda—, to make georeferenced information about the emergency publicly accessible.',
-    href: 'https://app.venezuela360.org/',
-    grupo: 'mapas',
-    instagram: 'https://www.instagram.com/ve360_/',
-    socials: ['https://x.com/VE360_', 'https://www.youtube.com/@ve3602'],
-    keywords: ['geospatial', 'storymap', 'caraballeda'],
+    keywords: ['local', 'offer help'],
   },
 ] satisfies PortalRaw[]
 
 export const campanasDeDonacion = [
+  {
+    tag: 'Yummy',
+    title: 'Donate now',
+    description:
+      "Yummy is Venezuela's super-app for rides and delivery; in the emergency it became the easiest, most reliable way to donate from anywhere in the world with an international card, crypto or Pago Móvil. Yummy and its partners match 25% of every donation and turn it into direct action on the ground, from connectivity for rescuers and survivors to aid in the hardest-hit areas. Led by its founder and CEO, Vicente Zavarce.",
+    href: 'https://dona.yummyrides.com/',
+    grupo: 'destacado',
+    instagram: 'https://www.instagram.com/yummyridesvzla/',
+    socials: ['https://x.com/metavarce'],
+    keywords: ['crypto', 'card', 'yummy', 'zavarce'],
+  },
   {
     tag: 'GlobalGiving',
     title: 'Venezuela Earthquake Relief Fund',
@@ -569,7 +293,7 @@ export const campanasDeDonacion = [
     description:
       'I Love Venezuela Foundation (We Love Foundation Inc.) teamed up with Global Empowerment Mission to bring a large-scale response after the earthquake: food, clean water, medical care, hygiene kits, temporary shelter and support for the most vulnerable families.',
     href: 'https://www.gofundme.com/f/emergency-relief-for-venezuela-earthquake-victims',
-    grupo: 'fondos',
+    grupo: 'destacado',
     instagram: 'https://www.instagram.com/welove_foundation/',
     keywords: ['water', 'hygiene', 'shelter'],
   },
@@ -603,16 +327,6 @@ export const campanasDeDonacion = [
     instagram: 'https://www.instagram.com/sun.risas/',
     socials: ['https://www.sunrisas.org/'],
     keywords: ['florida', 'resources', 'communities'],
-  },
-  {
-    tag: 'Funeral fund',
-    title: 'PANA Fondo Funerario',
-    description:
-      'Initiative by the Venezuelan insurance sector to support families through the funeral process, so that no Venezuelan is left without a dignified farewell. Contribute in bolívares or dollars via PagoDirecto.',
-    href: 'https://dona.pagodirecto.com/en/donate/panafondofunerario',
-    grupo: 'vias',
-    instagram: 'https://www.instagram.com/panatech/',
-    keywords: ['funeral', 'insurance', 'pagodirecto'],
   },
   {
     tag: 'VACC Foundation',
@@ -685,16 +399,6 @@ export const campanasDeDonacion = [
     keywords: ['bank', 'recovery', 'communities'],
   },
   {
-    tag: 'Gotas de Esperanza',
-    title: 'Urgent earthquake appeal',
-    description:
-      'Campaign by the Gotas de Esperanza Venezuela foundation, with a collection center in Guanare, to bring direct aid to families affected by the earthquake: clean water, food, hygiene kits, medicine and first aid, and temporary housing for those who lost everything.',
-    href: 'https://www.gofundme.com/f/llamado-urgente-por-terremoto-para-familias-en-venezuela',
-    grupo: 'fondos',
-    instagram: 'https://www.instagram.com/gotasevzla',
-    keywords: ['water', 'medicine', 'guanare'],
-  },
-  {
     tag: 'Doctors Without Borders',
     title: 'MSF — Donate for Venezuela',
     description:
@@ -710,7 +414,7 @@ export const campanasDeDonacion = [
     description:
       'The Venezuelan American Medical Association (VAMA), a Florida-based 501(c)(3) nonprofit, works directly with doctors and relief workers on the ground to treat earthquake victims. It states that 100% of donations go to relief and healthcare efforts; it raises funds via GoFundMe.',
     href: 'https://www.gofundme.com/f/help-vama',
-    grupo: 'salud',
+    grupo: 'destacado',
     instagram: 'https://www.instagram.com/vamainfo/',
     socials: ['https://vamainfo.com/'],
     keywords: ['doctors', 'florida', 'healthcare'],
@@ -746,17 +450,6 @@ export const campanasDeDonacion = [
     keywords: ['children', 'texas', 'reunification'],
   },
   {
-    tag: 'Food',
-    title: 'Cocinando por Venezuela',
-    description:
-      'A grassroots foundation born after the earthquake that, from its kitchen in Cumbres de Curumo (Caracas), prepares more than 3,000 meals a day for affected families in La Guaira, San Bernardino, El Junquito and other areas. It also delivers essential supplies and medical materials. It fundraises via GoFundMe, with a public, transparent donor wall.',
-    href: 'https://www.gofundme.com/f/ayudanos-a-alimentar-a-mas-de-2000-personas-diarias',
-    grupo: 'comida',
-    instagram: 'https://www.instagram.com/cocinandoxvzla/',
-    socials: ['https://cocinandoporvenezuela.org/'],
-    keywords: ['food', 'caracas', 'supplies'],
-  },
-  {
     tag: 'Pets',
     title: 'Mi Primer Rescate',
     description:
@@ -765,17 +458,6 @@ export const campanasDeDonacion = [
     grupo: 'mascotas',
     instagram: 'https://www.instagram.com/miprimerrescate/',
     keywords: ['dogs', 'cats', 'animal rescue'],
-  },
-  {
-    tag: 'Prosthetics',
-    title: 'Fundación Juan Pablo Santos',
-    description:
-      'Juan Pablo Santos’ foundation, together with Ortoprotecnica, builds and delivers prosthetics to people —including children— who lost their legs in the earthquake, to restore their mobility. Donate via PayPal.',
-    href: 'https://www.paypal.com/paypalme/fundacionjp2santos',
-    grupo: 'salud',
-    instagram: 'https://www.instagram.com/fundacionjuanpablo2santos/',
-    socials: ['https://www.instagram.com/juanpablo2santos/'],
-    keywords: ['prosthetics', 'mobility', 'paypal'],
   },
   {
     tag: 'Food',
@@ -824,6 +506,7 @@ export const campanasDeDonacion = [
       'World Central Kitchen (WCK), the organization founded by chef José Andrés, activated its Relief Team after the earthquake and, together with longtime partners in Venezuela, prepares and delivers freshly made meals to affected families. A 501(c)(3) organization with a four-star Charity Navigator rating and Candid Platinum transparency seal. Your donation is tax-deductible in the US.',
     href: 'https://donate.wck.org/campaign/815521/donate',
     grupo: 'comida',
+    instagram: 'https://www.instagram.com/wckitchen/',
     keywords: ['jose andres', 'chef', 'kitchen'],
   },
   {
@@ -906,6 +589,19 @@ export const campanasDeDonacion = [
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/accallesdeoro/',
     keywords: ['street children', 'zelle', 'medical'],
+  },
+  {
+    tag: 'Shelters',
+    title: 'Showers for survivor shelters',
+    description:
+      'Independent citizen initiative by María José Barrios (@maribarriosb) in Caracas: with a small volunteer team she brings supplies, hygiene and portable shower and changing systems to shelters for people displaced by the earthquake. Every purchase and delivery is documented with full transparency in a public Google Sheet. Donate via GoFundMe from abroad or Pago Móvil inside Venezuela.',
+    href: 'https://www.gofundme.com/f/duchas-para-refugios-de-damnificados-caracas-venezuela',
+    grupo: 'vias',
+    instagram: 'https://www.instagram.com/maribarriosb/',
+    socials: [
+      'https://maribarriosb.notion.site/Ayuda-Caracas-Venezuela-Terremoto-24J-Mar-a-Jos-Barrios-38e2f784bd7b815d821cff677c39b530',
+    ],
+    keywords: ['showers', 'shelters', 'hygiene'],
   },
 ] satisfies PortalRaw[]
 
