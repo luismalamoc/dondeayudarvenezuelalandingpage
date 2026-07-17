@@ -186,6 +186,17 @@ export const campanasDeDonacion = [
     keywords: ['children', 'hospitals', 'paypal'],
   },
   {
+    tag: 'INVEDIN',
+    title: 'Emotional support for children',
+    description:
+      "While others rebuild walls, INVEDIN (Venezuelan Institute for the Integral Development of Children) rebuilds the emotional foundations of children and teens who survived the earthquake. With its team on the ground in Naiguatá, it creates safe spaces, provides trauma psychotherapy and trains local teachers and leaders so the help endures. Donate via Donorbox.",
+    href: 'https://donorbox.org/sanando-hoy-a-los-ninos-para-reconstruir-el-manana',
+    grupo: 'ninez',
+    instagram: 'https://www.instagram.com/invedin/',
+    socials: ['https://www.invedin.org/'],
+    keywords: ['psychology', 'mental health', 'naiguata'],
+  },
+  {
     tag: 'Direct aid',
     title: 'HEVENF — Help for Venezuela Foundation',
     description:
@@ -286,6 +297,16 @@ export const campanasDeDonacion = [
     grupo: 'fondos',
     instagram: 'https://www.instagram.com/dvc_ve/',
     keywords: ['education', 'health', 'communities'],
+  },
+  {
+    tag: 'Grupo Social CESAP',
+    title: 'Resilience in Action',
+    description:
+      "A network of 18 civil-society organizations with Christian inspiration and 50 years of community work across all 24 Venezuelan states. Its Resiliencia en Acción program accompanies, with dignity, the Caracas families affected by the June 24, 2026 earthquake. Donate by card through Mercantil's payment button.",
+    href: 'https://gruposocialcesap.org/resiliencia-en-accion-reconstruyendo-la-esperanza-desde-la-dignidad-de-nuestra-gente/',
+    grupo: 'fondos',
+    instagram: 'https://www.instagram.com/gscesap/',
+    keywords: ['communities', 'caracas', 'dignity'],
   },
   {
     tag: 'GoFundMe',
