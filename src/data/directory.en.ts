@@ -308,6 +308,20 @@ export const campanasDeDonacion = [
     keywords: ['united kingdom', 'hospitals', 'supplies'],
   },
   {
+    tag: 'Rehabilitation',
+    title: 'Humanitarian Fund 77',
+    description:
+      "Colombia's CIREC Foundation, with 50 years rehabilitating people with physical disabilities, opens Humanitarian Fund 77 alongside the Juan Pablo Dos Santos Foundation and Venezuela's Children's Orthopedic Hospital. It cares for those the earthquake left with amputations, spinal cord injuries or severe trauma: surgeries, comprehensive rehabilitation, prostheses, orthoses and wheelchairs. You can donate from Colombia, the U.S. or another country.",
+    href: 'https://fundacioncirec.org/fondo-humanitario-77/',
+    grupo: 'salud',
+    instagram: 'https://www.instagram.com/fundacioncirec/',
+    socials: [
+      'https://www.instagram.com/fundacionjuanpablo2santos/',
+      'https://www.instagram.com/ortopedicovzla/',
+    ],
+    keywords: ['prosthesis', 'disability', 'mobility', 'orthopedics'],
+  },
+  {
     tag: 'GEM',
     title: 'Global Empowerment Mission',
     description:
