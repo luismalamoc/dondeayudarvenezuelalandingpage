@@ -80,18 +80,18 @@ export const voluntariado = [
 
 export const campanasDeDonacion = [
   {
-    tag: 'Yummy',
+    tag: 'Direct giving',
     title: 'Donate now',
     description:
       "Yummy is Venezuela's super-app for rides and delivery; in the emergency it became the easiest, most reliable way to donate from anywhere in the world with an international card, crypto or Pago Móvil. Yummy and its partners match 25% of every donation and turn it into direct action on the ground, from connectivity for rescuers and survivors to aid in the hardest-hit areas. Led by its founder and CEO, Vicente Zavarce.",
     href: 'https://dona.yummyrides.com/',
-    grupo: 'destacado',
+    grupo: 'vias',
     instagram: 'https://www.instagram.com/yummyridesvzla/',
     socials: ['https://x.com/metavarce'],
     keywords: ['crypto', 'card', 'yummy', 'zavarce'],
   },
   {
-    tag: 'GlobalGiving',
+    tag: 'International fund',
     title: 'Venezuela Earthquake Relief Fund',
     description:
       'GlobalGiving fund (a 501(c)(3) organization with a four-star Charity Navigator rating) that provides fast, flexible funding to local organizations for emergency medical care, search and rescue, temporary shelter, food, clean water and hygiene supplies in the affected communities.',
@@ -101,7 +101,7 @@ export const campanasDeDonacion = [
     keywords: ['water', 'shelter', 'rescue'],
   },
   {
-    tag: 'Hogar Bambi',
+    tag: 'Child protection',
     title: 'Home and care for orphaned children',
     description:
       'Hogar Bambi Venezuela (Caracas) provides a home, education, medical care and food to 120 orphaned or abandoned children and youth. With the earthquake worsening the crisis, its work protecting vulnerable children is even more urgent. A verified project featured on GlobalGiving.',
@@ -111,7 +111,7 @@ export const campanasDeDonacion = [
     keywords: ['caracas', 'orphanage', 'kids'],
   },
   {
-    tag: 'UNICEF',
+    tag: 'Child response',
     title: 'Emergency response for children',
     description:
       'UNICEF scaled up its response after the June 24, 2026 earthquakes: it estimates 1.8 million people affected, 680,000 of them children. It brings clean water, health, nutrition, child protection and education to affected families.',
@@ -121,7 +121,7 @@ export const campanasDeDonacion = [
     keywords: ['children', 'water', 'nutrition'],
   },
   {
-    tag: 'Save the Children',
+    tag: 'Child protection',
     title: 'Help for children',
     description:
       "Save the Children released $1.5 million from its Children's Emergency Fund and works with local partners on health, shelter, food and child protection. It has a 4-star Charity Navigator rating and is currently matching every donation it receives.",
@@ -131,7 +131,7 @@ export const campanasDeDonacion = [
     keywords: ['children', 'shelter', 'matching'],
   },
   {
-    tag: 'Government of Canada',
+    tag: 'Matched fund',
     title: 'Canadian Red Cross — Matching fund',
     description:
       'Canadian Red Cross earthquake appeal: until July 14, 2026 the Government of Canada matches every individual donation dollar for dollar, so each $1 becomes $2 to help those affected. This is the Red Cross of Canada, independent from the Venezuelan one.',
@@ -156,7 +156,7 @@ export const campanasDeDonacion = [
     keywords: ['internet', 'connectivity', 'vesinfiltro'],
   },
   {
-    tag: 'Bitcoin',
+    tag: 'Crypto',
     title: 'VZLA 2026 Earthquake Emergency Fund',
     description:
       "Donate in Bitcoin, with no banks or intermediaries and from any country: UCAB's BTC Academy (Universidad Católica Andrés Bello) opened this fund to get aid to those affected by the earthquake quickly and traceably.",
@@ -166,7 +166,7 @@ export const campanasDeDonacion = [
     keywords: ['bitcoin', 'crypto', 'ucab'],
   },
   {
-    tag: 'Jesuits',
+    tag: 'Faith and community',
     title: 'Fundación Loyola — Emergency response',
     description:
       "The Jesuits of Mexico open their doors to Venezuela: Fundación Loyola supports families affected by the earthquakes. Donations are channeled through the Unidos en la Misión office with the reference 'Emergencia 2026 MX'.",
@@ -176,7 +176,7 @@ export const campanasDeDonacion = [
     keywords: ['jesuits', 'mexico', 'families'],
   },
   {
-    tag: 'Prepara Familia',
+    tag: 'Child health',
     title: 'Child nutrition and health',
     description:
       'Venezuelan NGO that supports hospitalized or chronically ill children and their caregiving mothers. Facing the earthquake emergency it is delivering medical supplies, diapers, wet wipes and personal and menstrual hygiene items to hospitals. It accepts donations via PayPal, Pago Móvil and bank transfer.',
@@ -186,7 +186,7 @@ export const campanasDeDonacion = [
     keywords: ['children', 'hospitals', 'paypal'],
   },
   {
-    tag: 'INVEDIN',
+    tag: 'Mental health',
     title: 'Emotional support for children',
     description:
       "While others rebuild walls, INVEDIN (Venezuelan Institute for the Integral Development of Children) rebuilds the emotional foundations of children and teens who survived the earthquake. With its team on the ground in Naiguatá, it creates safe spaces, provides trauma psychotherapy and trains local teachers and leaders so the help endures. Donate via Donorbox.",
@@ -208,7 +208,7 @@ export const campanasDeDonacion = [
     keywords: ['mattresses', 'caracas', 'displaced'],
   },
   {
-    tag: 'Fundana',
+    tag: 'Child protection',
     title: 'Venezuela Emergency',
     description:
       'Campaign by Fundana, a Venezuelan foundation and UNICEF partner with 34 years protecting children in situations of abandonment or risk. All donations go directly to Fundana in Venezuela to care for vulnerable children after the earthquake.',
@@ -218,7 +218,7 @@ export const campanasDeDonacion = [
     keywords: ['children', 'abandonment', 'foundation'],
   },
   {
-    tag: 'From the U.S.',
+    tag: 'Medical supplies',
     title: 'Humanitarian Aid Program for Venezuela',
     description:
       'Florida-based organization (PAHPV) that, in partnership with Locatel, equips University Firefighters and rescue teams with medical supplies delivered directly in Venezuela. It accepts donations from the U.S. via Zelle, PayPal and check.',
@@ -228,7 +228,7 @@ export const campanasDeDonacion = [
     keywords: ['united states', 'zelle', 'firefighters'],
   },
   {
-    tag: 'UCV Firefighters',
+    tag: 'Rescue',
     title: 'Rescue equipment',
     description:
       'The UCV university firefighters are among the first into the rubble. This campaign by Give Pan de Vida and the UCV Firefighters Foundation buys the rescue equipment they need, delivered immediately in Caracas.',
@@ -239,7 +239,7 @@ export const campanasDeDonacion = [
     keywords: ['firefighters', 'ucv', 'caracas'],
   },
   {
-    tag: 'Catholic Church',
+    tag: 'Faith and community',
     title: 'Cáritas de Venezuela',
     description:
       "The humanitarian arm of Venezuela's Catholic Church, present across the country. After the earthquake it brings food, safe water, health care and hygiene kits to the most vulnerable families, reaching even the most isolated areas.",
@@ -249,7 +249,7 @@ export const campanasDeDonacion = [
     keywords: ['church', 'food', 'hygiene'],
   },
   {
-    tag: 'Red Xavier',
+    tag: 'Humanitarian network',
     title: 'Emergencias SJ',
     description:
       'Four Jesuit organizations —Entreculturas, Alboan, Fe y Alegría and the Jesuit Refugee Service (JRS)— united in a single earthquake response: shelter, essential items, protection and psychosocial support for affected families.',
@@ -259,7 +259,7 @@ export const campanasDeDonacion = [
     keywords: ['jesuits', 'shelter', 'psychosocial'],
   },
   {
-    tag: 'Christian',
+    tag: 'Medical response',
     title: "Samaritan's Purse",
     description:
       'Christian disaster-relief organization that airlifted supplies to Venezuela after the earthquake and set up an Emergency Field Hospital in La Guaira, able to treat more than 100 patients a day with medical care and clean water.',
@@ -269,7 +269,7 @@ export const campanasDeDonacion = [
     keywords: ['united states', 'christian', 'field hospital'],
   },
   {
-    tag: 'Catholic Church',
+    tag: 'Faith and community',
     title: 'Catholic Relief Services',
     description:
       "One of the world's largest Catholic humanitarian agencies: the official relief arm of the U.S. Catholic Bishops (USCCB) and a member of Caritas Internationalis. It is already responding to the earthquake with emergency aid for families affected west of Caracas.",
@@ -279,7 +279,7 @@ export const campanasDeDonacion = [
     keywords: ['catholic', 'united states', 'caritas'],
   },
   {
-    tag: 'Pharmacies',
+    tag: 'Medicines',
     title: 'Unidos por Venezuela — Farmatodo',
     description:
       "Venezuela's best-known pharmacy chain puts its store network and logistics to work for the emergency: it channels medicine and essential supplies straight to those affected by the earthquake.",
@@ -289,7 +289,7 @@ export const campanasDeDonacion = [
     keywords: ['pharmacy', 'medicine', 'supplies'],
   },
   {
-    tag: 'DVC',
+    tag: 'Community aid',
     title: 'Dividendo Voluntario para la Comunidad',
     description:
       "One of Venezuela's most established social organizations. It channels your contribution toward education, health and livelihoods in the communities hit hardest by the earthquake, where it's needed most.",
@@ -299,7 +299,7 @@ export const campanasDeDonacion = [
     keywords: ['education', 'health', 'communities'],
   },
   {
-    tag: 'Grupo Social CESAP',
+    tag: 'Community aid',
     title: 'Resilience in Action',
     description:
       "A network of 18 civil-society organizations with Christian inspiration and 50 years of community work across all 24 Venezuelan states. Its Resiliencia en Acción program accompanies, with dignity, the Caracas families affected by the June 24, 2026 earthquake. Donate by card through Mercantil's payment button.",
@@ -309,17 +309,18 @@ export const campanasDeDonacion = [
     keywords: ['communities', 'caracas', 'dignity'],
   },
   {
-    tag: 'GoFundMe',
+    tag: 'Integral response',
     title: 'I Love Venezuela Foundation — Emergency relief',
     description:
       'I Love Venezuela Foundation (We Love Foundation Inc.) teamed up with Global Empowerment Mission to bring a large-scale response after the earthquake: food, clean water, medical care, hygiene kits, temporary shelter and support for the most vulnerable families.',
     href: 'https://www.gofundme.com/f/emergency-relief-for-venezuela-earthquake-victims',
     grupo: 'destacado',
     instagram: 'https://www.instagram.com/welove_foundation/',
+    socials: ['https://www.welove.foundation/'],
     keywords: ['water', 'hygiene', 'shelter'],
   },
   {
-    tag: 'Healing Venezuela',
+    tag: 'Health',
     title: 'Emergency Appeal — Earthquake in Venezuela',
     description:
       "From the UK, the charity Healing Venezuela turns its work for Venezuela's health system toward the emergency: it supports hospitals, resident doctors and rescue services, and buys medical supplies. Donate in pounds via JustGiving.",
@@ -334,7 +335,7 @@ export const campanasDeDonacion = [
     description:
       "Colombia's CIREC Foundation, with 50 years rehabilitating people with physical disabilities, opens Humanitarian Fund 77 alongside the Juan Pablo Dos Santos Foundation and Venezuela's Children's Orthopedic Hospital. It cares for those the earthquake left with amputations, spinal cord injuries or severe trauma: surgeries, comprehensive rehabilitation, prostheses, orthoses and wheelchairs. You can donate from Colombia, the U.S. or another country.",
     href: 'https://fundacioncirec.org/fondo-humanitario-77/',
-    grupo: 'salud',
+    grupo: 'destacado',
     instagram: 'https://www.instagram.com/fundacioncirec/',
     socials: [
       'https://www.instagram.com/fundacionjuanpablo2santos/',
@@ -343,7 +344,7 @@ export const campanasDeDonacion = [
     keywords: ['prosthesis', 'disability', 'mobility', 'orthopedics'],
   },
   {
-    tag: 'GEM',
+    tag: 'Integral response',
     title: 'Global Empowerment Mission',
     description:
       '501(c)(3) organization that, together with I Love Venezuela, is allocating an initial $35 million in aid: food, water, hygiene, shelter materials and medical supplies for hospitals in the affected areas.',
@@ -353,18 +354,18 @@ export const campanasDeDonacion = [
     keywords: ['water', 'shelter', 'hospitals'],
   },
   {
-    tag: 'Sun.Risas',
+    tag: 'Integral response',
     title: 'Venezuela Earthquake Relief',
     description:
       'Sun.Risas Inc, a 501(c)(3) organization based in Doral (Florida), is activating its emergency response network after the earthquake. Together with trusted local partners and volunteers, it delivers essential resources and coordinates relief for the most affected communities.',
     href: 'https://fundraise.sunrisas.org/campaign/815513/donate',
-    grupo: 'fondos',
+    grupo: 'destacado',
     instagram: 'https://www.instagram.com/sun.risas/',
     socials: ['https://www.sunrisas.org/'],
     keywords: ['florida', 'resources', 'communities'],
   },
   {
-    tag: 'VACC Foundation',
+    tag: 'Private sector',
     title: 'Venezuelan American Chamber of Commerce',
     description:
       'The Venezuelan-American Chamber of Commerce mobilizes its business network to respond to the earthquake. Your donation funds search and rescue, humanitarian assistance, clean water, medical supplies and temporary shelter for affected communities.',
@@ -374,7 +375,7 @@ export const campanasDeDonacion = [
     keywords: ['rescue', 'water', 'supplies'],
   },
   {
-    tag: 'CADENA',
+    tag: 'Humanitarian response',
     title: 'Emergency response',
     description:
       'International humanitarian aid NGO with an office in Venezuela and extensive experience in earthquakes and disasters. Facing the earthquake it channels direct aid: rescue, safe water, food and care for affected families.',
@@ -384,7 +385,7 @@ export const campanasDeDonacion = [
     keywords: ['international', 'rescue', 'water'],
   },
   {
-    tag: 'Engagement Foundation',
+    tag: 'Support network',
     title: 'Venezuela Emergency: Support Network',
     description:
       'The American Venezuelan Engagement Foundation activated a support network for families affected by the earthquakes and coordinates with on-the-ground partners to deliver direct relief across three pillars: medical supplies, family assistance and food security. Donate via Donorbox.',
@@ -395,7 +396,7 @@ export const campanasDeDonacion = [
     keywords: ['food', 'medicine', 'families'],
   },
   {
-    tag: 'From Argentina',
+    tag: 'Diaspora',
     title: 'Red de Ayuda a Venezuela',
     description:
       'Initiative by Alianza por Venezuela (an organization of Venezuelans in Argentina) that coordinates solidarity campaigns for the earthquake response. Alianza does not receive or manage donations: funds are transferred directly to UNHCR’s official accounts for temporary shelter, essential items and protection for affected communities.',
@@ -405,7 +406,7 @@ export const campanasDeDonacion = [
     keywords: ['argentina', 'unhcr', 'shelter'],
   },
   {
-    tag: 'Colombia',
+    tag: 'Regional response',
     title: 'Fundación TAAP',
     description:
       'Colombian foundation (Bogotá) that from day one coordinated the citizen response to the earthquake: it reconnected thousands of families with their missing relatives, sent medical missions to collapsed hospitals and dispatched dozens of tons of aid to Caracas, La Guaira and Caraballeda. Donate in Colombian pesos.',
@@ -425,7 +426,7 @@ export const campanasDeDonacion = [
     keywords: ['colombia', 'air', 'doctors'],
   },
   {
-    tag: 'United Nations',
+    tag: 'Humanitarian fund',
     title: 'UN — Humanitarian Fund for Venezuela',
     description:
       'Campaign by UN Crisis Relief, managed by the UN Office for the Coordination of Humanitarian Affairs (OCHA). Donations go to the Humanitarian Fund for Venezuela, which works with dozens of local NGOs and response teams to bring health, safe water, food, shelter and education to families affected by the earthquake.',
@@ -435,7 +436,7 @@ export const campanasDeDonacion = [
     keywords: ['ocha', 'water', 'shelter'],
   },
   {
-    tag: 'CAF',
+    tag: 'Regional fund',
     title: 'Venezuela Fund',
     description:
       "Latin America and the Caribbean's development bank opened an official fund for the earthquake. It channels donations toward emergency response and the long-term recovery of affected communities in Venezuela.",
@@ -445,7 +446,7 @@ export const campanasDeDonacion = [
     keywords: ['bank', 'recovery', 'communities'],
   },
   {
-    tag: 'Doctors Without Borders',
+    tag: 'Health',
     title: 'MSF — Donate for Venezuela',
     description:
       'Doctors Without Borders (MSF) has been preparing and distributing emergency medical kits since the earthquake: eight hospitals in Caracas and La Guaira have received supplies for about 4,000 patients. It set up a mobile clinic in La Guaira with doctors and mental-health professionals. Donate through its Chile office (MSF South America).',
@@ -455,18 +456,18 @@ export const campanasDeDonacion = [
     keywords: ['doctors', 'mobile clinic', 'chile'],
   },
   {
-    tag: 'GoFundMe',
+    tag: 'Medical care',
     title: 'VAMA Foundation',
     description:
       'The Venezuelan American Medical Association (VAMA), a Florida-based 501(c)(3) nonprofit, works directly with doctors and relief workers on the ground to treat earthquake victims. It states that 100% of donations go to relief and healthcare efforts; it raises funds via GoFundMe.',
     href: 'https://www.gofundme.com/f/help-vama',
-    grupo: 'destacado',
+    grupo: 'salud',
     instagram: 'https://www.instagram.com/vamainfo/',
     socials: ['https://vamainfo.com/'],
     keywords: ['doctors', 'florida', 'healthcare'],
   },
   {
-    tag: 'Salesians',
+    tag: 'Faith and community',
     title: 'Misiones Salesianas',
     description:
       'Misiones Salesianas (Spain) campaign for the earthquake. The Salesians have been in Venezuela since 1894 and accompany affected families, children and youth: support for those who lost their homes, educational and community aid, delivery of basic goods and recovery of damaged schools and parishes. Their long-standing presence lets them quickly identify where action is most urgent.',
@@ -476,7 +477,7 @@ export const campanasDeDonacion = [
     keywords: ['salesians', 'spain', 'schools'],
   },
   {
-    tag: 'Victoria Venezuela',
+    tag: 'Integral aid',
     title: 'Venezuela Earthquake Relief',
     description:
       'Victoria Venezuela Foundation, a 501(c)(3) based in Weston, Florida, supports displaced families at two support centers —in Caracas (La Trinidad) and La Guaira (Caraballeda)— with food, water, medical supplies, shelter and childcare. Tax-deductible in the U.S. and processed by Donorbox.',
@@ -486,7 +487,7 @@ export const campanasDeDonacion = [
     keywords: ['florida', 'deductible', 'shelter'],
   },
   {
-    tag: 'Children',
+    tag: 'Child protection',
     title: 'Mamás con VZLA',
     description:
       "A network of volunteer mothers, founded by Dana Jiménez and incorporated as a nonprofit in Texas, protecting Venezuela's children after the earthquake. Through its NiñosSeguros VE platform it registers, verifies and safely reunites children separated from their families. It fundraises via GoFundMe to care for the most vulnerable.",
@@ -496,7 +497,7 @@ export const campanasDeDonacion = [
     keywords: ['children', 'texas', 'reunification'],
   },
   {
-    tag: 'Pets',
+    tag: 'Animal rescue',
     title: 'Mi Primer Rescate',
     description:
       'A Venezuelan animal rescue foundation caring for more than 100 rescued dogs and cats. Donations cover their food and medical care, all the more urgent amid the crisis left by the earthquake. It fundraises via GoFundMe.',
@@ -506,7 +507,7 @@ export const campanasDeDonacion = [
     keywords: ['dogs', 'cats', 'animal rescue'],
   },
   {
-    tag: 'Food',
+    tag: 'Food relief',
     title: 'Donaciones Acaure',
     description:
       'Acaure initiative that sustains the delivery of 1,500 kg of protein per week —around 8,000 meal portions— through partner kitchens, to feed earthquake victims, rescuers and volunteers. Donate by bank transfer (EUR and other channels).',
@@ -516,7 +517,7 @@ export const campanasDeDonacion = [
     keywords: ['protein', 'kitchens', 'meals'],
   },
   {
-    tag: 'Meals4Hope',
+    tag: 'Nutrition',
     title: 'SOS Terremoto Venezuela',
     description:
       'Meals4Hope runs community food and nutrition programs for children and families in poor communities across Venezuela. After the earthquake it launched its SOS Terremoto campaign to bring food and care to the affected communities; it states that 96% of donations go to its programs. Donate online from abroad.',
@@ -526,7 +527,7 @@ export const campanasDeDonacion = [
     keywords: ['nutrition', 'children', 'communities'],
   },
   {
-    tag: 'Alimenta la Solidaridad',
+    tag: 'Community kitchens',
     title: 'Venezuela Nos Necesita',
     description:
       'Alimenta la Solidaridad, a Venezuelan community network known for its soup kitchens for children, launched its Venezuela Nos Necesita campaign after the earthquake. Through its community leaders and partners on the ground it identifies urgent needs and delivers aid to the affected communities. A 501(c)(3) organization; your donation is tax-deductible in the US.',
@@ -536,7 +537,7 @@ export const campanasDeDonacion = [
     keywords: ['soup kitchens', 'children', 'communities'],
   },
   {
-    tag: 'The House Project',
+    tag: 'Child nutrition',
     title: 'Venezuela necesita ser luz',
     description:
       'The House Project, a 501(c)(3) non-profit, provides nutritious meals to children and vulnerable families in Maracaibo, Venezuela —around 3,200 plates a month— alongside projects in Colombia, the Dominican Republic, India and Jordan. After the earthquake it launched an emergency relief campaign to deliver food, clean water and hygiene kits to affected families. It offers tax-deductible donation certificates in the US.',
@@ -546,7 +547,7 @@ export const campanasDeDonacion = [
     keywords: ['soup kitchens', 'maracaibo', 'children'],
   },
   {
-    tag: 'World Central Kitchen',
+    tag: 'Emergency kitchens',
     title: 'Comidas para Venezuela',
     description:
       'World Central Kitchen (WCK), the organization founded by chef José Andrés, activated its Relief Team after the earthquake and, together with longtime partners in Venezuela, prepares and delivers freshly made meals to affected families. A 501(c)(3) organization with a four-star Charity Navigator rating and Candid Platinum transparency seal. Your donation is tax-deductible in the US.',
@@ -556,7 +557,7 @@ export const campanasDeDonacion = [
     keywords: ['jose andres', 'chef', 'kitchen'],
   },
   {
-    tag: 'Wayuu Taya',
+    tag: 'Vetted fund',
     title: 'Venezuela Earthquake Emergency Response',
     description:
       'GlobalGiving fund by the Wayuu Taya Foundation, with more than 20 years of humanitarian work in Venezuela, together with CORE, ACCESO, Direct Relief, Food For The Poor and Good Neighbors. It delivers food, clean water, medical supplies, shelter and hygiene kits to affected families. Project vetted by GlobalGiving since 2021.',
@@ -566,7 +567,7 @@ export const campanasDeDonacion = [
     keywords: ['wayuu', 'water', 'shelter'],
   },
   {
-    tag: 'Luchemos por la Vida',
+    tag: 'Child protection',
     title: 'Juntos por Venezuela — Rebuilding',
     description:
       'Campaign by Fundación Luchemos por la Vida, a 501(c)(3) organization running a bilateral US–Venezuela network to protect, feed and provide medical care to children and vulnerable people living on the streets after the earthquake. Raised through Zeffy; tax-deductible in the US.',
@@ -576,7 +577,7 @@ export const campanasDeDonacion = [
     keywords: ['children', 'street', 'zeffy'],
   },
   {
-    tag: 'TECHO',
+    tag: 'Housing and shelter',
     title: 'Venezuela Emergency — TECHO Chile',
     description:
       'TECHO, the well-known Latin American NGO that builds homes alongside communities, launched its “Contigo donde más se necesite” campaign from Chile for the earthquake in Venezuela. Donate in Chilean pesos by credit/debit card or Banco Estado.',
@@ -585,7 +586,7 @@ export const campanasDeDonacion = [
     keywords: ['techo', 'chile', 'housing'],
   },
   {
-    tag: 'Mercy Chefs',
+    tag: 'Emergency kitchens',
     title: 'Venezuela Earthquake Response',
     description:
       'Mercy Chefs, a US faith-based disaster-relief nonprofit (501(c)(3) with a four-star Charity Navigator rating), is on the ground in Venezuela with local partners preparing hot, chef-cooked meals for affected families, first responders and volunteers. Your donation is tax-deductible in the US.',
@@ -595,7 +596,7 @@ export const campanasDeDonacion = [
     keywords: ['chefs', 'christian', 'first responders'],
   },
   {
-    tag: 'ShareTheMeal',
+    tag: 'Food programme',
     title: 'WFP — Meals for families',
     description:
       'ShareTheMeal, the UN World Food Programme (WFP) app, opened an earthquake appeal: every contribution helps WFP scale up food rations, baskets with cereals, pulses and oil, and hot meals in shelters. It has already reached more than 25,000 people across the country and set up the first food hub. Donate in the currency you prefer.',
@@ -605,7 +606,7 @@ export const campanasDeDonacion = [
     keywords: ['rations', 'un', 'hunger'],
   },
   {
-    tag: 'Más que un Aporte',
+    tag: 'Community aid',
     title: 'Más que un Aporte in Action',
     description:
       'The Más que un Aporte Foundation, a Florida-based 501(c)(3) nonprofit present in more than 60 Venezuelan communities, is mobilizing resources for families affected by the earthquake. It works with partners and volunteers to deliver immediate humanitarian response and support the recovery with hope and opportunity. Raising funds through GoFundMe.',
@@ -616,7 +617,7 @@ export const campanasDeDonacion = [
     keywords: ['florida', 'recovery', 'communities'],
   },
   {
-    tag: 'Impaktemos',
+    tag: 'Local response',
     title: 'Humanitarian Response · Venezuela Earthquake',
     description:
       'Impaktemos, a Venezuelan civil association that runs educational projects, activated a humanitarian response to the earthquake. It has already met the most urgent needs in Caracas, La Guaira and other affected communities, delivering supplies and supporting families. It fundraises through GoFundMe.',
@@ -627,7 +628,7 @@ export const campanasDeDonacion = [
     keywords: ['education', 'caracas', 'la guaira'],
   },
   {
-    tag: 'Calles de Oro',
+    tag: 'Child protection',
     title: 'Sembradores de Esperanza',
     description:
       'Through its Sembradores de Esperanza campaign, the Venezuelan foundation Calles de Oro y Mar de Cristal brings help to children affected by the earthquake: food, care, education and medical attention for street children, now even more vulnerable. Donate once or with a monthly gift via Stripe (card, Apple Pay, Google Pay) or Zelle.',
@@ -637,7 +638,7 @@ export const campanasDeDonacion = [
     keywords: ['street children', 'zelle', 'medical'],
   },
   {
-    tag: 'Shelters',
+    tag: 'Hygiene and shelter',
     title: 'Showers for survivor shelters',
     description:
       'Independent citizen initiative by María José Barrios (@maribarriosb) in Caracas: with a small volunteer team she brings supplies, hygiene and portable shower and changing systems to shelters for people displaced by the earthquake. Every purchase and delivery is documented with full transparency in a public Google Sheet. Donate via GoFundMe from abroad or Pago Móvil inside Venezuela.',
@@ -650,7 +651,7 @@ export const campanasDeDonacion = [
     keywords: ['showers', 'shelters', 'hygiene'],
   },
   {
-    tag: 'Pets',
+    tag: 'Animal rescue',
     title: 'GRAD — Animal Disaster Response Group',
     description:
       'Brazilian NGO and world reference in animal rescue during disasters (100+ operations, 50,000+ animals assisted, active in the 2024 Rio Grande do Sul floods). It launched a mission in Venezuela after the earthquake to rescue and care for animals and the multispecies families affected. Donate in reais via doare.org (Pix, card, PayPal).',
@@ -766,6 +767,17 @@ export const periodismoYVerificacion = [
     href: 'https://labpaz.org/',
     instagram: 'https://www.instagram.com/lab.paz.ve/',
     keywords: ['human rights', 'civil society'],
+  },
+  {
+    tag: 'Human rights',
+    title: 'Venezuela Awareness Foundation',
+    description:
+      'Miami-based foundation and portal promoting democracy and human rights in Venezuela. It publishes news, tracks political prisoners, covers immigration and produces the Raíces program, with coverage of the emergency context.',
+    href: 'https://www.venezuelaawareness.com/',
+    x: 'https://x.com/VenezuelaAF',
+    instagram: 'https://www.instagram.com/venezuelaaf/',
+    youtube: 'https://www.youtube.com/@VenezuelaAF',
+    keywords: ['human rights', 'raices', 'miami'],
   },
   {
     tag: 'Analysis',
@@ -1047,6 +1059,16 @@ export const comunicadores = [
     x: 'https://x.com/MiguelContigo',
     youtube: 'https://www.youtube.com/@MiguelContigo',
     keywords: ['journalist', 'communicator'],
+  },
+  {
+    tag: 'Journalist',
+    title: 'Luis Gonzalo Pérez',
+    description:
+      "Venezuelan journalist and international correspondent reporting on Venezuela's current affairs and context on Instagram and YouTube.",
+    href: 'https://www.instagram.com/luisgonzaloprz/',
+    instagram: 'https://www.instagram.com/luisgonzaloprz/',
+    youtube: 'https://www.youtube.com/@luisgonzalope',
+    keywords: ['correspondent', 'youtube'],
   },
   {
     tag: 'Yummy founder',

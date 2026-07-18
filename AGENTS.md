@@ -114,6 +114,7 @@ Los enlaces viven en arreglos tipados exportados:
 - `acciones` (`AccionRaw`): botones principales (6, siempre visibles). `{ title, description, href, instagram?, x?, youtube?, website?, socials? }`. Renderizan todas las redes disponibles, no solo una.
 - `portales` (`PortalRaw`): "Plataformas de ayuda". `{ tag, title, description, href, grupo?, instagram?, socials?, keywords? }`. El campo `grupo` agrupa las tarjetas en subsecciones con título (ver `helpGroups` en `i18n/ui.ts`).
 - `campanasDeDonacion` (`PortalRaw`): "Elige una causa y dona". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
+  En estas campañas, `tag` es una clasificación visible del tipo de ayuda o canal (p. ej. "Respuesta integral", "Protección infantil", "Fondo humanitario"), no el nombre corto de la organización, la plataforma de pago ni keywords de búsqueda.
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
 - `periodismoYVerificacion` (`PeriodistaRaw`): "Periodismo y verificación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
 - `comunicadores` (`PeriodistaRaw`): "Quién lo está contando". **Solo personas reales** (periodistas, comunicadores, voces individuales). Agrega `x?`, `youtube?`, `website?`.
