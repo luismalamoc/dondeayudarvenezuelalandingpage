@@ -76,6 +76,16 @@ export const voluntariado = [
     href: 'https://vzlayuda.com/',
     keywords: ['local', 'ofrecer ayuda'],
   },
+  {
+    tag: 'Red de madres',
+    title: 'Mamás con VZLA',
+    description:
+      'Red de madres y mujeres voluntarias que protege a la niñez de Venezuela tras el terremoto. Regístrate como Mamá Voluntaria —en cualquier estado del país o desde la diáspora— o suma recursos como alimentos, insumos y servicios a la red. Aquí no se dona dinero: se aporta tiempo y apoyo directo.',
+    href: 'https://www.mamasconvzla.org/',
+    instagram: 'https://www.instagram.com/mamasconvzla/',
+    socials: ['https://www.instagram.com/mamasconvzla.intl/'],
+    keywords: ['voluntarias', 'madres', 'proteccion'],
+  },
 ] satisfies PortalRaw[]
 
 export const campanasDeDonacion = [
@@ -493,10 +503,11 @@ export const campanasDeDonacion = [
     tag: 'Protección infantil',
     title: 'Mamás con VZLA',
     description:
-      'Red de madres voluntarias, fundada por Dana Jiménez y constituida como organización sin fines de lucro en Texas, que protege a la niñez de Venezuela tras el terremoto. Con su plataforma NiñosSeguros VE registra, verifica y reunifica de forma segura a niños separados de sus familias. Recauda por GoFundMe para atender a los más vulnerables.',
+      'Red de madres y mujeres voluntarias, fundada por Dana Jiménez (Houston, Texas), que protege a la niñez de Venezuela tras el terremoto. Su red en el terreno registra y verifica los casos de niños y familias afectadas, y da seguimiento para la protección infantil y la reunificación familiar. Recauda por GoFundMe y Zeffy para llevar alimentos, pañales, refugio e insumos a los más vulnerables.',
     href: 'https://www.gofundme.com/f/emergency-fund-to-protect-venezuelas-earthquake-children',
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/mamasconvzla/',
+    socials: ['https://www.mamasconvzla.org/'],
     keywords: ['ninez', 'texas', 'reunificacion'],
   },
   {

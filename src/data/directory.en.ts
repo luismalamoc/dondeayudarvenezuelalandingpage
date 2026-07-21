@@ -76,6 +76,16 @@ export const voluntariado = [
     href: 'https://vzlayuda.com/',
     keywords: ['local', 'offer help'],
   },
+  {
+    tag: 'Mothers network',
+    title: 'Mamás con VZLA',
+    description:
+      "A network of volunteer mothers and women protecting Venezuela's children after the earthquake. Register as a Volunteer Mom —anywhere in the country or from the diaspora— or contribute resources such as food, supplies and services to the network. No money is donated here: you give your time and direct support.",
+    href: 'https://www.mamasconvzla.org/',
+    instagram: 'https://www.instagram.com/mamasconvzla/',
+    socials: ['https://www.instagram.com/mamasconvzla.intl/'],
+    keywords: ['volunteers', 'mothers', 'protection'],
+  },
 ] satisfies PortalRaw[]
 
 export const campanasDeDonacion = [
@@ -490,10 +500,11 @@ export const campanasDeDonacion = [
     tag: 'Child protection',
     title: 'Mamás con VZLA',
     description:
-      "A network of volunteer mothers, founded by Dana Jiménez and incorporated as a nonprofit in Texas, protecting Venezuela's children after the earthquake. Through its NiñosSeguros VE platform it registers, verifies and safely reunites children separated from their families. It fundraises via GoFundMe to care for the most vulnerable.",
+      "A network of volunteer mothers and women, founded by Dana Jiménez (Houston, Texas), protecting Venezuela's children after the earthquake. Its on-the-ground network registers and verifies cases of affected children and families, and follows up for child protection and family reunification. It fundraises via GoFundMe and Zeffy to bring food, diapers, shelter and supplies to the most vulnerable.",
     href: 'https://www.gofundme.com/f/emergency-fund-to-protect-venezuelas-earthquake-children',
     grupo: 'ninez',
     instagram: 'https://www.instagram.com/mamasconvzla/',
+    socials: ['https://www.mamasconvzla.org/'],
     keywords: ['children', 'texas', 'reunification'],
   },
   {
