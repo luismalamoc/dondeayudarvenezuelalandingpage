@@ -34,7 +34,7 @@ export interface PeriodistaRaw extends PortalRaw {
   website?: string
 }
 
-export type Categoria = 'Ayuda' | 'Donar' | 'Info' | 'Evitar' | 'Prensa'
+export type Categoria = 'Ayuda' | 'Donar' | 'Evitar'
 
 export interface DirectoryItem {
   title: string
@@ -53,8 +53,6 @@ export interface LocaleContent {
   voluntariado: readonly PortalRaw[]
   campanasDeDonacion: readonly PortalRaw[]
   advertencias: readonly PortalRaw[]
-  periodismoYVerificacion: readonly PeriodistaRaw[]
-  comunicadores: readonly PeriodistaRaw[]
 }
 
 const CONTENT: Record<Locale, LocaleContent> = {
@@ -68,8 +66,6 @@ const ARRAY_KEYS = [
   'voluntariado',
   'campanasDeDonacion',
   'advertencias',
-  'periodismoYVerificacion',
-  'comunicadores',
 ] as const
 
 for (const key of ARRAY_KEYS) {
@@ -158,8 +154,6 @@ export function buildDirectory(locale: Locale): DirectoryItem[] {
     { categoria: 'Ayuda', items: content.voluntariado },
     { categoria: 'Donar', items: content.campanasDeDonacion },
     { categoria: 'Evitar', items: content.advertencias },
-    { categoria: 'Info', items: content.periodismoYVerificacion },
-    { categoria: 'Prensa', items: content.comunicadores },
   ]
 
   return groups

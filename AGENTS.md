@@ -75,7 +75,7 @@ Tipos permitidos:
 Reglas:
 
 - Descripción **en español**, en minúscula, modo imperativo, sin punto final.
-- Ámbitos útiles: `prensa`, `donaciones`, `directorio`, `sitemap`, `seo`, `deploy`.
+- Ámbitos útiles: `donaciones`, `directorio`, `sitemap`, `seo`, `deploy`.
 - Un commit = un cambio lógico coherente.
 
 Ejemplos (buenos):
@@ -116,14 +116,12 @@ Los enlaces viven en arreglos tipados exportados:
 - `campanasDeDonacion` (`PortalRaw`): "Elige una causa y dona". Solo campañas cuya ayuda llega a Venezuela. También usa `grupo` para subsecciones (ver `donateGroups` en `i18n/ui.ts`).
   En estas campañas, `tag` es una clasificación visible del tipo de ayuda o canal (p. ej. "Respuesta integral", "Protección infantil", "Fondo humanitario"), no el nombre corto de la organización, la plataforma de pago ni keywords de búsqueda.
 - `advertencias` (`PortalRaw`): "Dónde NO donar" (se renderiza con `variant="alerta"`).
-- `periodismoYVerificacion` (`PeriodistaRaw`): "Periodismo y verificación". Organizaciones de periodismo independiente y verificación; `href` apunta al perfil/sitio, no a un artículo puntual.
-- `comunicadores` (`PeriodistaRaw`): "Quién lo está contando". **Solo personas reales** (periodistas, comunicadores, voces individuales). Agrega `x?`, `youtube?`, `website?`.
 - `buildDirectory()` normaliza y ordena todo para el buscador; no la edites para agregar contenido.
 
 Notas:
 
 - El dominio mostrado se deriva de `href`; no lo escribas a mano.
-- Para varias redes en una tarjeta, usa `socials: [...]` (o los campos `x`/`youtube`/`website` en `comunicadores`/`periodismoYVerificacion`).
+- Para varias redes en una tarjeta, usa `socials: [...]`.
   El componente detecta el ícono (Instagram, X, YouTube, sitio) automáticamente.
 - `PortalCard.astro` acepta `variant="alerta"` (rojo) para "Dónde NO donar".
 - Las secciones con `grupo` (`portales`, `campanasDeDonacion`) se renderizan en subsecciones con `h3`
@@ -143,21 +141,6 @@ recargar el filtrado en el navegador del cliente).
 - Prioriza **sinónimos que no aparecen** en el texto (p. ej. `sismo`, `mascotas`,
   `psicólogo`) para mejorar la búsqueda sin inflar el índice.
 - Localiza los keywords por idioma (es: `mascotas`; en: `pets`).
-
-### `comunicadores` vs `periodismoYVerificacion` (regla)
-
-Distingue el tipo de enlace antes de agregarlo:
-
-- `comunicadores` ("Quién lo está contando"): **solo personas reales** (periodistas, comunicadores,
-  voces individuales) que informan sobre la emergencia. `href` apunta a su **perfil** (X, YouTube,
-  Instagram, sitio). **No** van medios, portales, canales, podcasts, redes ni organizaciones.
-- `periodismoYVerificacion` ("Periodismo y verificación"): **todo lo que no sea una persona**: medios,
-  portales, canales de TV/noticias, podcasts, redes y organizaciones de periodismo y verificación
-  (Armando.info, Cazadores de Fake News, Guacamaya, NTN24, EVTV, VPItv, etc.). `href` va a su
-  **perfil o sitio**, no a un artículo puntual. Sin medios comerciales arbitrarios.
-
-Regla práctica: ¿es una **persona con nombre y apellido** (o un individuo)? → `comunicadores`.
-¿Es una **marca/medio/canal/organización**? → `periodismoYVerificacion`. No se enlazan notas sueltas.
 
 ## Endpoints generados (mantener sincronizados con los datos)
 

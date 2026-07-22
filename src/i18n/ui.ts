@@ -37,10 +37,6 @@ export interface UiStrings {
   donateHeading: string
   avoidHeading: string
   avoidSubheading: string
-  infoHeading: string
-  infoSubheading: string
-  pressHeading: string
-  pressSubheading: string
   donateGroups: Record<string, string>
   ctaVisit: string
   ctaAvoid: string
@@ -131,12 +127,6 @@ const UI: Record<Locale, UiStrings> = {
     avoidHeading: 'Dónde NO donar',
     avoidSubheading:
       'Organizaciones que perdieron su independencia. Te recomendamos evitarlas como canal de donación.',
-    infoHeading: 'Periodismo y verificación',
-    infoSubheading:
-      'Organizaciones venezolanas de periodismo independiente y verificación de datos que investigan la emergencia del terremoto, muchas veces frente a la censura. Síguelas en sus canales y redes.',
-    pressHeading: 'Quién lo está contando',
-    pressSubheading:
-      'Periodistas y comunicadores que informan sobre el terremoto y su contexto, muchas veces frente a la censura. Síguelos en sus redes y canales.',
     donateGroups: {
       destacado: 'Destacado',
       ninez: 'Niñez',
@@ -167,9 +157,7 @@ const UI: Record<Locale, UiStrings> = {
     categoryLabels: {
       Ayuda: 'Voluntariado',
       Donar: 'Donar',
-      Info: 'Investigación',
       Evitar: 'Evitar',
-      Prensa: 'Prensa',
     },
   },
   en: {
@@ -210,12 +198,6 @@ const UI: Record<Locale, UiStrings> = {
     avoidHeading: 'Where NOT to donate',
     avoidSubheading:
       'Organizations that lost their independence. We recommend avoiding them as a donation channel.',
-    infoHeading: 'Journalism & fact-checking',
-    infoSubheading:
-      'Venezuelan independent journalism and fact-checking organizations investigating the earthquake emergency, often in the face of censorship. Follow them on their channels and networks.',
-    pressHeading: 'Who is reporting it',
-    pressSubheading:
-      'Journalists and communicators reporting on the earthquake and its context, often in the face of censorship. Follow them on their networks and channels.',
     donateGroups: {
       destacado: 'Featured',
       ninez: 'Children',
@@ -246,9 +228,7 @@ const UI: Record<Locale, UiStrings> = {
     categoryLabels: {
       Ayuda: 'Volunteer',
       Donar: 'Donate',
-      Info: 'Research',
       Evitar: 'Avoid',
-      Prensa: 'Press',
     },
   },
 }
