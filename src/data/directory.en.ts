@@ -225,7 +225,10 @@ export const campanasDeDonacion = [
     href: 'https://www.gofundme.com/f/proyecto-renacer-venezuela-reconstruyendo-hogares',
     grupo: 'vias',
     instagram: 'https://www.instagram.com/realestateconandrea/',
-    socials: ['https://www.instagram.com/niniphotogh/'],
+    socials: [
+      'https://www.instagram.com/niniphotogh/',
+      'https://realestateconandrea.com/the-lancioni-legacy-foundation',
+    ],
     keywords: ['housing', 'prefab homes', 'elderly'],
   },
   {
