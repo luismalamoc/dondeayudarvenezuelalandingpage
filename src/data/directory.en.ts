@@ -218,6 +218,17 @@ export const campanasDeDonacion = [
     keywords: ['mattresses', 'caracas', 'displaced'],
   },
   {
+    tag: 'Reconstruction',
+    title: 'Proyecto Renacer Venezuela',
+    description:
+      'Andrea Lancioni and Andres Antonini (Nini), through The Lancioni Legacy Foundation, lead this project to rebuild the homes of families with children and elderly who lost everything in the June 24 earthquake. They prefabricate 50 houses to deliver in Venezuela, handling land acquisition and permits. Donate via GoFundMe.',
+    href: 'https://www.gofundme.com/f/proyecto-renacer-venezuela-reconstruyendo-hogares',
+    grupo: 'vias',
+    instagram: 'https://www.instagram.com/realestateconandrea/',
+    socials: ['https://www.instagram.com/niniphotogh/'],
+    keywords: ['housing', 'prefab homes', 'elderly'],
+  },
+  {
     tag: 'Child protection',
     title: 'Venezuela Emergency',
     description:
@@ -338,6 +349,16 @@ export const campanasDeDonacion = [
     grupo: 'salud',
     instagram: 'https://www.instagram.com/healingvenezuela/',
     keywords: ['united kingdom', 'hospitals', 'supplies'],
+  },
+  {
+    tag: 'Rehabilitation',
+    title: 'Fundaprocura — Humanitarian Emergency',
+    description:
+      'Venezuelan foundation specialized in medical and orthopedic equipment —wheelchairs, prostheses and rehabilitation— that goes beyond its usual mission to respond to the earthquake. Through its Humanitarian Emergency campaign it channels your contribution to the quake victims. Donate by card, PayPal or Venmo.',
+    href: 'https://fundaprocura.shop/products/fondos-para-victimas-del-terremoto',
+    grupo: 'salud',
+    instagram: 'https://www.instagram.com/fundaprocura/',
+    keywords: ['wheelchairs', 'orthopedics', 'disability', 'paypal'],
   },
   {
     tag: 'Rehabilitation',
